@@ -1,11 +1,108 @@
 {
- "mis_a_jour": "2026-11-27T14:02+00:00",
+ "mis_a_jour": "2026-11-28T14:21+00:00",
  "version_regles": 3,
  "sources": {
-  "Adzuna": "1171 offres lues",
+  "Adzuna": "1176 offres lues",
   "Jooble": "non configurée (clé manquante)"
  },
  "offres": [
+  {
+   "id": "az-5981250827",
+   "source": "Adzuna",
+   "titre": "Stage DevOps",
+   "entreprise": "Forums Talents Handicap",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-11-28",
+   "url": "https://www.adzuna.fr/details/5981250827?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "En projet votre rôle sera de : Concevoir des pipelines DevOps (jobs Jenkins, tâches Gradle/MAVEN …) ; Participer à l’automatisation des processus ou des chaînes de traitement ; Participer et valider les architectures techniques cibles ; Participer à optimiser et automatiser les déploiements applicatifs (CI/CD) ; Préparer les tests techniques pour les recettes techniques ; Rédiger de la documentation technique. Profil recherché: En recherche d’un stage de fin d’études pour valider une formation …",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [
+    "Vise aussi Bac+4/5"
+   ],
+   "premiere_vue": "2026-11-28",
+   "derniere_vue": "2026-11-28",
+   "nouvelle": true
+  },
+  {
+   "id": "az-5981250803",
+   "source": "Adzuna",
+   "titre": "Stage développeuse / développeur .net",
+   "entreprise": "Forums Talents Handicap",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-11-28",
+   "url": "https://www.adzuna.fr/details/5981250803?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Vos mission Sous la responsabilité d’une référente / d’un référent vous participerez à : · L’ identification des besoins et des cas d’utilisations métiers. · La conception et le déploiement de la solution technique. · Le développement et test des fonctionnalités développées. · L’ automatisation , la fabrication et le déploiement de la solution. · La présentation et la démonstration du produit à chaque fin de sprint. De formation supérieure en informatique, vous avez une appétence et idéalement …",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-11-28",
+   "derniere_vue": "2026-11-28",
+   "nouvelle": true
+  },
+  {
+   "id": "az-5981250478",
+   "source": "Adzuna",
+   "titre": "Développeuse / Développeur fullstack - Stage",
+   "entreprise": "Forums Talents Handicap",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-11-28",
+   "url": "https://www.adzuna.fr/details/5981250478?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Vos missions Durant votre stage, vous rejoignez nos équipes sur des projets clients ou internes et assistez activement nos équipes de développement. Avec l’aide de votre responsable, vous participez aux missions suivantes : Analyser les besoins et participer à la conception technique et fonctionnelle Participer au développement d'applications web en Java et Angular Contribuer à la mise en place de pipelines CI/CD et à l'intégration des nouvelles fonctionnalités dans l'infrastructure existante E…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-11-28",
+   "derniere_vue": "2026-11-28",
+   "nouvelle": true
+  },
+  {
+   "id": "az-5981250387",
+   "source": "Adzuna",
+   "titre": "Ingénieure / Ingénieur Cybersécurité GRC - Stage",
+   "entreprise": "Forums Talents Handicap",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-11-28",
+   "url": "https://www.adzuna.fr/details/5981250387?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Vos missions Analyse des risques liés à la sécurité des SI Contribution à la conformité (ISO 27001, RGPD, NIS2, DORA) Suivi des plans d’actions et indicateurs GRC Participation à la sensibilisation cybersécurité Profil recherché: Votre profil Étudiant(e) en cybersécurité, informatique ou gestion des risques Connaissances en sécurité des SI et normes Rigueur, esprit d’analyse, bon relationnel Anglais B2 Quelques raisons de nous rejoindre Communauté d’experts : intégrez un réseau mondial de 15 00…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-11-28",
+   "derniere_vue": "2026-11-28",
+   "nouvelle": true
+  },
+  {
+   "id": "az-5981249211",
+   "source": "Adzuna",
+   "titre": "Ingénieure / Ingénieur Cloud Security - Stage",
+   "entreprise": "Forums Talents Handicap",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-11-28",
+   "url": "https://www.adzuna.fr/details/5981249211?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Vos missions Accompagné(e) par des experts Cloud et Cybersécurité, vous pourrez intervenir sur : L'analyse et l'amélioration de la sécurité des environnements Cloud La mise en œuvre de bonnes pratiques de sécurité sur les plateformes Cloud La sécurisation des environnements Kubernetes (AKS notamment) L'automatisation des contrôles et des processus de sécurité La réalisation d'audits techniques et d'analyses de risques La participation aux activités de veille technologique et cybersécurité La pr…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-11-28",
+   "derniere_vue": "2026-11-28",
+   "nouvelle": true
+  },
   {
    "id": "az-5978991416",
    "source": "Adzuna",
@@ -22,7 +119,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-27",
+   "derniere_vue": "2026-11-28",
    "nouvelle": true
   },
   {
@@ -41,7 +138,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-27",
+   "derniere_vue": "2026-11-28",
    "nouvelle": true
   },
   {
@@ -60,7 +157,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-27",
+   "derniere_vue": "2026-11-28",
    "nouvelle": true
   },
   {
@@ -79,7 +176,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-27",
+   "derniere_vue": "2026-11-28",
    "nouvelle": true
   },
   {
@@ -98,7 +195,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-27",
+   "derniere_vue": "2026-11-28",
    "nouvelle": true
   },
   {
@@ -117,7 +214,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-27",
+   "derniere_vue": "2026-11-28",
    "nouvelle": true
   },
   {
@@ -136,7 +233,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-27",
+   "derniere_vue": "2026-11-28",
    "nouvelle": true
   },
   {
@@ -155,7 +252,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-27",
+   "derniere_vue": "2026-11-28",
    "nouvelle": true
   },
   {
@@ -174,7 +271,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-27",
+   "derniere_vue": "2026-11-28",
    "nouvelle": true
   },
   {
@@ -185,7 +282,7 @@
    "lieu": "Nord",
    "departement": "59",
    "date": "2026-11-23",
-   "url": "https://www.adzuna.fr/details/5975993747?utm_medium=api&utm_source=7ff1560c",
+   "url": "https://www.adzuna.fr/land/ad/5975993747?se=loV_Ejfr8RG7MbUn8pf08Q&utm_medium=api&utm_source=7ff1560c&v=3858E2ED3D275569E81965F0D164524F0E064316",
    "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif. Vos missions * Analyse des risques lié…",
    "duree": {
     "categorie": "non_precisee",
@@ -193,7 +290,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-27",
+   "derniere_vue": "2026-11-28",
    "nouvelle": true
   },
   {
@@ -204,7 +301,7 @@
    "lieu": "Nord",
    "departement": "59",
    "date": "2026-11-23",
-   "url": "https://www.adzuna.fr/details/5975993746?utm_medium=api&utm_source=7ff1560c",
+   "url": "https://www.adzuna.fr/land/ad/5975993746?se=loV_Ejfr8RG7MbUn8pf08Q&utm_medium=api&utm_source=7ff1560c&v=A34225E1E5B4199FDCBD039832066EA9BB83E3B1",
    "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif. Vos missions Accompagné(e) par des exp…",
    "duree": {
     "categorie": "non_precisee",
@@ -212,7 +309,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-27",
+   "derniere_vue": "2026-11-28",
    "nouvelle": true
   },
   {
@@ -231,7 +328,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-27",
+   "derniere_vue": "2026-11-28",
    "nouvelle": true
   },
   {
@@ -250,26 +347,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-27",
-   "nouvelle": true
-  },
-  {
-   "id": "az-5971875032",
-   "source": "Adzuna",
-   "titre": "STAGE - Ingénieur Data & IA (F/H)",
-   "entreprise": "Thales",
-   "lieu": "Lambersart",
-   "departement": "59",
-   "date": "2026-11-19",
-   "url": "https://www.adzuna.fr/details/5971875032?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Lieu : Lille, France Construisons ensemble un avenir de confiance Thales est un leader mondial des hautes technologies spécialisé dans trois secteurs d’activité : Défense & Sécurité, Aéronautique & Spatial, et Cyber & Digital. Il développe des produits et solutions qui contribuent à un monde plus sûr, plus respectueux de l’environnement et plus inclusif. Le Groupe investit près de 4,5 milliards d’euros par an en Recherche & Développement, notamment dans des domaines clés de l’innovation tels qu…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-27",
+   "derniere_vue": "2026-11-28",
    "nouvelle": true
   },
   {
@@ -282,6 +360,25 @@
    "date": "2026-11-19",
    "url": "https://www.adzuna.fr/details/5971471470?utm_medium=api&utm_source=7ff1560c",
    "extrait": "Description de l'entreprise BPCE Solutions informatiques, c’est un acteur IT de référence implanté au cœur des territoires. Ce sont près de 2 600 femmes et hommes au service des Banques Populaires, des Caisses d’Epargne et de plusieurs métiers spécialisés du Groupe BPCE, 2e acteur bancaire en France. Nous imaginons et développons des solutions IT innovantes pour faciliter le quotidien de nos utilisateurs. Chaque jour, ce sont près de 1 français sur 2 qui utilisent nos solutions ! Entreprise inc…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-11-27",
+   "derniere_vue": "2026-11-28",
+   "nouvelle": true
+  },
+  {
+   "id": "az-5971875032",
+   "source": "Adzuna",
+   "titre": "STAGE - Ingénieur Data & IA (F/H)",
+   "entreprise": "Thales",
+   "lieu": "Lambersart",
+   "departement": "59",
+   "date": "2026-11-19",
+   "url": "https://www.adzuna.fr/details/5971875032?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Lieu : Lille, France Construisons ensemble un avenir de confiance Thales est un leader mondial des hautes technologies spécialisé dans trois secteurs d’activité : Défense & Sécurité, Aéronautique & Spatial, et Cyber & Digital. Il développe des produits et solutions qui contribuent à un monde plus sûr, plus respectueux de l’environnement et plus inclusif. Le Groupe investit près de 4,5 milliards d’euros par an en Recherche & Développement, notamment dans des domaines clés de l’innovation tels qu…",
    "duree": {
     "categorie": "non_precisee",
     "extrait": ""
@@ -307,7 +404,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-27",
+   "derniere_vue": "2026-11-28",
    "nouvelle": true
   },
   {
@@ -326,26 +423,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-27",
-   "nouvelle": true
-  },
-  {
-   "id": "az-5966437543",
-   "source": "Adzuna",
-   "titre": "Stage de programmation d'un outil de dépouillement des essais de validation usine F/H",
-   "entreprise": "Forums Talents Handicap",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-11-15",
-   "url": "https://www.adzuna.fr/details/5966437543?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Des essais de validation usine sont très régulièrement réalisés sur el site de Jeumont et nécessitent un dépouillement spécifique. Un programme, développé par IBEMG, existe mais il date de 2011, son contenu n'est pas connu (fonctionne comme une boîte noire) et des limites ont déjà été atteintes (notamment de capacité d'utilisation). le stage consistera à sortir du mode \"boîte noire\" et notamment: - à reprendre le programme Python de traitement des enregistrements d'essais - à comprendre précisé…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-27",
+   "derniere_vue": "2026-11-28",
    "nouvelle": true
   },
   {
@@ -358,6 +436,25 @@
    "date": "2026-11-15",
    "url": "https://www.adzuna.fr/details/5966436484?utm_medium=api&utm_source=7ff1560c",
    "extrait": "SIMULIA Manatee est un logiciel de simulation et de contrôle du bruit d'origine magnétique des machines électriques. Il permet aux ingénieurs en génie électrique, en mécanique et en vibro-acoustique de collaborer efficacement et de concevoir des systèmes électriques silencieux en réduisant le coût de fabrication des prototypes. L'équipe est composée d'une quinzaine de personnes réparties entre responsabilités développement, scientifique et qualité. Au sein de l'équipe R&D de SIMULIA Manatee, vo…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-11-27",
+   "derniere_vue": "2026-11-28",
+   "nouvelle": true
+  },
+  {
+   "id": "az-5966437543",
+   "source": "Adzuna",
+   "titre": "Stage de programmation d'un outil de dépouillement des essais de validation usine F/H",
+   "entreprise": "Forums Talents Handicap",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-11-15",
+   "url": "https://www.adzuna.fr/details/5966437543?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Des essais de validation usine sont très régulièrement réalisés sur el site de Jeumont et nécessitent un dépouillement spécifique. Un programme, développé par IBEMG, existe mais il date de 2011, son contenu n'est pas connu (fonctionne comme une boîte noire) et des limites ont déjà été atteintes (notamment de capacité d'utilisation). le stage consistera à sortir du mode \"boîte noire\" et notamment: - à reprendre le programme Python de traitement des enregistrements d'essais - à comprendre précisé…",
    "duree": {
     "categorie": "non_precisee",
     "extrait": ""
@@ -383,7 +480,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-27",
+   "derniere_vue": "2026-11-28",
    "nouvelle": true
   },
   {
@@ -402,7 +499,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-27",
+   "derniere_vue": "2026-11-28",
    "nouvelle": true
   },
   {
@@ -421,7 +518,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-27",
+   "derniere_vue": "2026-11-28",
    "nouvelle": true
   },
   {
@@ -459,7 +556,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-27",
+   "derniere_vue": "2026-11-28",
    "nouvelle": true
   },
   {
@@ -499,7 +596,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-27",
+   "derniere_vue": "2026-11-28",
    "nouvelle": true
   },
   {
@@ -518,7 +615,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-27",
+   "derniere_vue": "2026-11-28",
    "nouvelle": true
   },
   {
@@ -537,7 +634,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-27",
+   "derniere_vue": "2026-11-28",
    "nouvelle": true
   }
  ]
