@@ -1,8 +1,8 @@
 {
- "mis_a_jour": "2026-11-29T14:25+00:00",
+ "mis_a_jour": "2026-11-30T17:09+00:00",
  "version_regles": 3,
  "sources": {
-  "Adzuna": "1164 offres lues",
+  "Adzuna": "1185 offres lues",
   "Jooble": "non configurée (clé manquante)"
  },
  "offres": [
@@ -24,7 +24,7 @@
     "Vise aussi Bac+4/5"
    ],
    "premiere_vue": "2026-11-28",
-   "derniere_vue": "2026-11-29",
+   "derniere_vue": "2026-11-30",
    "nouvelle": true
   },
   {
@@ -43,7 +43,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-28",
-   "derniere_vue": "2026-11-29",
+   "derniere_vue": "2026-11-30",
    "nouvelle": true
   },
   {
@@ -62,7 +62,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-28",
-   "derniere_vue": "2026-11-29",
+   "derniere_vue": "2026-11-30",
    "nouvelle": true
   },
   {
@@ -81,7 +81,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-28",
-   "derniere_vue": "2026-11-29",
+   "derniere_vue": "2026-11-30",
    "nouvelle": true
   },
   {
@@ -100,7 +100,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-28",
-   "derniere_vue": "2026-11-29",
+   "derniere_vue": "2026-11-30",
    "nouvelle": true
   },
   {
@@ -119,8 +119,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-29",
-   "nouvelle": true
+   "derniere_vue": "2026-11-30",
+   "nouvelle": false
   },
   {
    "id": "az-5978991141",
@@ -138,8 +138,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-29",
-   "nouvelle": true
+   "derniere_vue": "2026-11-30",
+   "nouvelle": false
   },
   {
    "id": "az-5978991033",
@@ -157,8 +157,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-29",
-   "nouvelle": true
+   "derniere_vue": "2026-11-30",
+   "nouvelle": false
   },
   {
    "id": "az-5978991080",
@@ -176,8 +176,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-29",
-   "nouvelle": true
+   "derniere_vue": "2026-11-30",
+   "nouvelle": false
   },
   {
    "id": "az-5978585023",
@@ -195,8 +195,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-29",
-   "nouvelle": true
+   "derniere_vue": "2026-11-30",
+   "nouvelle": false
   },
   {
    "id": "az-5978348531",
@@ -214,8 +214,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-29",
-   "nouvelle": true
+   "derniere_vue": "2026-11-30",
+   "nouvelle": false
   },
   {
    "id": "az-5978348055",
@@ -233,8 +233,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-29",
-   "nouvelle": true
+   "derniere_vue": "2026-11-30",
+   "nouvelle": false
   },
   {
    "id": "az-5977009774",
@@ -252,8 +252,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-29",
-   "nouvelle": true
+   "derniere_vue": "2026-11-30",
+   "nouvelle": false
   },
   {
    "id": "az-5977009733",
@@ -271,8 +271,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-29",
-   "nouvelle": true
+   "derniere_vue": "2026-11-30",
+   "nouvelle": false
   },
   {
    "id": "az-5975993747",
@@ -282,7 +282,7 @@
    "lieu": "Nord",
    "departement": "59",
    "date": "2026-11-23",
-   "url": "https://www.adzuna.fr/details/5975993747?utm_medium=api&utm_source=7ff1560c",
+   "url": "https://www.adzuna.fr/land/ad/5975993747?se=IGlL5-Ds8RGcKPwAAL_ZKg&utm_medium=api&utm_source=7ff1560c&v=3858E2ED3D275569E81965F0D164524F0E064316",
    "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif. Vos missions * Analyse des risques lié…",
    "duree": {
     "categorie": "non_precisee",
@@ -290,8 +290,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-29",
-   "nouvelle": true
+   "derniere_vue": "2026-11-30",
+   "nouvelle": false
   },
   {
    "id": "az-5975993746",
@@ -301,7 +301,7 @@
    "lieu": "Nord",
    "departement": "59",
    "date": "2026-11-23",
-   "url": "https://www.adzuna.fr/details/5975993746?utm_medium=api&utm_source=7ff1560c",
+   "url": "https://www.adzuna.fr/land/ad/5975993746?se=IGlL5-Ds8RGcKPwAAL_ZKg&utm_medium=api&utm_source=7ff1560c&v=A34225E1E5B4199FDCBD039832066EA9BB83E3B1",
    "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif. Vos missions Accompagné(e) par des exp…",
    "duree": {
     "categorie": "non_precisee",
@@ -309,8 +309,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-29",
-   "nouvelle": true
+   "derniere_vue": "2026-11-30",
+   "nouvelle": false
   },
   {
    "id": "az-5974211995",
@@ -328,8 +328,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-29",
-   "nouvelle": true
+   "derniere_vue": "2026-11-30",
+   "nouvelle": false
   },
   {
    "id": "az-5973940108",
@@ -347,8 +347,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-29",
-   "nouvelle": true
+   "derniere_vue": "2026-11-30",
+   "nouvelle": false
   },
   {
    "id": "az-5971471470",
@@ -366,8 +366,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-29",
-   "nouvelle": true
+   "derniere_vue": "2026-11-30",
+   "nouvelle": false
   },
   {
    "id": "az-5971875032",
@@ -386,7 +386,7 @@
    "niveau": [],
    "premiere_vue": "2026-11-27",
    "derniere_vue": "2026-11-27",
-   "nouvelle": true
+   "nouvelle": false
   },
   {
    "id": "az-5969977755",
@@ -404,8 +404,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-29",
-   "nouvelle": true
+   "derniere_vue": "2026-11-30",
+   "nouvelle": false
   },
   {
    "id": "az-5968885487",
@@ -423,8 +423,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-29",
-   "nouvelle": true
+   "derniere_vue": "2026-11-30",
+   "nouvelle": false
   },
   {
    "id": "az-5966436484",
@@ -442,8 +442,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-29",
-   "nouvelle": true
+   "derniere_vue": "2026-11-30",
+   "nouvelle": false
   },
   {
    "id": "az-5966437543",
@@ -462,7 +462,7 @@
    "niveau": [],
    "premiere_vue": "2026-11-27",
    "derniere_vue": "2026-11-27",
-   "nouvelle": true
+   "nouvelle": false
   },
   {
    "id": "az-5965600507",
@@ -480,8 +480,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-29",
-   "nouvelle": true
+   "derniere_vue": "2026-11-30",
+   "nouvelle": false
   },
   {
    "id": "az-5964544636",
@@ -499,8 +499,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-29",
-   "nouvelle": true
+   "derniere_vue": "2026-11-30",
+   "nouvelle": false
   },
   {
    "id": "az-5961482786",
@@ -518,8 +518,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-29",
-   "nouvelle": true
+   "derniere_vue": "2026-11-30",
+   "nouvelle": false
   },
   {
    "id": "az-5961227509",
@@ -538,7 +538,7 @@
    "niveau": [],
    "premiere_vue": "2026-11-27",
    "derniere_vue": "2026-11-27",
-   "nouvelle": true
+   "nouvelle": false
   },
   {
    "id": "az-5957700928",
@@ -556,8 +556,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-29",
-   "nouvelle": true
+   "derniere_vue": "2026-11-30",
+   "nouvelle": false
   },
   {
    "id": "az-5955054780",
@@ -578,7 +578,7 @@
    ],
    "premiere_vue": "2026-11-27",
    "derniere_vue": "2026-11-27",
-   "nouvelle": true
+   "nouvelle": false
   },
   {
    "id": "az-5947703689",
@@ -597,7 +597,7 @@
    "niveau": [],
    "premiere_vue": "2026-11-27",
    "derniere_vue": "2026-11-29",
-   "nouvelle": true
+   "nouvelle": false
   },
   {
    "id": "az-5947703722",
@@ -616,7 +616,7 @@
    "niveau": [],
    "premiere_vue": "2026-11-27",
    "derniere_vue": "2026-11-29",
-   "nouvelle": true
+   "nouvelle": false
   },
   {
    "id": "az-5937413204",
@@ -634,8 +634,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-29",
-   "nouvelle": true
+   "derniere_vue": "2026-11-30",
+   "nouvelle": false
   }
  ]
 }
