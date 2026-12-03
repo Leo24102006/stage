@@ -1,66 +1,123 @@
 {
- "mis_a_jour": "2026-12-02T00:02+00:00",
+ "mis_a_jour": "2026-12-03T05:18+00:00",
  "version_regles": 3,
  "sources": {
-  "Adzuna": "1202 offres lues",
+  "Adzuna": "1207 offres lues",
   "Jooble": "non configurée (clé manquante)"
  },
  "offres": [
   {
-   "id": "az-5984678590",
+   "id": "az-5986472963",
    "source": "Adzuna",
-   "titre": "Stage Software Engineer (H/F) – Lille",
-   "entreprise": "IPPON Technologies",
-   "lieu": "Nord",
+   "titre": "Stage : Développeur(euse) fullstack Java F/H",
+   "entreprise": "CGI",
+   "lieu": "Lille",
    "departement": "59",
-   "date": "2026-12-01",
-   "url": "https://www.adzuna.fr/details/5984678590?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "➡️ Le stage commencera par 2 mois de formation, afin de te familiariser avec notre environnement technique et nos pratiques : Java/Kotlin, Spring Boot, framework front (Angular, React ou Vue), tests automatisés, clean code, TDD/BDD. ➡️ Tu passeras ensuite 4 mois en mise en pratique, sur des projets clients ou internes. Tu pourras notamment développer des fonctionnalités front et back, écrire et maintenir des tests unitaires et d'intégration, participer à des revues de code et contribuer aux cho…",
+   "date": "2026-12-02",
+   "url": "https://www.adzuna.fr/details/5986472963?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Position Description: Nos équipes accompagnent les clients grands comptes lillois des secteurs retail, finance, service public et industrie sur des technologies variées et innovantes. CGI a choisi Lille pour implanter son centre d’excellence mondial pour le commerce et les services aux consommateurs. Tu rejoins CGI, leader mondial du conseil et des services numériques à Lille pour accompagner nos clients. Your future duties and responsibilities: - Monter en compétences sur les technologies Java…",
    "duree": {
     "categorie": "non_precisee",
     "extrait": ""
    },
    "niveau": [],
-   "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-02",
+   "premiere_vue": "2026-12-03",
+   "derniere_vue": "2026-12-03",
    "nouvelle": true
   },
   {
-   "id": "az-5984678588",
+   "id": "az-5986176357",
    "source": "Adzuna",
    "titre": "Stage Data Engineer / IA (H/F) – Lille",
    "entreprise": "IPPON Technologies",
    "lieu": "Nord",
    "departement": "59",
-   "date": "2026-12-01",
-   "url": "https://www.adzuna.fr/details/5984678588?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Ton stage ➡️ Le stage commencera par 2 mois de formation, afin de te familiariser avec notre environnement technique et nos outils : GCP, BigQuery, DBT, Databricks, Python, Airflow, Elementary, etc. ➡️ Tu passeras ensuite 4 mois en mise en pratique, sur des projets clients ou internes. Tu pourras notamment travailler sur l'industrialisation de plateformes Data, l'optimisation de processus ELT, la mise en place de solutions autour du Data Mesh ou encore la création de plateformes de Machine Lear…",
+   "date": "2026-12-02",
+   "url": "https://www.adzuna.fr/details/5986176357?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "IPPON, un cabinet de conseil né de la rencontre entre un Tech et un Judoka. Chez IPPON, notre ADN est profondément ancré dans les valeurs du sport et de la tech. Elles guident notre façon de travailler, de progresser et de construire des relations durables avec nos clients comme entre nous. Nos piliers : - Le dépassement de soi : un programme de mentoring structuré BlackBelt pour progresser en continu - Le collectif : des communautés d'expertises fortes et des interventions en équipe IPPON - Le…",
    "duree": {
     "categorie": "non_precisee",
     "extrait": ""
    },
    "niveau": [],
-   "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-02",
+   "premiere_vue": "2026-12-03",
+   "derniere_vue": "2026-12-03",
    "nouvelle": true
   },
   {
-   "id": "az-5971787531",
+   "id": "az-5986176384",
+   "source": "Adzuna",
+   "titre": "Stage Software Engineer (H/F) – Lille",
+   "entreprise": "IPPON Technologies",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-12-02",
+   "url": "https://www.adzuna.fr/details/5986176384?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "IPPON, un cabinet de conseil né de la rencontre entre un Tech et un Judoka. Chez IPPON, notre ADN est profondément ancré dans les valeurs du sport et de la tech. Elles guident notre façon de travailler, de progresser et de construire des relations durables avec nos clients comme entre nous. Nos piliers : - Le dépassement de soi : un programme de mentoring structuré BlackBelt pour progresser en continu - Le collectif : des communautés d'expertises fortes et des interventions en équipe IPPON - Le…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-03",
+   "derniere_vue": "2026-12-03",
+   "nouvelle": true
+  },
+  {
+   "id": "az-5986056602",
+   "source": "Adzuna",
+   "titre": "Développeuse / Développeur fullstack - Stage H/F (Stage)",
+   "entreprise": "CAPGEMINI FRANCE",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-12-02",
+   "url": "https://www.adzuna.fr/land/ad/5986056602?se=RG0pBdnu8RGFFK6QArUgFg&utm_medium=api&utm_source=7ff1560c&v=607702AE1B0D4C0BAE76B3F53C6E66DF0B5E8970",
+   "extrait": "Chez Sogeti, la technologie coule dans nos veines. C'est cet intérêt pour la technologie qui nous guide au quotidien et qui est reflété dans notre slogan \" Made In Tech \". Grâce à notre passion commune pour la technologie, à notre culture entrepreneuriale et à l'importance que nous accordons à la formation continue, nous mettrons tout en oeuvre pour vous accompagner à libérer votre plein potentiel. Vos missions Durant votre stage, vous rejoignez nos équipes sur des projets clients ou internes e…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-03",
+   "derniere_vue": "2026-12-03",
+   "nouvelle": true
+  },
+  {
+   "id": "az-5984494951",
    "source": "Adzuna",
    "titre": "Ingénieure / Ingénieur Cloud Security - Stage H/F (Stage)",
    "entreprise": "CAPGEMINI FRANCE",
    "lieu": "Nord",
    "departement": "59",
-   "date": "2026-11-19",
-   "url": "https://www.adzuna.fr/details/5971787531?utm_medium=api&utm_source=7ff1560c",
+   "date": "2026-12-01",
+   "url": "https://www.adzuna.fr/land/ad/5984494951?se=RG0pBdnu8RGFFK6QArUgFg&utm_medium=api&utm_source=7ff1560c&v=C8DF0F3C5C09FA60A5AFFDC001DE64FC138F3966",
    "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif. Vos missions Accompagné(e) par des exp…",
    "duree": {
     "categorie": "non_precisee",
     "extrait": ""
    },
    "niveau": [],
-   "premiere_vue": "2026-12-02",
-   "derniere_vue": "2026-12-02",
+   "premiere_vue": "2026-12-03",
+   "derniere_vue": "2026-12-03",
+   "nouvelle": true
+  },
+  {
+   "id": "az-5976870406",
+   "source": "Adzuna",
+   "titre": "Ingénieure / Ingénieur IA & Automatisation H/F (Stage)",
+   "entreprise": "CAPGEMINI FRANCE",
+   "lieu": "Lille-Nord",
+   "departement": "59",
+   "date": "2026-11-24",
+   "url": "https://www.adzuna.fr/land/ad/5976870406?se=OlffD9nu8RGae8sIyluaHA&utm_medium=api&utm_source=7ff1560c&v=66674389EE345269D177979C5CF3DAE36DE38816",
+   "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif * Identification des opportunités d'aut…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-03",
+   "derniere_vue": "2026-12-03",
    "nouvelle": true
   },
   {
@@ -81,7 +138,7 @@
     "Vise aussi Bac+4/5"
    ],
    "premiere_vue": "2026-11-28",
-   "derniere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-03",
    "nouvelle": false
   },
   {
@@ -100,7 +157,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-28",
-   "derniere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-03",
    "nouvelle": false
   },
   {
@@ -119,7 +176,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-28",
-   "derniere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-03",
    "nouvelle": false
   },
   {
@@ -138,7 +195,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-28",
-   "derniere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-03",
    "nouvelle": false
   },
   {
@@ -157,7 +214,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-28",
-   "derniere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-03",
    "nouvelle": false
   },
   {
@@ -176,7 +233,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-03",
    "nouvelle": false
   },
   {
@@ -195,7 +252,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-03",
    "nouvelle": false
   },
   {
@@ -214,7 +271,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-03",
    "nouvelle": false
   },
   {
@@ -233,26 +290,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-02",
-   "nouvelle": false
-  },
-  {
-   "id": "az-5978585023",
-   "source": "Adzuna",
-   "titre": "Développeuse / Développeur fullstack - Stage H/F (Stage)",
-   "entreprise": "CAPGEMINI FRANCE",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-11-25",
-   "url": "https://www.adzuna.fr/details/5978585023?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Chez Sogeti, la technologie coule dans nos veines. C'est cet intérêt pour la technologie qui nous guide au quotidien et qui est reflété dans notre slogan \" Made In Tech \". Grâce à notre passion commune pour la technologie, à notre culture entrepreneuriale et à l'importance que nous accordons à la formation continue, nous mettrons tout en oeuvre pour vous accompagner à libérer votre plein potentiel. Vos missions Durant votre stage, vous rejoignez nos équipes sur des projets clients ou internes e…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-03",
    "nouvelle": false
   },
   {
@@ -271,7 +309,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-03",
    "nouvelle": false
   },
   {
@@ -290,26 +328,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-02",
-   "nouvelle": false
-  },
-  {
-   "id": "az-5977009733",
-   "source": "Adzuna",
-   "titre": "Stage : Stage – Data Engineer (F/H) – Lille",
-   "entreprise": "Caisse d'Epargne",
-   "lieu": "Villeneuve-d'Ascq",
-   "departement": "59",
-   "date": "2026-11-24",
-   "url": "https://www.adzuna.fr/details/5977009733?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Description de l'entreprise BPCE Solutions informatiques, c’est un acteur IT de référence implanté au cœur des territoires. Ce sont près de 2 600 femmes et hommes au service des Banques Populaires, des Caisses d’Epargne et de plusieurs métiers spécialisés du Groupe BPCE, 2e acteur bancaire en France. Nous imaginons et développons des solutions IT innovantes pour faciliter le quotidien de nos utilisateurs. Chaque jour, ce sont près de 1 français sur 2 qui utilisent nos solutions ! Entreprise inc…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-03",
    "nouvelle": false
   },
   {
@@ -328,7 +347,26 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-30",
+   "derniere_vue": "2026-12-03",
+   "nouvelle": false
+  },
+  {
+   "id": "az-5977009733",
+   "source": "Adzuna",
+   "titre": "Stage : Stage – Data Engineer (F/H) – Lille",
+   "entreprise": "Caisse d'Epargne",
+   "lieu": "Villeneuve-d'Ascq",
+   "departement": "59",
+   "date": "2026-11-24",
+   "url": "https://www.adzuna.fr/details/5977009733?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Description de l'entreprise BPCE Solutions informatiques, c’est un acteur IT de référence implanté au cœur des territoires. Ce sont près de 2 600 femmes et hommes au service des Banques Populaires, des Caisses d’Epargne et de plusieurs métiers spécialisés du Groupe BPCE, 2e acteur bancaire en France. Nous imaginons et développons des solutions IT innovantes pour faciliter le quotidien de nos utilisateurs. Chaque jour, ce sont près de 1 français sur 2 qui utilisent nos solutions ! Entreprise inc…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-11-27",
+   "derniere_vue": "2026-12-03",
    "nouvelle": false
   },
   {
@@ -339,7 +377,7 @@
    "lieu": "Nord",
    "departement": "59",
    "date": "2026-11-23",
-   "url": "https://www.adzuna.fr/land/ad/5975993747?se=Ohvr0ePt8RGCVKvD_uTuqg&utm_medium=api&utm_source=7ff1560c&v=3858E2ED3D275569E81965F0D164524F0E064316",
+   "url": "https://www.adzuna.fr/land/ad/5975993747?se=tGENEtnu8RGae8sIyluaHA&utm_medium=api&utm_source=7ff1560c&v=3858E2ED3D275569E81965F0D164524F0E064316",
    "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif. Vos missions * Analyse des risques lié…",
    "duree": {
     "categorie": "non_precisee",
@@ -347,7 +385,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-03",
    "nouvelle": false
   },
   {
@@ -366,26 +404,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-02",
-   "nouvelle": false
-  },
-  {
-   "id": "az-5974211995",
-   "source": "Adzuna",
-   "titre": "Ingénieure / Ingénieur IA & Automatisation H/F (Stage)",
-   "entreprise": "CAPGEMINI FRANCE",
-   "lieu": "Lille-Nord",
-   "departement": "59",
-   "date": "2026-11-21",
-   "url": "https://www.adzuna.fr/details/5974211995?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif * Identification des opportunités d'aut…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-30",
+   "derniere_vue": "2026-12-03",
    "nouvelle": false
   },
   {
@@ -404,7 +423,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-03",
    "nouvelle": false
   },
   {
@@ -442,7 +461,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-03",
    "nouvelle": false
   },
   {
@@ -461,7 +480,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-03",
    "nouvelle": false
   },
   {
@@ -480,7 +499,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-03",
    "nouvelle": false
   },
   {
@@ -556,7 +575,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-03",
    "nouvelle": false
   },
   {
@@ -594,7 +613,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-03",
    "nouvelle": false
   },
   {
@@ -634,7 +653,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-03",
    "nouvelle": false
   }
  ]
