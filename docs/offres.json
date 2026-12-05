@@ -1,11 +1,106 @@
 {
- "mis_a_jour": "2026-12-04T06:08+00:00",
+ "mis_a_jour": "2026-12-05T14:30+00:00",
  "version_regles": 3,
  "sources": {
-  "Adzuna": "1203 offres lues",
+  "Adzuna": "1197 offres lues",
   "Jooble": "non configurée (clé manquante)"
  },
  "offres": [
+  {
+   "id": "az-5990945888",
+   "source": "Adzuna",
+   "titre": "Stage : Stage - Développeur .Net - Lille H/F",
+   "entreprise": "Stage",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-12-05",
+   "url": "https://www.adzuna.fr/details/5990945888?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Le Groupe SII intervient dans le secteur de l'ingénierie et de l'innovation auprès de grands comptes. En 2026, l'entreprise a décroché le label Great Place To Work® pour la 9ème année de suite. Engagée avec la signature de la Charte d'engagement LGBT aux côtés de l'Association l'autre Cercle, SII est également reconnue entreprise Handi-accueillante. Dans le cadre des prestations d'un client, une équipe dédiée gère un portail SharePoint en prenant en charge l'étude des besoins, le déploiement de…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-05",
+   "derniere_vue": "2026-12-05",
+   "nouvelle": true
+  },
+  {
+   "id": "az-5990945896",
+   "source": "Adzuna",
+   "titre": "Stage : Stage Testeur H/F",
+   "entreprise": "Stage",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-12-05",
+   "url": "https://www.adzuna.fr/details/5990945896?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Le Groupe SII intervient dans le domaine de l'ingénierie et de l'innovation auprès de grands comptes. Entreprise Handi-accueillante et signataire de la Charte d'engagement LGBT avec l'Association l'autre Cercle, SII France est labellisée Great Place To Work® en 2026 pour la 9ème année consécutive. La société s'appuie sur la devise Let's Tech Together pour valoriser un cadre collectif, inclusif, axé sur le développement des compétences, l'autonomie et l'expérimentation. Dans le cadre de ce stage…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-05",
+   "derniere_vue": "2026-12-05",
+   "nouvelle": true
+  },
+  {
+   "id": "az-5990945256",
+   "source": "Adzuna",
+   "titre": "Stage : Stage Chargé de Communication Interne Data & IA H/F",
+   "entreprise": "Stage",
+   "lieu": "Lille-Sud-Est",
+   "departement": "59",
+   "date": "2026-12-05",
+   "url": "https://www.adzuna.fr/details/5990945256?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Défi RH, cabinet de recrutement spécialisé dans l'emploi des personnes en situation de handicap, intervient pour le compte d'une structure qui rassemble des sociétés de vente de biens de consommation. Le poste s'intègre au sein d'un collectif axé sur les projets d'Intelligence Artificielle et de Data, au sein d'une équipe dynamique évoluant dans un cadre international. · Écrire et mettre en valeur des contenus éditoriaux exposant les initiatives Data et IA, leurs applications ainsi que leurs av…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-05",
+   "derniere_vue": "2026-12-05",
+   "nouvelle": true
+  },
+  {
+   "id": "az-5990950799",
+   "source": "Adzuna",
+   "titre": "Stage : Stage Evaluation de Logiciels de Simulations Fluidiques H/F",
+   "entreprise": "Stage",
+   "lieu": "Fruges",
+   "departement": "62",
+   "date": "2026-12-05",
+   "url": "https://www.adzuna.fr/details/5990950799?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Le CETIM met à disposition de son personnel un cadre professionnel stimulant ainsi que des occasions de prendre part à des initiatives d'envergure liées à l'industrie du futur et au développement durable. Son pôle « Fluid And Sealing Technologies » intervient auprès des acteurs industriels dans des domaines variés : ingénierie d'évaluation des fuites, essais d'équipements, simulations thermofluidiques et recalage calculs/essais, caractérisation, qualification, analyse de défaillances et étude d…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-05",
+   "derniere_vue": "2026-12-05",
+   "nouvelle": true
+  },
+  {
+   "id": "az-5990942493",
+   "source": "Adzuna",
+   "titre": "Stage : Développeuse / Développeur fullstack - Stage H/F (Stage)",
+   "entreprise": "Stage",
+   "lieu": "Calais-Centre",
+   "departement": "62",
+   "date": "2026-12-05",
+   "url": "https://www.adzuna.fr/details/5990942493?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Chez Sogeti, la technologie coule dans nos veines. C'est cet intérêt pour la technologie qui nous guide au quotidien et qui est reflété dans notre slogan \" Made In Tech \". Grâce à notre passion commune pour la technologie, à notre culture entrepreneuriale et à l'importance que nous accordons à la formation continue, nous mettrons tout en oeuvre pour vous accompagner à libérer votre plein potentiel. Vos missions Durant votre stage, vous rejoignez nos équipes sur des projets clients ou internes e…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-05",
+   "derniere_vue": "2026-12-05",
+   "nouvelle": true
+  },
   {
    "id": "az-5988287923",
    "source": "Adzuna",
@@ -22,7 +117,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-04",
+   "derniere_vue": "2026-12-05",
    "nouvelle": true
   },
   {
@@ -41,7 +136,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-04",
+   "derniere_vue": "2026-12-05",
    "nouvelle": true
   },
   {
@@ -60,7 +155,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-04",
+   "derniere_vue": "2026-12-05",
    "nouvelle": true
   },
   {
@@ -98,7 +193,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-04",
+   "derniere_vue": "2026-12-05",
    "nouvelle": true
   },
   {
@@ -117,7 +212,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-04",
+   "derniere_vue": "2026-12-05",
    "nouvelle": true
   },
   {
@@ -128,7 +223,7 @@
    "lieu": "Nord",
    "departement": "59",
    "date": "2026-12-02",
-   "url": "https://www.adzuna.fr/land/ad/5986056602?se=ND3KFKnv8RGj_rDLpASndw&utm_medium=api&utm_source=7ff1560c&v=607702AE1B0D4C0BAE76B3F53C6E66DF0B5E8970",
+   "url": "https://www.adzuna.fr/land/ad/5986056602?se=NGIHhLjw8RGd1eR7L6ukCA&utm_medium=api&utm_source=7ff1560c&v=607702AE1B0D4C0BAE76B3F53C6E66DF0B5E8970",
    "extrait": "Chez Sogeti, la technologie coule dans nos veines. C'est cet intérêt pour la technologie qui nous guide au quotidien et qui est reflété dans notre slogan \" Made In Tech \". Grâce à notre passion commune pour la technologie, à notre culture entrepreneuriale et à l'importance que nous accordons à la formation continue, nous mettrons tout en oeuvre pour vous accompagner à libérer votre plein potentiel. Vos missions Durant votre stage, vous rejoignez nos équipes sur des projets clients ou internes e…",
    "duree": {
     "categorie": "non_precisee",
@@ -136,7 +231,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-04",
+   "derniere_vue": "2026-12-05",
    "nouvelle": true
   },
   {
@@ -166,7 +261,7 @@
    "lieu": "Lille-Nord",
    "departement": "59",
    "date": "2026-11-24",
-   "url": "https://www.adzuna.fr/land/ad/5976870406?se=TFdGIKnv8RGnrKHPjz-vWw&utm_medium=api&utm_source=7ff1560c&v=66674389EE345269D177979C5CF3DAE36DE38816",
+   "url": "https://www.adzuna.fr/land/ad/5976870406?se=yJO5jrjw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=7ff1560c&v=66674389EE345269D177979C5CF3DAE36DE38816",
    "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif * Identification des opportunités d'aut…",
    "duree": {
     "categorie": "non_precisee",
@@ -174,7 +269,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-04",
+   "derniere_vue": "2026-12-05",
    "nouvelle": true
   },
   {
@@ -195,7 +290,7 @@
     "Vise aussi Bac+4/5"
    ],
    "premiere_vue": "2026-11-28",
-   "derniere_vue": "2026-12-04",
+   "derniere_vue": "2026-12-05",
    "nouvelle": false
   },
   {
@@ -214,7 +309,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-28",
-   "derniere_vue": "2026-12-04",
+   "derniere_vue": "2026-12-05",
    "nouvelle": false
   },
   {
@@ -233,7 +328,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-28",
-   "derniere_vue": "2026-12-04",
+   "derniere_vue": "2026-12-05",
    "nouvelle": false
   },
   {
@@ -252,7 +347,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-28",
-   "derniere_vue": "2026-12-04",
+   "derniere_vue": "2026-12-05",
    "nouvelle": false
   },
   {
@@ -271,7 +366,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-28",
-   "derniere_vue": "2026-12-04",
+   "derniere_vue": "2026-12-05",
    "nouvelle": false
   },
   {
@@ -290,7 +385,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-04",
+   "derniere_vue": "2026-12-05",
    "nouvelle": false
   },
   {
@@ -309,7 +404,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-04",
+   "derniere_vue": "2026-12-05",
    "nouvelle": false
   },
   {
@@ -328,7 +423,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-04",
+   "derniere_vue": "2026-12-05",
    "nouvelle": false
   },
   {
@@ -347,7 +442,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-04",
+   "derniere_vue": "2026-12-05",
    "nouvelle": false
   },
   {
@@ -366,7 +461,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-04",
+   "derniere_vue": "2026-12-05",
    "nouvelle": false
   },
   {
@@ -385,7 +480,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-04",
+   "derniere_vue": "2026-12-05",
    "nouvelle": false
   },
   {
@@ -404,7 +499,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-04",
+   "derniere_vue": "2026-12-05",
    "nouvelle": false
   },
   {
@@ -423,7 +518,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-04",
+   "derniere_vue": "2026-12-05",
    "nouvelle": false
   },
   {
@@ -484,25 +579,6 @@
    "nouvelle": false
   },
   {
-   "id": "az-5971875032",
-   "source": "Adzuna",
-   "titre": "STAGE - Ingénieur Data & IA (F/H)",
-   "entreprise": "Thales",
-   "lieu": "Lambersart",
-   "departement": "59",
-   "date": "2026-11-19",
-   "url": "https://www.adzuna.fr/details/5971875032?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Lieu : Lille, France Construisons ensemble un avenir de confiance Thales est un leader mondial des hautes technologies spécialisé dans trois secteurs d’activité : Défense & Sécurité, Aéronautique & Spatial, et Cyber & Digital. Il développe des produits et solutions qui contribuent à un monde plus sûr, plus respectueux de l’environnement et plus inclusif. Le Groupe investit près de 4,5 milliards d’euros par an en Recherche & Développement, notamment dans des domaines clés de l’innovation tels qu…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-27",
-   "nouvelle": false
-  },
-  {
    "id": "az-5969977755",
    "source": "Adzuna",
    "titre": "Stage/alternance Chargé(e) d'accompagnement à l'adoption de l'IA",
@@ -518,7 +594,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-04",
+   "derniere_vue": "2026-12-05",
    "nouvelle": false
   },
   {
@@ -556,26 +632,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-04",
-   "nouvelle": false
-  },
-  {
-   "id": "az-5966437543",
-   "source": "Adzuna",
-   "titre": "Stage de programmation d'un outil de dépouillement des essais de validation usine F/H",
-   "entreprise": "Forums Talents Handicap",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-11-15",
-   "url": "https://www.adzuna.fr/details/5966437543?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Des essais de validation usine sont très régulièrement réalisés sur el site de Jeumont et nécessitent un dépouillement spécifique. Un programme, développé par IBEMG, existe mais il date de 2011, son contenu n'est pas connu (fonctionne comme une boîte noire) et des limites ont déjà été atteintes (notamment de capacité d'utilisation). le stage consistera à sortir du mode \"boîte noire\" et notamment: - à reprendre le programme Python de traitement des enregistrements d'essais - à comprendre précisé…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-27",
+   "derniere_vue": "2026-12-05",
    "nouvelle": false
   },
   {
@@ -636,25 +693,6 @@
    "nouvelle": false
   },
   {
-   "id": "az-5961227509",
-   "source": "Adzuna",
-   "titre": "Stagiaire Reporting et Analyse de Données Environnementales F/H",
-   "entreprise": "VINCI CONSTRUCTION",
-   "lieu": "Roubaix",
-   "departement": "59",
-   "date": "2026-11-11",
-   "url": "https://www.adzuna.fr/details/5961227509?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Dans le cadre des activités du Service Qualité Environnement des Délégations Bâtiment Nord-Est et ANSC de VINCI Construction en France, nous recherchons un(e) stagiaire Data / Reporting Environnemental pour accompagner nos équipes dans l'amélioration de la gestion, de l'analyse et de la valorisation de nos données environnementales. Vos missions Encadré(e) par le Service Qualité Environnement, vous participerez activement à la structuration et à l'exploitation des données nécessaires au pilotag…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-27",
-   "nouvelle": false
-  },
-  {
    "id": "az-5957700928",
    "source": "Adzuna",
    "titre": "Stage Ingénieur Cybersecurité et IA F/H",
@@ -670,28 +708,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-04",
-   "nouvelle": false
-  },
-  {
-   "id": "az-5955054780",
-   "source": "Adzuna",
-   "titre": "Développeur Java (F/H) - Stage M1/ 4ème année cycle ingénieur - CDI",
-   "entreprise": "Collective.work",
-   "lieu": "La-Madeleine",
-   "departement": "59",
-   "date": "2026-11-06",
-   "url": "https://www.adzuna.fr/details/5955054780?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Description du poste Tu es actuellement en Master 1 ou en 2e année de cycle ingénieur en informatique et tu recherches un stage ? Tu souhaites mettre en pratique tes connaissances, découvrir le quotidien d'un développeur et progresser au contact d'une équipe expérimentée ? Tu es au bon endroit pour rejoindre Nextoo ! Chez Nextoo , nous accueillons régulièrement des étudiants dans le cadre de leur cursus et nous avons à cœur de les accompagner dans leurs premiers pas dans le monde professionnel…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [
-    "Vise aussi Bac+4/5"
-   ],
-   "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-11-27",
+   "derniere_vue": "2026-12-05",
    "nouvelle": false
   },
   {
@@ -710,7 +727,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-04",
+   "derniere_vue": "2026-12-05",
    "nouvelle": false
   }
  ]
