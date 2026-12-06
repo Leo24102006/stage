@@ -1,11 +1,220 @@
 {
- "mis_a_jour": "2026-12-05T14:30+00:00",
+ "mis_a_jour": "2026-12-06T14:32+00:00",
  "version_regles": 3,
  "sources": {
-  "Adzuna": "1197 offres lues",
+  "Adzuna": "1207 offres lues",
   "Jooble": "non configurée (clé manquante)"
  },
  "offres": [
+  {
+   "id": "az-5991282737",
+   "source": "Adzuna",
+   "titre": "Développeuse / Développeur fullstack - Stage H/F (Stage)",
+   "entreprise": "CAPGEMINI FRANCE",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-12-05",
+   "url": "https://www.adzuna.fr/land/ad/5991282737?se=dO4x_4Hx8RGlo5GB12f8tg&utm_medium=api&utm_source=7ff1560c&v=A387A74E2648EF28BE5AD34CB0D290DE5783576A",
+   "extrait": "Chez Sogeti, la technologie coule dans nos veines. C'est cet intérêt pour la technologie qui nous guide au quotidien et qui est reflété dans notre slogan \" Made In Tech \". Grâce à notre passion commune pour la technologie, à notre culture entrepreneuriale et à l'importance que nous accordons à la formation continue, nous mettrons tout en oeuvre pour vous accompagner à libérer votre plein potentiel. Vos missions Durant votre stage, vous rejoignez nos équipes sur des projets clients ou internes e…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-06",
+   "nouvelle": true
+  },
+  {
+   "id": "az-5991275260",
+   "source": "Adzuna",
+   "titre": "Chargé de base de données en stage H/F (Stage)",
+   "entreprise": "WINSEARCH - LILLE INDUSTRIE",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-12-05",
+   "url": "https://www.adzuna.fr/land/ad/5991275260?se=AtA_4YHx8RGd66TepZIIPg&utm_medium=api&utm_source=7ff1560c&v=63CCB66D66AA716796CB0E8D4A7E9E0F141B32F4",
+   "extrait": "Winsearch est un cabinet de recrutement et de conseil en ressources humaines, spécialisé dans l'identification et l'accompagnement de profils qualifiés. Grâce à une approche humaine, experte et sur-mesure, nous accompagnons nos clients sur des recrutements ciblés, notamment dans les domaines de l'industrie. Implanté partout en France, notre cabinet se distingue par sa proximité avec les candidats et les entreprises, ainsi que par la qualité et la durabilité de nos recrutements. Dans le cadre du…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-06",
+   "nouvelle": true
+  },
+  {
+   "id": "az-5990949753",
+   "source": "Adzuna",
+   "titre": "Alternance : Stage - Alternance Chargé d'Accompagnement à l'Adoption de l'IA H/F",
+   "entreprise": "Stage",
+   "lieu": "Cysoing",
+   "departement": "59",
+   "date": "2026-12-05",
+   "url": "https://www.adzuna.fr/details/5990949753?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Bardahl a déployé Claude auprès de son personnel en tant qu'assistant d'intelligence artificielle de référence, après avoir organisé une formation initiale d'ordre général. L'objectif actuel consiste à concrétiser l'intégration de cet outil dans le quotidien professionnel de chacun, la réussite reposant sur le temps effectivement économisé par les équipes. Le poste dépend de la Direction des Systèmes d'Information, avec un encadrement direct assuré par le DSI, et implique des échanges avec les …",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-06",
+   "nouvelle": true
+  },
+  {
+   "id": "az-5990949687",
+   "source": "Adzuna",
+   "titre": "Stage : Ingénieure / Ingénieur IA & Automatisation H/F (Stage)",
+   "entreprise": "Stage",
+   "lieu": "Lille-Nord",
+   "departement": "59",
+   "date": "2026-12-05",
+   "url": "https://www.adzuna.fr/details/5990949687?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Rejoindre Capgemini permet de construire son parcours professionnel en accord avec ses projets, épaulé par un collectif international de spécialistes. L'entreprise œuvre à révéler le potentiel technologique auprès d'organisations majeures, tout en s'engageant pour un avenir durable et inclusif. Les activités prévues pour ce stage comprennent : · Repérage des possibilités d'automatisation via l'IA : étude des modes de fonctionnement actuels dans les départements Commerce, Management, Delivery et…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-06",
+   "nouvelle": true
+  },
+  {
+   "id": "az-5990949310",
+   "source": "Adzuna",
+   "titre": "Stage : Ingénieure / Ingénieur Cybersécurité GRC - Stage H/F (Stage)",
+   "entreprise": "Stage",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-12-05",
+   "url": "https://www.adzuna.fr/details/5990949310?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Intégrer Capgemini offre l'opportunité de construire son parcours professionnel avec l'aide d'une communauté internationale d'experts. L'entreprise accompagne de grandes organisations pour révéler la valeur de la technologie, tout en participant à l'édification d'un avenir plus durable et inclusif. Le groupe met en avant plusieurs atouts et engagements : · Un réseau d'experts réunissant 15 000 chefs et directeurs de projets à travers le monde. · Une politique d'évolution graduelle vers des fonc…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-06",
+   "nouvelle": true
+  },
+  {
+   "id": "az-5990947383",
+   "source": "Adzuna",
+   "titre": "Stage : Stage Création de contenu • Montage vidéo • Réseaux sociaux",
+   "entreprise": "Stage",
+   "lieu": "Lille-Sud-Est",
+   "departement": "59",
+   "date": "2026-12-05",
+   "url": "https://www.adzuna.fr/details/5990947383?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "MIKE OUD PARFUM RECRUTE UN(E) STAGIAIRE ! Création de contenu • Montage vidéo • Réseaux sociaux Lieu : Lille et métropole lilloise — en présentiel Durée : 1 semaine renouvelable, selon les disponibilités et les modalités de la convention de stage. Tu es passionné(e) par la vidéo, le montage et les réseaux sociaux ? Rejoins MIKE OUD PARFUM, une jeune marque spécialisée dans la parfumerie. Tes missions : · Participer aux tournages avec notre équipe. · Filmer nos parfums, nos décants et les coulis…",
+   "duree": {
+    "categorie": "trop_courte",
+    "extrait": "— en presentiel duree : 1 semaine"
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-06",
+   "nouvelle": true
+  },
+  {
+   "id": "az-5990947267",
+   "source": "Adzuna",
+   "titre": "Stage : Stage Chargé de Développement Fullstack H/F",
+   "entreprise": "Stage",
+   "lieu": "Lille-Sud-Est",
+   "departement": "59",
+   "date": "2026-12-05",
+   "url": "https://www.adzuna.fr/details/5990947267?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Pour le compte d'une structure réunissant des sociétés de distribution de biens de consommation, le cabinet Défi RH, spécialisé dans l'emploi des travailleurs en situation de handicap, gère le recrutement de 3 stagiaires Développeurs Full Stack (H/F). Ces intégrations s'inscrivent dans l'expansion des pôles Data, Cloud et Intelligence Artificielle. Chaque stagiaire sera affecté à un projet novateur déterminé et l'exercera à temps plein sur une durée de 6 mois. Trois projets distincts sont propo…",
+   "duree": {
+    "categorie": "trop_longue",
+    "extrait": "plein sur une duree de 6 mois"
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-06",
+   "nouvelle": true
+  },
+  {
+   "id": "az-5990945260",
+   "source": "Adzuna",
+   "titre": "Stage : Stage Chargé de Projet Événementiel & Pilotage Data H/F",
+   "entreprise": "Stage",
+   "lieu": "Lille-Sud-Est",
+   "departement": "59",
+   "date": "2026-12-05",
+   "url": "https://www.adzuna.fr/details/5990945260?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Défi RH, cabinet de recrutement spécialisé dans l'emploi des travailleurs handicapés, recrute pour un groupement d'entreprises du secteur des biens de consommation. Le poste s'intègre au pôle chargé de la coopération internationale, au sein d'une équipe dynamique évoluant dans un environnement multiculturel et menant des projets à forte visibilité. Le stage prévoit un encadrement de proximité pour accompagner la montée en compétences et faire découvrir les enjeux stratégiques associés aux parte…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-06",
+   "nouvelle": true
+  },
+  {
+   "id": "az-5990947817",
+   "source": "Adzuna",
+   "titre": "Stage : Stage de Programmation d'Un Outil de Dépouillement des Essais de Validation Usine H/F",
+   "entreprise": "Stage",
+   "lieu": "Bruay-la-Buissière",
+   "departement": "62",
+   "date": "2026-12-05",
+   "url": "https://www.adzuna.fr/details/5990947817?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Sur le site de Jeumont, la conduite très fréquente d'essais de validation usine requiert un dépouillement dédié. Un outil conçu en 2011 par IBEMG est actuellement en place, mais il opère comme une boîte noire dont le fonctionnement interne demeure méconnu et montre certaines limites, en particulier quant à sa capacité d'utilisation. L'objectif du stage est d'éclaircir le fonctionnement de cet outil en réalisant les activités suivantes : · Reprendre le script en Python servant au traitement des …",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-06",
+   "nouvelle": true
+  },
+  {
+   "id": "az-5990942676",
+   "source": "Adzuna",
+   "titre": "Stage : Ingénieure / Ingénieur Cloud Security - Stage H/F (Stage)",
+   "entreprise": "Stage",
+   "lieu": "Calais-Centre",
+   "departement": "62",
+   "date": "2026-12-05",
+   "url": "https://www.adzuna.fr/details/5990942676?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif. Vos missions Accompagné(e) par des exp…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-06",
+   "nouvelle": true
+  },
+  {
+   "id": "az-5973940828",
+   "source": "Adzuna",
+   "titre": "Stage : Stage - Développeur/se Java - Défense et Sécurité - Lille",
+   "entreprise": "Sopra-Steria",
+   "lieu": "Villeneuve-d'Ascq",
+   "departement": "59",
+   "date": "2026-11-21",
+   "url": "https://www.adzuna.fr/details/5973940828?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Description de l'entreprise Sopra Steria, acteur majeur de la Tech en Europe, avec 51 000 collaborateurs dans près de 30 pays, est reconnu pour ses activités de conseil, de services et solutions numériques. Il aide ses clients à mener leur transformation digitale et à obtenir des bénéfices concrets et durables. Le Groupe apporte une réponse globale aux enjeux de compétitivité des grandes entreprises et organisations, en combinant une connaissance approfondie des secteurs d’activité et des techn…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-06",
+   "nouvelle": true
+  },
   {
    "id": "az-5990945888",
    "source": "Adzuna",
@@ -22,7 +231,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-05",
+   "derniere_vue": "2026-12-06",
    "nouvelle": true
   },
   {
@@ -41,7 +250,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-05",
+   "derniere_vue": "2026-12-06",
    "nouvelle": true
   },
   {
@@ -60,7 +269,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-05",
+   "derniere_vue": "2026-12-06",
    "nouvelle": true
   },
   {
@@ -79,7 +288,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-05",
+   "derniere_vue": "2026-12-06",
    "nouvelle": true
   },
   {
@@ -98,7 +307,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-05",
+   "derniere_vue": "2026-12-06",
    "nouvelle": true
   },
   {
@@ -117,7 +326,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-05",
+   "derniere_vue": "2026-12-06",
    "nouvelle": true
   },
   {
@@ -136,7 +345,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-05",
+   "derniere_vue": "2026-12-06",
    "nouvelle": true
   },
   {
@@ -155,7 +364,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-05",
+   "derniere_vue": "2026-12-06",
    "nouvelle": true
   },
   {
@@ -193,8 +402,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-05",
-   "nouvelle": true
+   "derniere_vue": "2026-12-06",
+   "nouvelle": false
   },
   {
    "id": "az-5986176357",
@@ -212,27 +421,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-05",
-   "nouvelle": true
-  },
-  {
-   "id": "az-5986056602",
-   "source": "Adzuna",
-   "titre": "Développeuse / Développeur fullstack - Stage H/F (Stage)",
-   "entreprise": "CAPGEMINI FRANCE",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-12-02",
-   "url": "https://www.adzuna.fr/land/ad/5986056602?se=NGIHhLjw8RGd1eR7L6ukCA&utm_medium=api&utm_source=7ff1560c&v=607702AE1B0D4C0BAE76B3F53C6E66DF0B5E8970",
-   "extrait": "Chez Sogeti, la technologie coule dans nos veines. C'est cet intérêt pour la technologie qui nous guide au quotidien et qui est reflété dans notre slogan \" Made In Tech \". Grâce à notre passion commune pour la technologie, à notre culture entrepreneuriale et à l'importance que nous accordons à la formation continue, nous mettrons tout en oeuvre pour vous accompagner à libérer votre plein potentiel. Vos missions Durant votre stage, vous rejoignez nos équipes sur des projets clients ou internes e…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-05",
-   "nouvelle": true
+   "derniere_vue": "2026-12-06",
+   "nouvelle": false
   },
   {
    "id": "az-5986472963",
@@ -251,7 +441,7 @@
    "niveau": [],
    "premiere_vue": "2026-12-03",
    "derniere_vue": "2026-12-03",
-   "nouvelle": true
+   "nouvelle": false
   },
   {
    "id": "az-5976870406",
@@ -270,7 +460,7 @@
    "niveau": [],
    "premiere_vue": "2026-12-03",
    "derniere_vue": "2026-12-05",
-   "nouvelle": true
+   "nouvelle": false
   },
   {
    "id": "az-5981250827",
@@ -290,7 +480,7 @@
     "Vise aussi Bac+4/5"
    ],
    "premiere_vue": "2026-11-28",
-   "derniere_vue": "2026-12-05",
+   "derniere_vue": "2026-12-06",
    "nouvelle": false
   },
   {
@@ -309,7 +499,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-28",
-   "derniere_vue": "2026-12-05",
+   "derniere_vue": "2026-12-06",
    "nouvelle": false
   },
   {
@@ -328,7 +518,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-28",
-   "derniere_vue": "2026-12-05",
+   "derniere_vue": "2026-12-06",
    "nouvelle": false
   },
   {
@@ -347,7 +537,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-28",
-   "derniere_vue": "2026-12-05",
+   "derniere_vue": "2026-12-06",
    "nouvelle": false
   },
   {
@@ -366,7 +556,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-28",
-   "derniere_vue": "2026-12-05",
+   "derniere_vue": "2026-12-06",
    "nouvelle": false
   },
   {
@@ -385,45 +575,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-05",
-   "nouvelle": false
-  },
-  {
-   "id": "az-5978991141",
-   "source": "Adzuna",
-   "titre": "Stage Business Analyst - Défense & Sécurité - Lille",
-   "entreprise": "Forums Talents Handicap",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-11-26",
-   "url": "https://www.adzuna.fr/details/5978991141?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Description du poste Le secteur Défense et Sécurité doit relever de nombreux défis : assurer l'efficacité opérationnelle de nos clients, concevoir et mettre à disposition des forces des solutions sécurisées et souveraines dans un contexte où l’excellence et l’innovation font le succès de nos projets année après année. Nous recherchons un(e) Business Analyst pour intégrer notre Agence SIOC (Système d’Informations des Opérations de Commandement) basée à Chartres-de-Bretagne. Celle-ci consacre ses…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-05",
-   "nouvelle": false
-  },
-  {
-   "id": "az-5978991033",
-   "source": "Adzuna",
-   "titre": "Stage - Développeur/se .NET - Services financiers - Lille",
-   "entreprise": "Forums Talents Handicap",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-11-26",
-   "url": "https://www.adzuna.fr/details/5978991033?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Description du poste Au sein de la verticale Services Financiers , vous intervenez pour des acteurs majeurs de la banque, de l'assurance et des services financiers sur des projets applicatifs à forts enjeux métier. Votre futur environnement de travail Intégré(e) à une équipe projet agile basée à Lille, vous participez au développement et à l'évolution d'applications stratégiques pour nos clients. Encadré(e) par un tuteur expérimenté, vous montez progressivement en compétences sur les technologi…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-05",
+   "derniere_vue": "2026-12-06",
    "nouvelle": false
   },
   {
@@ -442,26 +594,45 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-05",
+   "derniere_vue": "2026-12-06",
    "nouvelle": false
   },
   {
-   "id": "az-5978348531",
+   "id": "az-5978991141",
    "source": "Adzuna",
-   "titre": "Stage - Développeur/se Java - Défense et Sécurité - Lille",
-   "entreprise": "Sopra Steria",
+   "titre": "Stage Business Analyst - Défense & Sécurité - Lille",
+   "entreprise": "Forums Talents Handicap",
    "lieu": "Nord",
    "departement": "59",
-   "date": "2026-11-25",
-   "url": "https://www.adzuna.fr/details/5978348531?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums. L'entreprise Sopra Steria recherche actuellement des profils : Description du poste Votre futur environnement de travail : Le vertical Espace, Défense et Sécurité doit relever de nombreux défis : développer et maintenir un ensemble d'applications cr…",
+   "date": "2026-11-26",
+   "url": "https://www.adzuna.fr/details/5978991141?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Description du poste Le secteur Défense et Sécurité doit relever de nombreux défis : assurer l'efficacité opérationnelle de nos clients, concevoir et mettre à disposition des forces des solutions sécurisées et souveraines dans un contexte où l’excellence et l’innovation font le succès de nos projets année après année. Nous recherchons un(e) Business Analyst pour intégrer notre Agence SIOC (Système d’Informations des Opérations de Commandement) basée à Chartres-de-Bretagne. Celle-ci consacre ses…",
    "duree": {
     "categorie": "non_precisee",
     "extrait": ""
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-05",
+   "derniere_vue": "2026-12-06",
+   "nouvelle": false
+  },
+  {
+   "id": "az-5978991033",
+   "source": "Adzuna",
+   "titre": "Stage - Développeur/se .NET - Services financiers - Lille",
+   "entreprise": "Forums Talents Handicap",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-11-26",
+   "url": "https://www.adzuna.fr/details/5978991033?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Description du poste Au sein de la verticale Services Financiers , vous intervenez pour des acteurs majeurs de la banque, de l'assurance et des services financiers sur des projets applicatifs à forts enjeux métier. Votre futur environnement de travail Intégré(e) à une équipe projet agile basée à Lille, vous participez au développement et à l'évolution d'applications stratégiques pour nos clients. Encadré(e) par un tuteur expérimenté, vous montez progressivement en compétences sur les technologi…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-11-27",
+   "derniere_vue": "2026-12-06",
    "nouvelle": false
   },
   {
@@ -484,25 +655,6 @@
    "nouvelle": false
   },
   {
-   "id": "az-5977009774",
-   "source": "Adzuna",
-   "titre": "Stage : STAGE – Chargé de Customer Success & Adoption de Plateforme Data (F/H)",
-   "entreprise": "Castorama",
-   "lieu": "Seclin-Nord",
-   "departement": "59",
-   "date": "2026-11-24",
-   "url": "https://www.adzuna.fr/details/5977009774?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Tu recherches un stage conventionné de 6 mois à partir de janvier/février 2027 ? Rejoins l'équipe Retail Media & Data Monetization de Kingfisher et contribue au développement de CoreIQ, notre plateforme data dédiée à nos fournisseurs partenaires. Ce stage s'adresse à un profil Commerce / Marketing qui aime autant accompagner des clients que comprendre les chiffres, explorer les données et résoudre des problématiques business. Rattaché(e) à Maxime, notre Head of Data & Retail Media Programs, tu …",
-   "duree": {
-    "categorie": "trop_longue",
-    "extrait": "stage conventionne de 6 mois"
-   },
-   "niveau": [],
-   "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-05",
-   "nouvelle": false
-  },
-  {
    "id": "az-5977009733",
    "source": "Adzuna",
    "titre": "Stage : Stage – Data Engineer (F/H) – Lille",
@@ -515,6 +667,25 @@
    "duree": {
     "categorie": "non_precisee",
     "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-11-27",
+   "derniere_vue": "2026-12-06",
+   "nouvelle": false
+  },
+  {
+   "id": "az-5977009774",
+   "source": "Adzuna",
+   "titre": "Stage : STAGE – Chargé de Customer Success & Adoption de Plateforme Data (F/H)",
+   "entreprise": "Castorama",
+   "lieu": "Seclin-Nord",
+   "departement": "59",
+   "date": "2026-11-24",
+   "url": "https://www.adzuna.fr/details/5977009774?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Tu recherches un stage conventionné de 6 mois à partir de janvier/février 2027 ? Rejoins l'équipe Retail Media & Data Monetization de Kingfisher et contribue au développement de CoreIQ, notre plateforme data dédiée à nos fournisseurs partenaires. Ce stage s'adresse à un profil Commerce / Marketing qui aime autant accompagner des clients que comprendre les chiffres, explorer les données et résoudre des problématiques business. Rattaché(e) à Maxime, notre Head of Data & Retail Media Programs, tu …",
+   "duree": {
+    "categorie": "trop_longue",
+    "extrait": "stage conventionne de 6 mois"
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
@@ -594,7 +765,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-05",
+   "derniere_vue": "2026-12-06",
    "nouvelle": false
   },
   {
@@ -632,7 +803,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-05",
+   "derniere_vue": "2026-12-06",
    "nouvelle": false
   },
   {
@@ -708,7 +879,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-05",
+   "derniere_vue": "2026-12-06",
    "nouvelle": false
   },
   {
@@ -727,7 +898,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-05",
+   "derniere_vue": "2026-12-06",
    "nouvelle": false
   }
  ]
