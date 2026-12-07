@@ -1,28 +1,28 @@
 {
- "mis_a_jour": "2026-12-06T14:32+00:00",
+ "mis_a_jour": "2026-12-07T17:17+00:00",
  "version_regles": 3,
  "sources": {
-  "Adzuna": "1207 offres lues",
+  "Adzuna": "1243 offres lues",
   "Jooble": "non configurée (clé manquante)"
  },
  "offres": [
   {
-   "id": "az-5991282737",
+   "id": "az-5985848010",
    "source": "Adzuna",
    "titre": "Développeuse / Développeur fullstack - Stage H/F (Stage)",
    "entreprise": "CAPGEMINI FRANCE",
    "lieu": "Nord",
    "departement": "59",
-   "date": "2026-12-05",
-   "url": "https://www.adzuna.fr/land/ad/5991282737?se=dO4x_4Hx8RGlo5GB12f8tg&utm_medium=api&utm_source=7ff1560c&v=A387A74E2648EF28BE5AD34CB0D290DE5783576A",
+   "date": "2026-12-02",
+   "url": "https://www.adzuna.fr/details/5985848010?utm_medium=api&utm_source=7ff1560c",
    "extrait": "Chez Sogeti, la technologie coule dans nos veines. C'est cet intérêt pour la technologie qui nous guide au quotidien et qui est reflété dans notre slogan \" Made In Tech \". Grâce à notre passion commune pour la technologie, à notre culture entrepreneuriale et à l'importance que nous accordons à la formation continue, nous mettrons tout en oeuvre pour vous accompagner à libérer votre plein potentiel. Vos missions Durant votre stage, vous rejoignez nos équipes sur des projets clients ou internes e…",
    "duree": {
     "categorie": "non_precisee",
     "extrait": ""
    },
    "niveau": [],
-   "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-06",
+   "premiere_vue": "2026-12-07",
+   "derniere_vue": "2026-12-07",
    "nouvelle": true
   },
   {
@@ -33,7 +33,7 @@
    "lieu": "Nord",
    "departement": "59",
    "date": "2026-12-05",
-   "url": "https://www.adzuna.fr/land/ad/5991275260?se=AtA_4YHx8RGd66TepZIIPg&utm_medium=api&utm_source=7ff1560c&v=63CCB66D66AA716796CB0E8D4A7E9E0F141B32F4",
+   "url": "https://www.adzuna.fr/details/5991275260?utm_medium=api&utm_source=7ff1560c",
    "extrait": "Winsearch est un cabinet de recrutement et de conseil en ressources humaines, spécialisé dans l'identification et l'accompagnement de profils qualifiés. Grâce à une approche humaine, experte et sur-mesure, nous accompagnons nos clients sur des recrutements ciblés, notamment dans les domaines de l'industrie. Implanté partout en France, notre cabinet se distingue par sa proximité avec les candidats et les entreprises, ainsi que par la qualité et la durabilité de nos recrutements. Dans le cadre du…",
    "duree": {
     "categorie": "non_precisee",
@@ -41,7 +41,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-07",
    "nouvelle": true
   },
   {
@@ -60,7 +60,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-07",
    "nouvelle": true
   },
   {
@@ -79,7 +79,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-07",
    "nouvelle": true
   },
   {
@@ -98,7 +98,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-07",
    "nouvelle": true
   },
   {
@@ -117,7 +117,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-07",
    "nouvelle": true
   },
   {
@@ -136,7 +136,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-07",
    "nouvelle": true
   },
   {
@@ -155,7 +155,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-07",
    "nouvelle": true
   },
   {
@@ -174,7 +174,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-07",
    "nouvelle": true
   },
   {
@@ -193,7 +193,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-07",
    "nouvelle": true
   },
   {
@@ -212,7 +212,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-07",
    "nouvelle": true
   },
   {
@@ -231,7 +231,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-07",
    "nouvelle": true
   },
   {
@@ -250,7 +250,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-07",
    "nouvelle": true
   },
   {
@@ -269,7 +269,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-07",
    "nouvelle": true
   },
   {
@@ -288,7 +288,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-07",
    "nouvelle": true
   },
   {
@@ -307,7 +307,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-07",
    "nouvelle": true
   },
   {
@@ -326,8 +326,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-06",
-   "nouvelle": true
+   "derniere_vue": "2026-12-07",
+   "nouvelle": false
   },
   {
    "id": "az-5988055309",
@@ -345,8 +345,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-06",
-   "nouvelle": true
+   "derniere_vue": "2026-12-07",
+   "nouvelle": false
   },
   {
    "id": "az-5988037615",
@@ -364,8 +364,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-06",
-   "nouvelle": true
+   "derniere_vue": "2026-12-07",
+   "nouvelle": false
   },
   {
    "id": "az-5974584249",
@@ -384,7 +384,7 @@
    "niveau": [],
    "premiere_vue": "2026-12-04",
    "derniere_vue": "2026-12-04",
-   "nouvelle": true
+   "nouvelle": false
   },
   {
    "id": "az-5986176384",
@@ -402,7 +402,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-07",
    "nouvelle": false
   },
   {
@@ -421,7 +421,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-07",
    "nouvelle": false
   },
   {
@@ -575,7 +575,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-07",
    "nouvelle": false
   },
   {
@@ -594,7 +594,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-07",
    "nouvelle": false
   },
   {
@@ -613,7 +613,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-07",
    "nouvelle": false
   },
   {
@@ -632,7 +632,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-07",
    "nouvelle": false
   },
   {
@@ -670,7 +670,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-07",
    "nouvelle": false
   },
   {
@@ -765,7 +765,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-07",
    "nouvelle": false
   },
   {
@@ -803,7 +803,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-07",
    "nouvelle": false
   },
   {
@@ -879,7 +879,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-07",
    "nouvelle": false
   },
   {
@@ -898,7 +898,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-07",
    "nouvelle": false
   }
  ]
