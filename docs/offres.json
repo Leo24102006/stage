@@ -1,11 +1,125 @@
 {
- "mis_a_jour": "2026-12-07T17:17+00:00",
+ "mis_a_jour": "2026-12-08T16:55+00:00",
  "version_regles": 3,
  "sources": {
-  "Adzuna": "1243 offres lues",
+  "Adzuna": "1227 offres lues",
   "Jooble": "non configurée (clé manquante)"
  },
  "offres": [
+  {
+   "id": "az-5994608799",
+   "source": "Adzuna",
+   "titre": "Stage DevOps",
+   "entreprise": "Capgemini",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-12-08",
+   "url": "https://www.adzuna.fr/details/5994608799?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums. L'entreprise Capgemini recherche actuellement des profils : En projet votre rôle sera de : Concevoir des pipelines DevOps (jobs Jenkins, tâches Gradle/MAVEN …) ; Participer à l’automatisation des processus ou des chaînes de traitement ; Participer e…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-08",
+   "derniere_vue": "2026-12-08",
+   "nouvelle": true
+  },
+  {
+   "id": "az-5994608800",
+   "source": "Adzuna",
+   "titre": "Stage développeuse / développeur .net",
+   "entreprise": "Capgemini",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-12-08",
+   "url": "https://www.adzuna.fr/details/5994608800?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums. L'entreprise Capgemini recherche actuellement des profils : Vos mission Sous la responsabilité d’une référente / d’un référent vous participerez à : · L’ identification des besoins et des cas d’utilisations métiers. · La conception et le déploiement…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-08",
+   "derniere_vue": "2026-12-08",
+   "nouvelle": true
+  },
+  {
+   "id": "az-5994606279",
+   "source": "Adzuna",
+   "titre": "Ingénieure / Ingénieur Cybersécurité GRC - Stage",
+   "entreprise": "Capgemini",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-12-08",
+   "url": "https://www.adzuna.fr/details/5994606279?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums. L'entreprise Capgemini recherche actuellement des profils : Vos missions Analyse des risques liés à la sécurité des SI Contribution à la conformité (ISO 27001, RGPD, NIS2, DORA) Suivi des plans d’actions et indicateurs GRC Participation à la sensibi…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-08",
+   "derniere_vue": "2026-12-08",
+   "nouvelle": true
+  },
+  {
+   "id": "az-5994605725",
+   "source": "Adzuna",
+   "titre": "Développeuse / Développeur fullstack - Stage",
+   "entreprise": "Capgemini",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-12-08",
+   "url": "https://www.adzuna.fr/details/5994605725?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums. L'entreprise Capgemini recherche actuellement des profils : Vos missions Durant votre stage, vous rejoignez nos équipes sur des projets clients ou internes et assistez activement nos équipes de développement. Avec l’aide de votre responsable, vous p…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-08",
+   "derniere_vue": "2026-12-08",
+   "nouvelle": true
+  },
+  {
+   "id": "az-5994432151",
+   "source": "Adzuna",
+   "titre": "Stage : Stage Data Engineer / IA (H/F) – Lille",
+   "entreprise": "Stage",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-12-08",
+   "url": "https://www.adzuna.fr/details/5994432151?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Ton stage ➡️ Le stage commencera par 2 mois de formation, afin de te familiariser avec notre environnement technique et nos outils : GCP, BigQuery, DBT, Databricks, Python, Airflow, Elementary, etc. ➡️ Tu passeras ensuite 4 mois en mise en pratique, sur des projets clients ou internes. Tu pourras notamment travailler sur l'industrialisation de plateformes Data, l'optimisation de processus ELT, la mise en place de solutions autour du Data Mesh ou encore la création de plateformes de Machine Lear…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-08",
+   "derniere_vue": "2026-12-08",
+   "nouvelle": true
+  },
+  {
+   "id": "az-5987176584",
+   "source": "Adzuna",
+   "titre": "Ingénieure / Ingénieur IA & Automatisation H/F (Stage)",
+   "entreprise": "CAPGEMINI FRANCE",
+   "lieu": "Lille-Nord",
+   "departement": "59",
+   "date": "2026-12-03",
+   "url": "https://www.adzuna.fr/details/5987176584?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif * Identification des opportunités d'aut…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-08",
+   "derniere_vue": "2026-12-08",
+   "nouvelle": true
+  },
   {
    "id": "az-5985848010",
    "source": "Adzuna",
@@ -22,7 +136,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-07",
-   "derniere_vue": "2026-12-07",
+   "derniere_vue": "2026-12-08",
    "nouvelle": true
   },
   {
@@ -41,7 +155,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-07",
+   "derniere_vue": "2026-12-08",
    "nouvelle": true
   },
   {
@@ -60,7 +174,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-07",
+   "derniere_vue": "2026-12-08",
    "nouvelle": true
   },
   {
@@ -79,7 +193,83 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-07",
+   "derniere_vue": "2026-12-08",
+   "nouvelle": true
+  },
+  {
+   "id": "az-5990947383",
+   "source": "Adzuna",
+   "titre": "Stage : Stage Création de contenu • Montage vidéo • Réseaux sociaux",
+   "entreprise": "Stage",
+   "lieu": "Lille-Sud-Est",
+   "departement": "59",
+   "date": "2026-12-05",
+   "url": "https://www.adzuna.fr/details/5990947383?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "MIKE OUD PARFUM RECRUTE UN(E) STAGIAIRE ! Création de contenu • Montage vidéo • Réseaux sociaux Lieu : Lille et métropole lilloise — en présentiel Durée : 1 semaine renouvelable, selon les disponibilités et les modalités de la convention de stage. Tu es passionné(e) par la vidéo, le montage et les réseaux sociaux ? Rejoins MIKE OUD PARFUM, une jeune marque spécialisée dans la parfumerie. Tes missions : · Participer aux tournages avec notre équipe. · Filmer nos parfums, nos décants et les coulis…",
+   "duree": {
+    "categorie": "trop_courte",
+    "extrait": "— en presentiel duree : 1 semaine"
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-08",
+   "nouvelle": true
+  },
+  {
+   "id": "az-5990947267",
+   "source": "Adzuna",
+   "titre": "Stage : Stage Chargé de Développement Fullstack H/F",
+   "entreprise": "Stage",
+   "lieu": "Lille-Sud-Est",
+   "departement": "59",
+   "date": "2026-12-05",
+   "url": "https://www.adzuna.fr/details/5990947267?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Pour le compte d'une structure réunissant des sociétés de distribution de biens de consommation, le cabinet Défi RH, spécialisé dans l'emploi des travailleurs en situation de handicap, gère le recrutement de 3 stagiaires Développeurs Full Stack (H/F). Ces intégrations s'inscrivent dans l'expansion des pôles Data, Cloud et Intelligence Artificielle. Chaque stagiaire sera affecté à un projet novateur déterminé et l'exercera à temps plein sur une durée de 6 mois. Trois projets distincts sont propo…",
+   "duree": {
+    "categorie": "trop_longue",
+    "extrait": "plein sur une duree de 6 mois"
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-08",
+   "nouvelle": true
+  },
+  {
+   "id": "az-5990945260",
+   "source": "Adzuna",
+   "titre": "Stage : Stage Chargé de Projet Événementiel & Pilotage Data H/F",
+   "entreprise": "Stage",
+   "lieu": "Lille-Sud-Est",
+   "departement": "59",
+   "date": "2026-12-05",
+   "url": "https://www.adzuna.fr/details/5990945260?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Défi RH, cabinet de recrutement spécialisé dans l'emploi des travailleurs handicapés, recrute pour un groupement d'entreprises du secteur des biens de consommation. Le poste s'intègre au pôle chargé de la coopération internationale, au sein d'une équipe dynamique évoluant dans un environnement multiculturel et menant des projets à forte visibilité. Le stage prévoit un encadrement de proximité pour accompagner la montée en compétences et faire découvrir les enjeux stratégiques associés aux parte…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-08",
+   "nouvelle": true
+  },
+  {
+   "id": "az-5990942676",
+   "source": "Adzuna",
+   "titre": "Stage : Ingénieure / Ingénieur Cloud Security - Stage H/F (Stage)",
+   "entreprise": "Stage",
+   "lieu": "Calais-Centre",
+   "departement": "62",
+   "date": "2026-12-05",
+   "url": "https://www.adzuna.fr/details/5990942676?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif. Vos missions Accompagné(e) par des exp…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-08",
    "nouvelle": true
   },
   {
@@ -102,63 +292,6 @@
    "nouvelle": true
   },
   {
-   "id": "az-5990947383",
-   "source": "Adzuna",
-   "titre": "Stage : Stage Création de contenu • Montage vidéo • Réseaux sociaux",
-   "entreprise": "Stage",
-   "lieu": "Lille-Sud-Est",
-   "departement": "59",
-   "date": "2026-12-05",
-   "url": "https://www.adzuna.fr/details/5990947383?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "MIKE OUD PARFUM RECRUTE UN(E) STAGIAIRE ! Création de contenu • Montage vidéo • Réseaux sociaux Lieu : Lille et métropole lilloise — en présentiel Durée : 1 semaine renouvelable, selon les disponibilités et les modalités de la convention de stage. Tu es passionné(e) par la vidéo, le montage et les réseaux sociaux ? Rejoins MIKE OUD PARFUM, une jeune marque spécialisée dans la parfumerie. Tes missions : · Participer aux tournages avec notre équipe. · Filmer nos parfums, nos décants et les coulis…",
-   "duree": {
-    "categorie": "trop_courte",
-    "extrait": "— en presentiel duree : 1 semaine"
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-07",
-   "nouvelle": true
-  },
-  {
-   "id": "az-5990947267",
-   "source": "Adzuna",
-   "titre": "Stage : Stage Chargé de Développement Fullstack H/F",
-   "entreprise": "Stage",
-   "lieu": "Lille-Sud-Est",
-   "departement": "59",
-   "date": "2026-12-05",
-   "url": "https://www.adzuna.fr/details/5990947267?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Pour le compte d'une structure réunissant des sociétés de distribution de biens de consommation, le cabinet Défi RH, spécialisé dans l'emploi des travailleurs en situation de handicap, gère le recrutement de 3 stagiaires Développeurs Full Stack (H/F). Ces intégrations s'inscrivent dans l'expansion des pôles Data, Cloud et Intelligence Artificielle. Chaque stagiaire sera affecté à un projet novateur déterminé et l'exercera à temps plein sur une durée de 6 mois. Trois projets distincts sont propo…",
-   "duree": {
-    "categorie": "trop_longue",
-    "extrait": "plein sur une duree de 6 mois"
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-07",
-   "nouvelle": true
-  },
-  {
-   "id": "az-5990945260",
-   "source": "Adzuna",
-   "titre": "Stage : Stage Chargé de Projet Événementiel & Pilotage Data H/F",
-   "entreprise": "Stage",
-   "lieu": "Lille-Sud-Est",
-   "departement": "59",
-   "date": "2026-12-05",
-   "url": "https://www.adzuna.fr/details/5990945260?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Défi RH, cabinet de recrutement spécialisé dans l'emploi des travailleurs handicapés, recrute pour un groupement d'entreprises du secteur des biens de consommation. Le poste s'intègre au pôle chargé de la coopération internationale, au sein d'une équipe dynamique évoluant dans un environnement multiculturel et menant des projets à forte visibilité. Le stage prévoit un encadrement de proximité pour accompagner la montée en compétences et faire découvrir les enjeux stratégiques associés aux parte…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-07",
-   "nouvelle": true
-  },
-  {
    "id": "az-5990947817",
    "source": "Adzuna",
    "titre": "Stage : Stage de Programmation d'Un Outil de Dépouillement des Essais de Validation Usine H/F",
@@ -168,25 +301,6 @@
    "date": "2026-12-05",
    "url": "https://www.adzuna.fr/details/5990947817?utm_medium=api&utm_source=7ff1560c",
    "extrait": "Sur le site de Jeumont, la conduite très fréquente d'essais de validation usine requiert un dépouillement dédié. Un outil conçu en 2011 par IBEMG est actuellement en place, mais il opère comme une boîte noire dont le fonctionnement interne demeure méconnu et montre certaines limites, en particulier quant à sa capacité d'utilisation. L'objectif du stage est d'éclaircir le fonctionnement de cet outil en réalisant les activités suivantes : · Reprendre le script en Python servant au traitement des …",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-07",
-   "nouvelle": true
-  },
-  {
-   "id": "az-5990942676",
-   "source": "Adzuna",
-   "titre": "Stage : Ingénieure / Ingénieur Cloud Security - Stage H/F (Stage)",
-   "entreprise": "Stage",
-   "lieu": "Calais-Centre",
-   "departement": "62",
-   "date": "2026-12-05",
-   "url": "https://www.adzuna.fr/details/5990942676?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif. Vos missions Accompagné(e) par des exp…",
    "duree": {
     "categorie": "non_precisee",
     "extrait": ""
@@ -231,8 +345,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-07",
-   "nouvelle": true
+   "derniere_vue": "2026-12-08",
+   "nouvelle": false
   },
   {
    "id": "az-5990945896",
@@ -250,8 +364,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-07",
-   "nouvelle": true
+   "derniere_vue": "2026-12-08",
+   "nouvelle": false
   },
   {
    "id": "az-5990945256",
@@ -269,8 +383,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-07",
-   "nouvelle": true
+   "derniere_vue": "2026-12-08",
+   "nouvelle": false
   },
   {
    "id": "az-5990950799",
@@ -288,8 +402,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-07",
-   "nouvelle": true
+   "derniere_vue": "2026-12-08",
+   "nouvelle": false
   },
   {
    "id": "az-5990942493",
@@ -307,8 +421,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-07",
-   "nouvelle": true
+   "derniere_vue": "2026-12-08",
+   "nouvelle": false
   },
   {
    "id": "az-5988287923",
@@ -326,7 +440,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-07",
+   "derniere_vue": "2026-12-08",
    "nouvelle": false
   },
   {
@@ -345,7 +459,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-07",
+   "derniere_vue": "2026-12-08",
    "nouvelle": false
   },
   {
@@ -364,7 +478,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-07",
+   "derniere_vue": "2026-12-08",
    "nouvelle": false
   },
   {
@@ -402,7 +516,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-07",
+   "derniere_vue": "2026-12-08",
    "nouvelle": false
   },
   {
@@ -421,7 +535,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-07",
+   "derniere_vue": "2026-12-08",
    "nouvelle": false
   },
   {
@@ -441,25 +555,6 @@
    "niveau": [],
    "premiere_vue": "2026-12-03",
    "derniere_vue": "2026-12-03",
-   "nouvelle": false
-  },
-  {
-   "id": "az-5976870406",
-   "source": "Adzuna",
-   "titre": "Ingénieure / Ingénieur IA & Automatisation H/F (Stage)",
-   "entreprise": "CAPGEMINI FRANCE",
-   "lieu": "Lille-Nord",
-   "departement": "59",
-   "date": "2026-11-24",
-   "url": "https://www.adzuna.fr/land/ad/5976870406?se=yJO5jrjw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=7ff1560c&v=66674389EE345269D177979C5CF3DAE36DE38816",
-   "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif * Identification des opportunités d'aut…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-05",
    "nouvelle": false
   },
   {
@@ -575,26 +670,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-07",
-   "nouvelle": false
-  },
-  {
-   "id": "az-5978991080",
-   "source": "Adzuna",
-   "titre": "Stage Consultant.e SAP - SAP Excellence Center - Lille",
-   "entreprise": "Forums Talents Handicap",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-11-26",
-   "url": "https://www.adzuna.fr/details/5978991080?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Description du poste Vous êtes rattaché(e) à notre Business Line SAP de Sopra Steria, basé à Villeneuve d'Ascq. Cette dernière accompagne dans la mise en oeuvre de leur SI nos clients Grands Comptes et locaux dans de nombreux secteurs d'activités : Retail, Industrie, logistique, Finance. Dès votre arrivée, vous êtes accompagné(e) dans la montée en compétences sur l'ERP grâce à une équipe experte de Consultants : domaines fonctionnels (finance, logistique, supply chain), ou techniques (ABAP) et …",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-07",
+   "derniere_vue": "2026-12-08",
    "nouvelle": false
   },
   {
@@ -613,7 +689,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-07",
+   "derniere_vue": "2026-12-08",
    "nouvelle": false
   },
   {
@@ -632,7 +708,26 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-07",
+   "derniere_vue": "2026-12-08",
+   "nouvelle": false
+  },
+  {
+   "id": "az-5978991080",
+   "source": "Adzuna",
+   "titre": "Stage Consultant.e SAP - SAP Excellence Center - Lille",
+   "entreprise": "Forums Talents Handicap",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-11-26",
+   "url": "https://www.adzuna.fr/details/5978991080?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Description du poste Vous êtes rattaché(e) à notre Business Line SAP de Sopra Steria, basé à Villeneuve d'Ascq. Cette dernière accompagne dans la mise en oeuvre de leur SI nos clients Grands Comptes et locaux dans de nombreux secteurs d'activités : Retail, Industrie, logistique, Finance. Dès votre arrivée, vous êtes accompagné(e) dans la montée en compétences sur l'ERP grâce à une équipe experte de Consultants : domaines fonctionnels (finance, logistique, supply chain), ou techniques (ABAP) et …",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-11-27",
+   "derniere_vue": "2026-12-08",
    "nouvelle": false
   },
   {
@@ -765,7 +860,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-07",
+   "derniere_vue": "2026-12-08",
    "nouvelle": false
   },
   {
@@ -803,7 +898,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-07",
+   "derniere_vue": "2026-12-08",
    "nouvelle": false
   },
   {
@@ -879,7 +974,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-07",
+   "derniere_vue": "2026-12-08",
    "nouvelle": false
   },
   {
@@ -898,7 +993,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-07",
+   "derniere_vue": "2026-12-08",
    "nouvelle": false
   }
  ]
