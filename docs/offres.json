@@ -1,11 +1,49 @@
 {
- "mis_a_jour": "2026-12-08T16:55+00:00",
+ "mis_a_jour": "2026-12-09T19:08+00:00",
  "version_regles": 3,
  "sources": {
-  "Adzuna": "1227 offres lues",
+  "Adzuna": "1236 offres lues",
   "Jooble": "non configurée (clé manquante)"
  },
  "offres": [
+  {
+   "id": "az-5994607412",
+   "source": "Adzuna",
+   "titre": "Ingénieure / Ingénieur Cloud Security - Stage",
+   "entreprise": "Capgemini",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-12-08",
+   "url": "https://www.adzuna.fr/details/5994607412?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums. L'entreprise Capgemini recherche actuellement des profils : Vos missions Accompagné(e) par des experts Cloud et Cybersécurité, vous pourrez intervenir sur : L'analyse et l'amélioration de la sécurité des environnements Cloud La mise en œuvre de bonn…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-09",
+   "derniere_vue": "2026-12-09",
+   "nouvelle": true
+  },
+  {
+   "id": "az-5994432147",
+   "source": "Adzuna",
+   "titre": "Stage : Stage Software Engineer (H/F) – Lille",
+   "entreprise": "Stage",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-12-08",
+   "url": "https://www.adzuna.fr/details/5994432147?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Ippon Lille propose d'intégrer un cadre de travail collaboratif réunissant des spécialistes du craft. L'activité s'articule autour de projets concrets, aussi bien côté front que back, avec un haut niveau d'exigence sur la qualité. L'environnement technique comprend : · Langages : Java, Kotlin, JavaScript, TypeScript · Frameworks back : Spring Boot, Quarkus · Frameworks front : Angular, Vue.js, React, Next.js, Nuxt Le stage se déroule en deux temps, débutant par 2 mois d'apprentissage pour appré…",
+   "duree": {
+    "categorie": "trop_courte",
+    "extrait": "temps, debutant par 2 mois"
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-09",
+   "derniere_vue": "2026-12-09",
+   "nouvelle": true
+  },
   {
    "id": "az-5994608799",
    "source": "Adzuna",
@@ -22,7 +60,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-08",
+   "derniere_vue": "2026-12-09",
    "nouvelle": true
   },
   {
@@ -41,7 +79,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-08",
+   "derniere_vue": "2026-12-09",
    "nouvelle": true
   },
   {
@@ -60,7 +98,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-08",
+   "derniere_vue": "2026-12-09",
    "nouvelle": true
   },
   {
@@ -79,7 +117,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-08",
+   "derniere_vue": "2026-12-09",
    "nouvelle": true
   },
   {
@@ -98,7 +136,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-08",
+   "derniere_vue": "2026-12-09",
    "nouvelle": true
   },
   {
@@ -155,8 +193,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-08",
-   "nouvelle": true
+   "derniere_vue": "2026-12-09",
+   "nouvelle": false
   },
   {
    "id": "az-5990949753",
@@ -174,8 +212,84 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-08",
-   "nouvelle": true
+   "derniere_vue": "2026-12-09",
+   "nouvelle": false
+  },
+  {
+   "id": "az-5990947383",
+   "source": "Adzuna",
+   "titre": "Stage : Stage Création de contenu • Montage vidéo • Réseaux sociaux",
+   "entreprise": "Stage",
+   "lieu": "Lille-Sud-Est",
+   "departement": "59",
+   "date": "2026-12-05",
+   "url": "https://www.adzuna.fr/details/5990947383?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "MIKE OUD PARFUM RECRUTE UN(E) STAGIAIRE ! Création de contenu • Montage vidéo • Réseaux sociaux Lieu : Lille et métropole lilloise — en présentiel Durée : 1 semaine renouvelable, selon les disponibilités et les modalités de la convention de stage. Tu es passionné(e) par la vidéo, le montage et les réseaux sociaux ? Rejoins MIKE OUD PARFUM, une jeune marque spécialisée dans la parfumerie. Tes missions : · Participer aux tournages avec notre équipe. · Filmer nos parfums, nos décants et les coulis…",
+   "duree": {
+    "categorie": "trop_courte",
+    "extrait": "— en presentiel duree : 1 semaine"
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-09",
+   "nouvelle": false
+  },
+  {
+   "id": "az-5990947267",
+   "source": "Adzuna",
+   "titre": "Stage : Stage Chargé de Développement Fullstack H/F",
+   "entreprise": "Stage",
+   "lieu": "Lille-Sud-Est",
+   "departement": "59",
+   "date": "2026-12-05",
+   "url": "https://www.adzuna.fr/details/5990947267?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Pour le compte d'une structure réunissant des sociétés de distribution de biens de consommation, le cabinet Défi RH, spécialisé dans l'emploi des travailleurs en situation de handicap, gère le recrutement de 3 stagiaires Développeurs Full Stack (H/F). Ces intégrations s'inscrivent dans l'expansion des pôles Data, Cloud et Intelligence Artificielle. Chaque stagiaire sera affecté à un projet novateur déterminé et l'exercera à temps plein sur une durée de 6 mois. Trois projets distincts sont propo…",
+   "duree": {
+    "categorie": "trop_longue",
+    "extrait": "plein sur une duree de 6 mois"
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-09",
+   "nouvelle": false
+  },
+  {
+   "id": "az-5990945260",
+   "source": "Adzuna",
+   "titre": "Stage : Stage Chargé de Projet Événementiel & Pilotage Data H/F",
+   "entreprise": "Stage",
+   "lieu": "Lille-Sud-Est",
+   "departement": "59",
+   "date": "2026-12-05",
+   "url": "https://www.adzuna.fr/details/5990945260?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Défi RH, cabinet de recrutement spécialisé dans l'emploi des travailleurs handicapés, recrute pour un groupement d'entreprises du secteur des biens de consommation. Le poste s'intègre au pôle chargé de la coopération internationale, au sein d'une équipe dynamique évoluant dans un environnement multiculturel et menant des projets à forte visibilité. Le stage prévoit un encadrement de proximité pour accompagner la montée en compétences et faire découvrir les enjeux stratégiques associés aux parte…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-09",
+   "nouvelle": false
+  },
+  {
+   "id": "az-5990942676",
+   "source": "Adzuna",
+   "titre": "Stage : Ingénieure / Ingénieur Cloud Security - Stage H/F (Stage)",
+   "entreprise": "Stage",
+   "lieu": "Calais-Centre",
+   "departement": "62",
+   "date": "2026-12-05",
+   "url": "https://www.adzuna.fr/details/5990942676?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif. Vos missions Accompagné(e) par des exp…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-06",
+   "derniere_vue": "2026-12-09",
+   "nouvelle": false
   },
   {
    "id": "az-5990949687",
@@ -194,83 +308,7 @@
    "niveau": [],
    "premiere_vue": "2026-12-06",
    "derniere_vue": "2026-12-08",
-   "nouvelle": true
-  },
-  {
-   "id": "az-5990947383",
-   "source": "Adzuna",
-   "titre": "Stage : Stage Création de contenu • Montage vidéo • Réseaux sociaux",
-   "entreprise": "Stage",
-   "lieu": "Lille-Sud-Est",
-   "departement": "59",
-   "date": "2026-12-05",
-   "url": "https://www.adzuna.fr/details/5990947383?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "MIKE OUD PARFUM RECRUTE UN(E) STAGIAIRE ! Création de contenu • Montage vidéo • Réseaux sociaux Lieu : Lille et métropole lilloise — en présentiel Durée : 1 semaine renouvelable, selon les disponibilités et les modalités de la convention de stage. Tu es passionné(e) par la vidéo, le montage et les réseaux sociaux ? Rejoins MIKE OUD PARFUM, une jeune marque spécialisée dans la parfumerie. Tes missions : · Participer aux tournages avec notre équipe. · Filmer nos parfums, nos décants et les coulis…",
-   "duree": {
-    "categorie": "trop_courte",
-    "extrait": "— en presentiel duree : 1 semaine"
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-08",
-   "nouvelle": true
-  },
-  {
-   "id": "az-5990947267",
-   "source": "Adzuna",
-   "titre": "Stage : Stage Chargé de Développement Fullstack H/F",
-   "entreprise": "Stage",
-   "lieu": "Lille-Sud-Est",
-   "departement": "59",
-   "date": "2026-12-05",
-   "url": "https://www.adzuna.fr/details/5990947267?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Pour le compte d'une structure réunissant des sociétés de distribution de biens de consommation, le cabinet Défi RH, spécialisé dans l'emploi des travailleurs en situation de handicap, gère le recrutement de 3 stagiaires Développeurs Full Stack (H/F). Ces intégrations s'inscrivent dans l'expansion des pôles Data, Cloud et Intelligence Artificielle. Chaque stagiaire sera affecté à un projet novateur déterminé et l'exercera à temps plein sur une durée de 6 mois. Trois projets distincts sont propo…",
-   "duree": {
-    "categorie": "trop_longue",
-    "extrait": "plein sur une duree de 6 mois"
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-08",
-   "nouvelle": true
-  },
-  {
-   "id": "az-5990945260",
-   "source": "Adzuna",
-   "titre": "Stage : Stage Chargé de Projet Événementiel & Pilotage Data H/F",
-   "entreprise": "Stage",
-   "lieu": "Lille-Sud-Est",
-   "departement": "59",
-   "date": "2026-12-05",
-   "url": "https://www.adzuna.fr/details/5990945260?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Défi RH, cabinet de recrutement spécialisé dans l'emploi des travailleurs handicapés, recrute pour un groupement d'entreprises du secteur des biens de consommation. Le poste s'intègre au pôle chargé de la coopération internationale, au sein d'une équipe dynamique évoluant dans un environnement multiculturel et menant des projets à forte visibilité. Le stage prévoit un encadrement de proximité pour accompagner la montée en compétences et faire découvrir les enjeux stratégiques associés aux parte…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-08",
-   "nouvelle": true
-  },
-  {
-   "id": "az-5990942676",
-   "source": "Adzuna",
-   "titre": "Stage : Ingénieure / Ingénieur Cloud Security - Stage H/F (Stage)",
-   "entreprise": "Stage",
-   "lieu": "Calais-Centre",
-   "departement": "62",
-   "date": "2026-12-05",
-   "url": "https://www.adzuna.fr/details/5990942676?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif. Vos missions Accompagné(e) par des exp…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-08",
-   "nouvelle": true
+   "nouvelle": false
   },
   {
    "id": "az-5990949310",
@@ -289,7 +327,7 @@
    "niveau": [],
    "premiere_vue": "2026-12-06",
    "derniere_vue": "2026-12-07",
-   "nouvelle": true
+   "nouvelle": false
   },
   {
    "id": "az-5990947817",
@@ -308,7 +346,7 @@
    "niveau": [],
    "premiere_vue": "2026-12-06",
    "derniere_vue": "2026-12-07",
-   "nouvelle": true
+   "nouvelle": false
   },
   {
    "id": "az-5973940828",
@@ -327,25 +365,6 @@
    "niveau": [],
    "premiere_vue": "2026-12-06",
    "derniere_vue": "2026-12-07",
-   "nouvelle": true
-  },
-  {
-   "id": "az-5990945888",
-   "source": "Adzuna",
-   "titre": "Stage : Stage - Développeur .Net - Lille H/F",
-   "entreprise": "Stage",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-12-05",
-   "url": "https://www.adzuna.fr/details/5990945888?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Le Groupe SII intervient dans le secteur de l'ingénierie et de l'innovation auprès de grands comptes. En 2026, l'entreprise a décroché le label Great Place To Work® pour la 9ème année de suite. Engagée avec la signature de la Charte d'engagement LGBT aux côtés de l'Association l'autre Cercle, SII est également reconnue entreprise Handi-accueillante. Dans le cadre des prestations d'un client, une équipe dédiée gère un portail SharePoint en prenant en charge l'étude des besoins, le déploiement de…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-08",
    "nouvelle": false
   },
   {
@@ -364,7 +383,26 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-08",
+   "derniere_vue": "2026-12-09",
+   "nouvelle": false
+  },
+  {
+   "id": "az-5990945888",
+   "source": "Adzuna",
+   "titre": "Stage : Stage - Développeur .Net - Lille H/F",
+   "entreprise": "Stage",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-12-05",
+   "url": "https://www.adzuna.fr/details/5990945888?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Le Groupe SII intervient dans le secteur de l'ingénierie et de l'innovation auprès de grands comptes. En 2026, l'entreprise a décroché le label Great Place To Work® pour la 9ème année de suite. Engagée avec la signature de la Charte d'engagement LGBT aux côtés de l'Association l'autre Cercle, SII est également reconnue entreprise Handi-accueillante. Dans le cadre des prestations d'un client, une équipe dédiée gère un portail SharePoint en prenant en charge l'étude des besoins, le déploiement de…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-05",
+   "derniere_vue": "2026-12-09",
    "nouvelle": false
   },
   {
@@ -383,7 +421,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-08",
+   "derniere_vue": "2026-12-09",
    "nouvelle": false
   },
   {
@@ -402,7 +440,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-08",
+   "derniere_vue": "2026-12-09",
    "nouvelle": false
   },
   {
@@ -421,26 +459,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-08",
-   "nouvelle": false
-  },
-  {
-   "id": "az-5988287923",
-   "source": "Adzuna",
-   "titre": "Stage 2027 Data Manager H/F",
-   "entreprise": "Crédit Agricole Personal Finance & Mobility",
-   "lieu": "Roubaix",
-   "departement": "59",
-   "date": "2026-12-03",
-   "url": "https://www.adzuna.fr/details/5988287923?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Qui sommes nous ? Crédit Agricole Personal Finance & Mobility, filiale à 100 % du Groupe Crédit Agricole, est un leader du financement personnel et un acteur majeur de la mobilité durable en Europe. Présent dans 22 pays, le groupe accompagne chaque jour les particuliers dans la réalisation de leurs projets grâce à une large gamme de solutions de financement, de paiement, d’assurance et de mobilité. À travers ses activités il contribue également à la transition énergétique dans les domaines de …",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-08",
+   "derniere_vue": "2026-12-09",
    "nouvelle": false
   },
   {
@@ -459,7 +478,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-08",
+   "derniere_vue": "2026-12-09",
    "nouvelle": false
   },
   {
@@ -472,6 +491,25 @@
    "date": "2026-12-03",
    "url": "https://www.adzuna.fr/details/5988037615?utm_medium=api&utm_source=7ff1560c",
    "extrait": "Le stage commencera par 2 mois de formation, afin de te familiariser avec notre environnement technique et nos pratiques : Java/Kotlin, Spring Boot, framework front (Angular, React ou Vue), tests automatisés, clean code, TDD/BDD. Tu passeras ensuite 4 mois en mise en pratique, sur des projets clients ou internes. Tu pourras notamment développer des fonctionnalités front et back, écrire et maintenir des tests unitaires et d'intégration, participer à des revues de code et contribuer aux choix tec…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-04",
+   "derniere_vue": "2026-12-09",
+   "nouvelle": false
+  },
+  {
+   "id": "az-5988287923",
+   "source": "Adzuna",
+   "titre": "Stage 2027 Data Manager H/F",
+   "entreprise": "Crédit Agricole Personal Finance & Mobility",
+   "lieu": "Roubaix",
+   "departement": "59",
+   "date": "2026-12-03",
+   "url": "https://www.adzuna.fr/details/5988287923?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Qui sommes nous ? Crédit Agricole Personal Finance & Mobility, filiale à 100 % du Groupe Crédit Agricole, est un leader du financement personnel et un acteur majeur de la mobilité durable en Europe. Présent dans 22 pays, le groupe accompagne chaque jour les particuliers dans la réalisation de leurs projets grâce à une large gamme de solutions de financement, de paiement, d’assurance et de mobilité. À travers ses activités il contribue également à la transition énergétique dans les domaines de …",
    "duree": {
     "categorie": "non_precisee",
     "extrait": ""
@@ -501,25 +539,6 @@
    "nouvelle": false
   },
   {
-   "id": "az-5986176384",
-   "source": "Adzuna",
-   "titre": "Stage Software Engineer (H/F) – Lille",
-   "entreprise": "IPPON Technologies",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-12-02",
-   "url": "https://www.adzuna.fr/details/5986176384?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "IPPON, un cabinet de conseil né de la rencontre entre un Tech et un Judoka. Chez IPPON, notre ADN est profondément ancré dans les valeurs du sport et de la tech. Elles guident notre façon de travailler, de progresser et de construire des relations durables avec nos clients comme entre nous. Nos piliers : - Le dépassement de soi : un programme de mentoring structuré BlackBelt pour progresser en continu - Le collectif : des communautés d'expertises fortes et des interventions en équipe IPPON - Le…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-08",
-   "nouvelle": false
-  },
-  {
    "id": "az-5986176357",
    "source": "Adzuna",
    "titre": "Stage Data Engineer / IA (H/F) – Lille",
@@ -535,7 +554,26 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-08",
+   "derniere_vue": "2026-12-09",
+   "nouvelle": false
+  },
+  {
+   "id": "az-5986176384",
+   "source": "Adzuna",
+   "titre": "Stage Software Engineer (H/F) – Lille",
+   "entreprise": "IPPON Technologies",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-12-02",
+   "url": "https://www.adzuna.fr/details/5986176384?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "IPPON, un cabinet de conseil né de la rencontre entre un Tech et un Judoka. Chez IPPON, notre ADN est profondément ancré dans les valeurs du sport et de la tech. Elles guident notre façon de travailler, de progresser et de construire des relations durables avec nos clients comme entre nous. Nos piliers : - Le dépassement de soi : un programme de mentoring structuré BlackBelt pour progresser en continu - Le collectif : des communautés d'expertises fortes et des interventions en équipe IPPON - Le…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-03",
+   "derniere_vue": "2026-12-09",
    "nouvelle": false
   },
   {
@@ -670,45 +708,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-08",
-   "nouvelle": false
-  },
-  {
-   "id": "az-5978991141",
-   "source": "Adzuna",
-   "titre": "Stage Business Analyst - Défense & Sécurité - Lille",
-   "entreprise": "Forums Talents Handicap",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-11-26",
-   "url": "https://www.adzuna.fr/details/5978991141?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Description du poste Le secteur Défense et Sécurité doit relever de nombreux défis : assurer l'efficacité opérationnelle de nos clients, concevoir et mettre à disposition des forces des solutions sécurisées et souveraines dans un contexte où l’excellence et l’innovation font le succès de nos projets année après année. Nous recherchons un(e) Business Analyst pour intégrer notre Agence SIOC (Système d’Informations des Opérations de Commandement) basée à Chartres-de-Bretagne. Celle-ci consacre ses…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-08",
-   "nouvelle": false
-  },
-  {
-   "id": "az-5978991033",
-   "source": "Adzuna",
-   "titre": "Stage - Développeur/se .NET - Services financiers - Lille",
-   "entreprise": "Forums Talents Handicap",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-11-26",
-   "url": "https://www.adzuna.fr/details/5978991033?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Description du poste Au sein de la verticale Services Financiers , vous intervenez pour des acteurs majeurs de la banque, de l'assurance et des services financiers sur des projets applicatifs à forts enjeux métier. Votre futur environnement de travail Intégré(e) à une équipe projet agile basée à Lille, vous participez au développement et à l'évolution d'applications stratégiques pour nos clients. Encadré(e) par un tuteur expérimenté, vous montez progressivement en compétences sur les technologi…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-08",
+   "derniere_vue": "2026-12-09",
    "nouvelle": false
   },
   {
@@ -727,7 +727,45 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-08",
+   "derniere_vue": "2026-12-09",
+   "nouvelle": false
+  },
+  {
+   "id": "az-5978991141",
+   "source": "Adzuna",
+   "titre": "Stage Business Analyst - Défense & Sécurité - Lille",
+   "entreprise": "Forums Talents Handicap",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-11-26",
+   "url": "https://www.adzuna.fr/details/5978991141?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Description du poste Le secteur Défense et Sécurité doit relever de nombreux défis : assurer l'efficacité opérationnelle de nos clients, concevoir et mettre à disposition des forces des solutions sécurisées et souveraines dans un contexte où l’excellence et l’innovation font le succès de nos projets année après année. Nous recherchons un(e) Business Analyst pour intégrer notre Agence SIOC (Système d’Informations des Opérations de Commandement) basée à Chartres-de-Bretagne. Celle-ci consacre ses…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-11-27",
+   "derniere_vue": "2026-12-09",
+   "nouvelle": false
+  },
+  {
+   "id": "az-5978991033",
+   "source": "Adzuna",
+   "titre": "Stage - Développeur/se .NET - Services financiers - Lille",
+   "entreprise": "Forums Talents Handicap",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-11-26",
+   "url": "https://www.adzuna.fr/details/5978991033?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Description du poste Au sein de la verticale Services Financiers , vous intervenez pour des acteurs majeurs de la banque, de l'assurance et des services financiers sur des projets applicatifs à forts enjeux métier. Votre futur environnement de travail Intégré(e) à une équipe projet agile basée à Lille, vous participez au développement et à l'évolution d'applications stratégiques pour nos clients. Encadré(e) par un tuteur expérimenté, vous montez progressivement en compétences sur les technologi…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-11-27",
+   "derniere_vue": "2026-12-09",
    "nouvelle": false
   },
   {
@@ -765,7 +803,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-07",
+   "derniere_vue": "2026-12-09",
    "nouvelle": false
   },
   {
@@ -860,7 +898,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-08",
+   "derniere_vue": "2026-12-09",
    "nouvelle": false
   },
   {
@@ -898,7 +936,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-08",
+   "derniere_vue": "2026-12-09",
    "nouvelle": false
   },
   {
@@ -974,7 +1012,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-08",
+   "derniere_vue": "2026-12-09",
    "nouvelle": false
   },
   {
