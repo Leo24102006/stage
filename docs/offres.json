@@ -1,11 +1,106 @@
 {
- "mis_a_jour": "2026-12-10T21:02+00:00",
+ "mis_a_jour": "2026-12-11T22:09+00:00",
  "version_regles": 3,
  "sources": {
-  "Adzuna": "1308 offres lues",
+  "Adzuna": "1254 offres lues",
   "Jooble": "non configurée (clé manquante)"
  },
  "offres": [
+  {
+   "id": "az-5999912375",
+   "source": "Adzuna",
+   "titre": "Stage : Testeur(se) fonctionnel(le) F/H",
+   "entreprise": "CGI",
+   "lieu": "Lille",
+   "departement": "59",
+   "date": "2026-12-11",
+   "url": "https://www.adzuna.fr/details/5999912375?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Position Description: Nos équipes accompagnent les clients grands comptes lillois des secteurs retail, finance, service public et industrie sur des technologies variées et innovantes. CGI a choisi Lille pour implanter son centre d’excellence mondial pour le commerce et les services aux consommateurs. Tu rejoins CGI, leader mondial du conseil et des services numériques à Lille et accompagne nos clients en tant que Testeur(se) fonctionnel(le). Your future duties and responsibilities: - Participer…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-11",
+   "derniere_vue": "2026-12-11",
+   "nouvelle": true
+  },
+  {
+   "id": "az-5999850578",
+   "source": "Adzuna",
+   "titre": "Développeuse / Développeur Full Stack - Stage H/F (Stage)",
+   "entreprise": "CAPGEMINI FRANCE",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-12-11",
+   "url": "https://www.adzuna.fr/details/5999850578?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif. Mission En tant que stagiaire en dével…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-11",
+   "derniere_vue": "2026-12-11",
+   "nouvelle": true
+  },
+  {
+   "id": "az-5999367752",
+   "source": "Adzuna",
+   "titre": "Stage : Ingénieure / Ingénieur IA & Automatisation H/F (Stage)",
+   "entreprise": "Stage",
+   "lieu": "Lille-Nord",
+   "departement": "59",
+   "date": "2026-12-11",
+   "url": "https://www.adzuna.fr/details/5999367752?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif * Identification des opportunités d'aut…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-11",
+   "derniere_vue": "2026-12-11",
+   "nouvelle": true
+  },
+  {
+   "id": "az-5999366742",
+   "source": "Adzuna",
+   "titre": "Stage : Stage Testeur Fonctionnel·le H/F",
+   "entreprise": "Stage",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-12-11",
+   "url": "https://www.adzuna.fr/details/5999366742?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Stage : Testeur(se) fonctionnel(le) F/H Description de poste Nos équipes accompagnent les clients grands comptes lillois des secteurs retail, finance, service public et industrie sur des technologies variées et innovantes. CGI a choisi Lille pour implanter son centre d'excellence mondial pour le commerce et les services aux consommateurs. Tu rejoins CGI, leader mondial du conseil et des services numériques à Lille et accompagne nos clients en tant que Testeur(se) fonctionnel(le). Fonctions et r…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-11",
+   "derniere_vue": "2026-12-11",
+   "nouvelle": true
+  },
+  {
+   "id": "az-5999366295",
+   "source": "Adzuna",
+   "titre": "Stage : Stage Technicien Support H/F",
+   "entreprise": "Stage",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-12-11",
+   "url": "https://www.adzuna.fr/details/5999366295?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Stage : Technicien(ne) support F/H Description de poste Nos équipes accompagnent les clients grands comptes lillois des secteurs retail, finance, service public et industrie sur des technologies variées et innovantes. CGI a choisi Lille pour implanter son centre d'excellence mondial pour le commerce et les services aux consommateurs. Tu rejoins CGI, leader mondial du conseil et des services numériques en accompagnant nos clients. Fonctions et responsabilités · Assurer le support technique de ni…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-11",
+   "derniere_vue": "2026-12-11",
+   "nouvelle": true
+  },
   {
    "id": "az-5998129999",
    "source": "Adzuna",
@@ -22,7 +117,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-10",
+   "derniere_vue": "2026-12-11",
    "nouvelle": true
   },
   {
@@ -35,25 +130,6 @@
    "date": "2026-12-10",
    "url": "https://www.adzuna.fr/details/5997318884?utm_medium=api&utm_source=7ff1560c",
    "extrait": "Intégrer Capgemini offre l'opportunité de construire son parcours professionnel avec l'appui d'un réseau international de spécialistes, tout en aidant de grandes organisations à exploiter le potentiel technologique dans une démarche durable et inclusive. Le groupe favorise un environnement multiculturel, inclusif et handi-accueillant. Il s'attache à valoriser la diversité, faire grandir les compétences, soutenir des actions solidaires avec ses partenaires et limiter ses impacts environnementaux…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-10",
-   "nouvelle": true
-  },
-  {
-   "id": "az-5997315932",
-   "source": "Adzuna",
-   "titre": "Stage : Stage Technicien Support H/F",
-   "entreprise": "Stage",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-12-10",
-   "url": "https://www.adzuna.fr/details/5997315932?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Stage : Technicien(ne) support F/H Description de poste Nos équipes accompagnent les clients grands comptes lillois des secteurs retail, finance, service public et industrie sur des technologies variées et innovantes. CGI a choisi Lille pour implanter son centre d'excellence mondial pour le commerce et les services aux consommateurs. Tu rejoins CGI, leader mondial du conseil et des services numériques en accompagnant nos clients. Fonctions et responsabilités · Assurer le support technique de ni…",
    "duree": {
     "categorie": "non_precisee",
     "extrait": ""
@@ -180,25 +256,6 @@
    "nouvelle": true
   },
   {
-   "id": "az-5991282737",
-   "source": "Adzuna",
-   "titre": "Développeuse / Développeur fullstack - Stage H/F (Stage)",
-   "entreprise": "CAPGEMINI FRANCE",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-12-05",
-   "url": "https://www.adzuna.fr/details/5991282737?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Chez Sogeti, la technologie coule dans nos veines. C'est cet intérêt pour la technologie qui nous guide au quotidien et qui est reflété dans notre slogan \" Made In Tech \". Grâce à notre passion commune pour la technologie, à notre culture entrepreneuriale et à l'importance que nous accordons à la formation continue, nous mettrons tout en oeuvre pour vous accompagner à libérer votre plein potentiel. Vos missions Durant votre stage, vous rejoignez nos équipes sur des projets clients ou internes e…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-10",
-   "nouvelle": true
-  },
-  {
    "id": "az-5984678590",
    "source": "Adzuna",
    "titre": "Stage Software Engineer (H/F) – Lille",
@@ -214,7 +271,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-10",
+   "derniere_vue": "2026-12-11",
    "nouvelle": true
   },
   {
@@ -233,7 +290,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-10",
+   "derniere_vue": "2026-12-11",
    "nouvelle": true
   },
   {
@@ -290,7 +347,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-09",
-   "derniere_vue": "2026-12-10",
+   "derniere_vue": "2026-12-11",
    "nouvelle": true
   },
   {
@@ -309,7 +366,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-09",
-   "derniere_vue": "2026-12-10",
+   "derniere_vue": "2026-12-11",
    "nouvelle": true
   },
   {
@@ -328,8 +385,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-10",
-   "nouvelle": true
+   "derniere_vue": "2026-12-11",
+   "nouvelle": false
   },
   {
    "id": "az-5994608800",
@@ -347,8 +404,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-10",
-   "nouvelle": true
+   "derniere_vue": "2026-12-11",
+   "nouvelle": false
   },
   {
    "id": "az-5994606279",
@@ -366,8 +423,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-10",
-   "nouvelle": true
+   "derniere_vue": "2026-12-11",
+   "nouvelle": false
   },
   {
    "id": "az-5994605725",
@@ -385,8 +442,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-10",
-   "nouvelle": true
+   "derniere_vue": "2026-12-11",
+   "nouvelle": false
   },
   {
    "id": "az-5994432151",
@@ -404,8 +461,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-10",
-   "nouvelle": true
+   "derniere_vue": "2026-12-11",
+   "nouvelle": false
   },
   {
    "id": "az-5987176584",
@@ -424,7 +481,7 @@
    "niveau": [],
    "premiere_vue": "2026-12-08",
    "derniere_vue": "2026-12-08",
-   "nouvelle": true
+   "nouvelle": false
   },
   {
    "id": "az-5991275260",
@@ -442,7 +499,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-10",
+   "derniere_vue": "2026-12-11",
    "nouvelle": false
   },
   {
@@ -461,7 +518,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-10",
+   "derniere_vue": "2026-12-11",
    "nouvelle": false
   },
   {
@@ -480,7 +537,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-10",
+   "derniere_vue": "2026-12-11",
    "nouvelle": false
   },
   {
@@ -499,7 +556,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-10",
+   "derniere_vue": "2026-12-11",
    "nouvelle": false
   },
   {
@@ -518,7 +575,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-10",
+   "derniere_vue": "2026-12-11",
    "nouvelle": false
   },
   {
@@ -537,26 +594,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-10",
-   "nouvelle": false
-  },
-  {
-   "id": "az-5990949687",
-   "source": "Adzuna",
-   "titre": "Stage : Ingénieure / Ingénieur IA & Automatisation H/F (Stage)",
-   "entreprise": "Stage",
-   "lieu": "Lille-Nord",
-   "departement": "59",
-   "date": "2026-12-05",
-   "url": "https://www.adzuna.fr/details/5990949687?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Rejoindre Capgemini permet de construire son parcours professionnel en accord avec ses projets, épaulé par un collectif international de spécialistes. L'entreprise œuvre à révéler le potentiel technologique auprès d'organisations majeures, tout en s'engageant pour un avenir durable et inclusif. Les activités prévues pour ce stage comprennent : · Repérage des possibilités d'automatisation via l'IA : étude des modes de fonctionnement actuels dans les départements Commerce, Management, Delivery et…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-08",
+   "derniere_vue": "2026-12-11",
    "nouvelle": false
   },
   {
@@ -613,7 +651,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-10",
+   "derniere_vue": "2026-12-11",
    "nouvelle": false
   },
   {
@@ -632,7 +670,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-10",
+   "derniere_vue": "2026-12-11",
    "nouvelle": false
   },
   {
@@ -651,7 +689,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-10",
+   "derniere_vue": "2026-12-11",
    "nouvelle": false
   },
   {
@@ -670,7 +708,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-10",
+   "derniere_vue": "2026-12-11",
    "nouvelle": false
   },
   {
@@ -689,7 +727,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-10",
+   "derniere_vue": "2026-12-11",
    "nouvelle": false
   },
   {
@@ -708,7 +746,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-10",
+   "derniere_vue": "2026-12-11",
    "nouvelle": false
   },
   {
@@ -727,7 +765,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-10",
+   "derniere_vue": "2026-12-11",
    "nouvelle": false
   },
   {
@@ -766,25 +804,6 @@
    "niveau": [],
    "premiere_vue": "2026-12-04",
    "derniere_vue": "2026-12-04",
-   "nouvelle": false
-  },
-  {
-   "id": "az-5986472963",
-   "source": "Adzuna",
-   "titre": "Stage : Développeur(euse) fullstack Java F/H",
-   "entreprise": "CGI",
-   "lieu": "Lille",
-   "departement": "59",
-   "date": "2026-12-02",
-   "url": "https://www.adzuna.fr/details/5986472963?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Position Description: Nos équipes accompagnent les clients grands comptes lillois des secteurs retail, finance, service public et industrie sur des technologies variées et innovantes. CGI a choisi Lille pour implanter son centre d’excellence mondial pour le commerce et les services aux consommateurs. Tu rejoins CGI, leader mondial du conseil et des services numériques à Lille pour accompagner nos clients. Your future duties and responsibilities: - Monter en compétences sur les technologies Java…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-03",
-   "derniere_vue": "2026-12-03",
    "nouvelle": false
   },
   {
@@ -900,7 +919,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-10",
+   "derniere_vue": "2026-12-11",
    "nouvelle": false
   },
   {
@@ -919,7 +938,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-10",
+   "derniere_vue": "2026-12-11",
    "nouvelle": false
   },
   {
@@ -938,7 +957,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-10",
+   "derniere_vue": "2026-12-11",
    "nouvelle": false
   },
   {
@@ -957,7 +976,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-10",
+   "derniere_vue": "2026-12-11",
    "nouvelle": false
   },
   {
@@ -1090,26 +1109,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-10",
-   "nouvelle": false
-  },
-  {
-   "id": "az-5968885487",
-   "source": "Adzuna",
-   "titre": "Stage : Développeur java (F/H) - stage",
-   "entreprise": "AXA",
-   "lieu": "Roubaix-Ouest",
-   "departement": "59",
-   "date": "2026-11-17",
-   "url": "https://www.adzuna.fr/details/5968885487?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "VOTRE RÔLE ET VOS MISSIONS Dans le cadre de sa campagne de stage, AXA France recherche un Développeur java (F/H) en stage. En tant que Software Engineer EIP, vous intégrerez une équipe qui travaille sur la gestion des services utiles pour notre CRM Saleforce, outil critique pour l’activité de nos agents. L’une des 4 valeurs fondamentales d’AXA est « Customer First ». Et en tant que Software Engineer, vous serez amené à participer à l’élaboration et à la construction d’un produit qui se veut erg…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-03",
+   "derniere_vue": "2026-12-11",
    "nouvelle": false
   },
   {
@@ -1128,26 +1128,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-10",
-   "nouvelle": false
-  },
-  {
-   "id": "az-5961482786",
-   "source": "Adzuna",
-   "titre": "Stage : STAGE - Développeur Solutions Technologiques du SI (F/H) - LILLE",
-   "entreprise": "Groupe BPCE",
-   "lieu": "Villeneuve-d'Ascq",
-   "departement": "59",
-   "date": "2026-11-11",
-   "url": "https://www.adzuna.fr/details/5961482786?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Description de l'entreprise \"BPCE Solutions informatiques, c’est un acteur IT de référence implanté au cœur des territoires. Ce sont près de 2 600 femmes et hommes au service des Banques Populaires, des Caisses d’Epargne et de plusieurs métiers spécialisés du Groupe BPCE, 2e acteur bancaire en France. Nous imaginons et développons des solutions IT innovantes pour faciliter le quotidien de nos utilisateurs. Chaque jour, ce sont près de 1 français sur 2 qui utilisent nos solutions ! Entreprise in…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-03",
+   "derniere_vue": "2026-12-11",
    "nouvelle": false
   },
   {
@@ -1166,7 +1147,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-10",
+   "derniere_vue": "2026-12-11",
    "nouvelle": false
   },
   {
@@ -1185,7 +1166,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-10",
+   "derniere_vue": "2026-12-11",
    "nouvelle": false
   }
  ]
