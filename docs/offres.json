@@ -1,11 +1,51 @@
 {
- "mis_a_jour": "2026-12-12T20:53+00:00",
+ "mis_a_jour": "2026-12-13T20:05+00:00",
  "version_regles": 3,
  "sources": {
-  "Adzuna": "1280 offres lues",
+  "Adzuna": "1288 offres lues",
   "Jooble": "non configurée (clé manquante)"
  },
  "offres": [
+  {
+   "id": "az-6002064497",
+   "source": "Adzuna",
+   "titre": "Stage Développement de Solutions d'IA et Automatisation des Processus Industriels H/F",
+   "entreprise": "PSA Retail France SAS",
+   "lieu": "Bouchain",
+   "departement": "59",
+   "date": "2026-12-13",
+   "url": "https://www.adzuna.fr/details/6002064497?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "À noter sur ce job Vous avez ces compétences ? Cliquez dessus pour les ajouter rapidement à votre profil ! Intelligence artificielle Les missions du poste Au sein du service des systèmes d'information, vous serez amené(e) à identifier et analyser les cas d'usage de l'IA au sein de l'usine, à réaliser un benchmark des solutions existantes dans l'industrie automobile, à concevoir et mettre en oeuvre des workflows et des agents d'IA notamment avec Copilot Studio. Vous mettriez également en oeuvre …",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-13",
+   "nouvelle": true
+  },
+  {
+   "id": "az-5992239441",
+   "source": "Adzuna",
+   "titre": "Stage : Stage de Fin d'Études - Administrateur Systèmes SAP & Technologies Émergentes H/F",
+   "entreprise": "Stage",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-12-06",
+   "url": "https://www.adzuna.fr/details/5992239441?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "A propos du stage Vous évoluerez au sein de notre équipe infrastructure & cloud ERP à Lyon pour participer au maintien en condition opérationnelle, à la supervision, l'observabilité et à l'innovation et l'automatisation. Vos principales missions · Participer à l'administration courante de SAP S/4HANA sous l'environnement RISE with SAP (gestion des droits, rôles utilisateurs, sécurité fine, stratégie de transport). · Prendre en charge le support technique de niveau 1 & 2 sur les incidents liés à…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [
+    "Vise aussi Bac+4/5"
+   ],
+   "premiere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-13",
+   "nouvelle": true
+  },
   {
    "id": "az-6000539415",
    "source": "Adzuna",
@@ -22,7 +62,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-12",
-   "derniere_vue": "2026-12-12",
+   "derniere_vue": "2026-12-13",
    "nouvelle": true
   },
   {
@@ -41,7 +81,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-11",
-   "derniere_vue": "2026-12-12",
+   "derniere_vue": "2026-12-13",
    "nouvelle": true
   },
   {
@@ -60,7 +100,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-11",
-   "derniere_vue": "2026-12-12",
+   "derniere_vue": "2026-12-13",
    "nouvelle": true
   },
   {
@@ -79,7 +119,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-11",
-   "derniere_vue": "2026-12-12",
+   "derniere_vue": "2026-12-13",
    "nouvelle": true
   },
   {
@@ -98,7 +138,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-11",
-   "derniere_vue": "2026-12-12",
+   "derniere_vue": "2026-12-13",
    "nouvelle": true
   },
   {
@@ -136,27 +176,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-12",
-   "nouvelle": true
-  },
-  {
-   "id": "az-5996854897",
-   "source": "Adzuna",
-   "titre": "Stage Testeur Fonctionnel·le H/F",
-   "entreprise": "CGI",
-   "lieu": "Lille",
-   "departement": "59",
-   "date": "2026-12-10",
-   "url": "https://www.adzuna.fr/details/5996854897?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Stage : Testeur(se) fonctionnel(le) F/H Description de poste Nos équipes accompagnent les clients grands comptes lillois des secteurs retail, finance, service public et industrie sur des technologies variées et innovantes. CGI a choisi Lille pour implanter son centre d'excellence mondial pour le commerce et les services aux consommateurs. Tu rejoins CGI, leader mondial du conseil et des services numériques à Lille et accompagne nos clients en tant que Testeur(se) fonctionnel(le). Fonctions et r…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-12",
-   "nouvelle": true
+   "derniere_vue": "2026-12-13",
+   "nouvelle": false
   },
   {
    "id": "az-5996854886",
@@ -174,8 +195,27 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-12",
-   "nouvelle": true
+   "derniere_vue": "2026-12-13",
+   "nouvelle": false
+  },
+  {
+   "id": "az-5996854897",
+   "source": "Adzuna",
+   "titre": "Stage Testeur Fonctionnel·le H/F",
+   "entreprise": "CGI",
+   "lieu": "Lille",
+   "departement": "59",
+   "date": "2026-12-10",
+   "url": "https://www.adzuna.fr/details/5996854897?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Stage : Testeur(se) fonctionnel(le) F/H Description de poste Nos équipes accompagnent les clients grands comptes lillois des secteurs retail, finance, service public et industrie sur des technologies variées et innovantes. CGI a choisi Lille pour implanter son centre d'excellence mondial pour le commerce et les services aux consommateurs. Tu rejoins CGI, leader mondial du conseil et des services numériques à Lille et accompagne nos clients en tant que Testeur(se) fonctionnel(le). Fonctions et r…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-10",
+   "derniere_vue": "2026-12-13",
+   "nouvelle": false
   },
   {
    "id": "az-5996853709",
@@ -193,8 +233,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-12",
-   "nouvelle": true
+   "derniere_vue": "2026-12-13",
+   "nouvelle": false
   },
   {
    "id": "az-5996853526",
@@ -214,8 +254,8 @@
     "Vise aussi Bac+4/5"
    ],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-12",
-   "nouvelle": true
+   "derniere_vue": "2026-12-13",
+   "nouvelle": false
   },
   {
    "id": "az-5996852304",
@@ -233,8 +273,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-12",
-   "nouvelle": true
+   "derniere_vue": "2026-12-13",
+   "nouvelle": false
   },
   {
    "id": "az-5996850370",
@@ -252,8 +292,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-12",
-   "nouvelle": true
+   "derniere_vue": "2026-12-13",
+   "nouvelle": false
   },
   {
    "id": "az-5997318884",
@@ -272,26 +312,7 @@
    "niveau": [],
    "premiere_vue": "2026-12-10",
    "derniere_vue": "2026-12-10",
-   "nouvelle": true
-  },
-  {
-   "id": "az-5984678590",
-   "source": "Adzuna",
-   "titre": "Stage Software Engineer (H/F) – Lille",
-   "entreprise": "IPPON Technologies",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-12-01",
-   "url": "https://www.adzuna.fr/details/5984678590?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "➡️ Le stage commencera par 2 mois de formation, afin de te familiariser avec notre environnement technique et nos pratiques : Java/Kotlin, Spring Boot, framework front (Angular, React ou Vue), tests automatisés, clean code, TDD/BDD. ➡️ Tu passeras ensuite 4 mois en mise en pratique, sur des projets clients ou internes. Tu pourras notamment développer des fonctionnalités front et back, écrire et maintenir des tests unitaires et d'intégration, participer à des revues de code et contribuer aux cho…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-12",
-   "nouvelle": true
+   "nouvelle": false
   },
   {
    "id": "az-5984678588",
@@ -309,8 +330,27 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-12",
-   "nouvelle": true
+   "derniere_vue": "2026-12-13",
+   "nouvelle": false
+  },
+  {
+   "id": "az-5984678590",
+   "source": "Adzuna",
+   "titre": "Stage Software Engineer (H/F) – Lille",
+   "entreprise": "IPPON Technologies",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-12-01",
+   "url": "https://www.adzuna.fr/details/5984678590?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "➡️ Le stage commencera par 2 mois de formation, afin de te familiariser avec notre environnement technique et nos pratiques : Java/Kotlin, Spring Boot, framework front (Angular, React ou Vue), tests automatisés, clean code, TDD/BDD. ➡️ Tu passeras ensuite 4 mois en mise en pratique, sur des projets clients ou internes. Tu pourras notamment développer des fonctionnalités front et back, écrire et maintenir des tests unitaires et d'intégration, participer à des revues de code et contribuer aux cho…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-10",
+   "derniere_vue": "2026-12-13",
+   "nouvelle": false
   },
   {
    "id": "az-5946446378",
@@ -328,8 +368,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-12",
-   "nouvelle": true
+   "derniere_vue": "2026-12-13",
+   "nouvelle": false
   },
   {
    "id": "az-5946446373",
@@ -347,8 +387,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-12",
-   "nouvelle": true
+   "derniere_vue": "2026-12-13",
+   "nouvelle": false
   },
   {
    "id": "az-5994607412",
@@ -366,7 +406,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-09",
-   "derniere_vue": "2026-12-12",
+   "derniere_vue": "2026-12-13",
    "nouvelle": false
   },
   {
@@ -385,7 +425,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-09",
-   "derniere_vue": "2026-12-12",
+   "derniere_vue": "2026-12-13",
    "nouvelle": false
   },
   {
@@ -404,7 +444,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-12",
+   "derniere_vue": "2026-12-13",
    "nouvelle": false
   },
   {
@@ -423,7 +463,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-12",
+   "derniere_vue": "2026-12-13",
    "nouvelle": false
   },
   {
@@ -442,7 +482,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-12",
+   "derniere_vue": "2026-12-13",
    "nouvelle": false
   },
   {
@@ -461,7 +501,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-12",
+   "derniere_vue": "2026-12-13",
    "nouvelle": false
   },
   {
@@ -499,7 +539,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-12",
+   "derniere_vue": "2026-12-13",
    "nouvelle": false
   },
   {
@@ -518,7 +558,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-12",
+   "derniere_vue": "2026-12-13",
    "nouvelle": false
   },
   {
@@ -537,7 +577,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-12",
+   "derniere_vue": "2026-12-13",
    "nouvelle": false
   },
   {
@@ -556,7 +596,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-12",
+   "derniere_vue": "2026-12-13",
    "nouvelle": false
   },
   {
@@ -575,7 +615,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-12",
+   "derniere_vue": "2026-12-13",
    "nouvelle": false
   },
   {
@@ -651,7 +691,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-12",
+   "derniere_vue": "2026-12-13",
    "nouvelle": false
   },
   {
@@ -670,7 +710,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-12",
+   "derniere_vue": "2026-12-13",
    "nouvelle": false
   },
   {
@@ -689,7 +729,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-12",
+   "derniere_vue": "2026-12-13",
    "nouvelle": false
   },
   {
@@ -708,7 +748,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-12",
+   "derniere_vue": "2026-12-13",
    "nouvelle": false
   },
   {
@@ -727,7 +767,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-12",
+   "derniere_vue": "2026-12-13",
    "nouvelle": false
   },
   {
@@ -746,7 +786,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-12",
+   "derniere_vue": "2026-12-13",
    "nouvelle": false
   },
   {
@@ -765,7 +805,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-12",
+   "derniere_vue": "2026-12-13",
    "nouvelle": false
   },
   {
@@ -900,7 +940,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-12",
+   "derniere_vue": "2026-12-13",
    "nouvelle": false
   },
   {
@@ -919,7 +959,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-12",
+   "derniere_vue": "2026-12-13",
    "nouvelle": false
   },
   {
@@ -938,7 +978,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-12",
+   "derniere_vue": "2026-12-13",
    "nouvelle": false
   },
   {
@@ -957,26 +997,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-12",
-   "nouvelle": false
-  },
-  {
-   "id": "az-5978348055",
-   "source": "Adzuna",
-   "titre": "Stage - Développeur/se .NET - Services financiers - Lille",
-   "entreprise": "Sopra Steria",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-11-25",
-   "url": "https://www.adzuna.fr/details/5978348055?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums. L'entreprise Sopra Steria recherche actuellement des profils : Description du poste Au sein de la verticale Services Financiers , vous intervenez pour des acteurs majeurs de la banque, de l'assurance et des services financiers sur des projets applic…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-05",
+   "derniere_vue": "2026-12-13",
    "nouvelle": false
   },
   {
@@ -999,25 +1020,6 @@
    "nouvelle": false
   },
   {
-   "id": "az-5977009774",
-   "source": "Adzuna",
-   "titre": "Stage : STAGE – Chargé de Customer Success & Adoption de Plateforme Data (F/H)",
-   "entreprise": "Castorama",
-   "lieu": "Seclin-Nord",
-   "departement": "59",
-   "date": "2026-11-24",
-   "url": "https://www.adzuna.fr/details/5977009774?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Tu recherches un stage conventionné de 6 mois à partir de janvier/février 2027 ? Rejoins l'équipe Retail Media & Data Monetization de Kingfisher et contribue au développement de CoreIQ, notre plateforme data dédiée à nos fournisseurs partenaires. Ce stage s'adresse à un profil Commerce / Marketing qui aime autant accompagner des clients que comprendre les chiffres, explorer les données et résoudre des problématiques business. Rattaché(e) à Maxime, notre Head of Data & Retail Media Programs, tu …",
-   "duree": {
-    "categorie": "trop_longue",
-    "extrait": "stage conventionne de 6 mois"
-   },
-   "niveau": [],
-   "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-05",
-   "nouvelle": false
-  },
-  {
    "id": "az-5969977755",
    "source": "Adzuna",
    "titre": "Stage/alternance Chargé(e) d'accompagnement à l'adoption de l'IA",
@@ -1033,7 +1035,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-12",
+   "derniere_vue": "2026-12-13",
    "nouvelle": false
   },
   {
@@ -1052,7 +1054,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-12",
+   "derniere_vue": "2026-12-13",
    "nouvelle": false
   },
   {
@@ -1071,7 +1073,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-12",
+   "derniere_vue": "2026-12-13",
    "nouvelle": false
   },
   {
@@ -1090,7 +1092,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-12",
+   "derniere_vue": "2026-12-13",
    "nouvelle": false
   }
  ]
