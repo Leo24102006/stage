@@ -1,8 +1,8 @@
 {
- "mis_a_jour": "2026-12-13T20:05+00:00",
+ "mis_a_jour": "2026-12-14T22:58+00:00",
  "version_regles": 3,
  "sources": {
-  "Adzuna": "1288 offres lues",
+  "Adzuna": "1291 offres lues, 1 requête(s) en erreur",
   "Jooble": "non configurée (clé manquante)"
  },
  "offres": [
@@ -22,7 +22,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-13",
-   "derniere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-14",
    "nouvelle": true
   },
   {
@@ -43,7 +43,7 @@
     "Vise aussi Bac+4/5"
    ],
    "premiere_vue": "2026-12-13",
-   "derniere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-14",
    "nouvelle": true
   },
   {
@@ -62,7 +62,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-12",
-   "derniere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-14",
    "nouvelle": true
   },
   {
@@ -81,8 +81,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-11",
-   "derniere_vue": "2026-12-13",
-   "nouvelle": true
+   "derniere_vue": "2026-12-14",
+   "nouvelle": false
   },
   {
    "id": "az-5999850578",
@@ -100,8 +100,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-11",
-   "derniere_vue": "2026-12-13",
-   "nouvelle": true
+   "derniere_vue": "2026-12-14",
+   "nouvelle": false
   },
   {
    "id": "az-5999366742",
@@ -119,8 +119,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-11",
-   "derniere_vue": "2026-12-13",
-   "nouvelle": true
+   "derniere_vue": "2026-12-14",
+   "nouvelle": false
   },
   {
    "id": "az-5999366295",
@@ -138,8 +138,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-11",
-   "derniere_vue": "2026-12-13",
-   "nouvelle": true
+   "derniere_vue": "2026-12-14",
+   "nouvelle": false
   },
   {
    "id": "az-5999367752",
@@ -158,7 +158,7 @@
    "niveau": [],
    "premiere_vue": "2026-12-11",
    "derniere_vue": "2026-12-11",
-   "nouvelle": true
+   "nouvelle": false
   },
   {
    "id": "az-5998129999",
@@ -176,7 +176,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-14",
    "nouvelle": false
   },
   {
@@ -195,7 +195,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-14",
    "nouvelle": false
   },
   {
@@ -214,7 +214,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-14",
    "nouvelle": false
   },
   {
@@ -233,7 +233,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-14",
    "nouvelle": false
   },
   {
@@ -254,7 +254,7 @@
     "Vise aussi Bac+4/5"
    ],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-14",
    "nouvelle": false
   },
   {
@@ -273,7 +273,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-14",
    "nouvelle": false
   },
   {
@@ -292,7 +292,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-14",
    "nouvelle": false
   },
   {
@@ -330,7 +330,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-14",
    "nouvelle": false
   },
   {
@@ -349,26 +349,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-13",
-   "nouvelle": false
-  },
-  {
-   "id": "az-5946446378",
-   "source": "Adzuna",
-   "titre": "Stage Ingénieur Génie Logiciel Modélisation et Back H/F",
-   "entreprise": "CEA",
-   "lieu": "Lille",
-   "departement": "59",
-   "date": "2026-10-30",
-   "url": "https://www.adzuna.fr/details/5946446378?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Nous rejoindre, pour quoi faire ? Vous aurez pour mission la participation au développement de sous-modules appartenant à un projet plus large de développement de Jumeaux Numériques. Vous disposerez d'interfaces innovantes (tactiles, grande dimensions) permettant une lecture facilitée des résultats de simulation. Dans ce cadre vous interagirez avec l'ensemble de l'équipe (product owner, lead dev, dev etc) et les partenaires industriels. Dans le cadre du sujet de stage : Participation au dévelop…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-14",
    "nouvelle": false
   },
   {
@@ -387,7 +368,26 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-14",
+   "nouvelle": false
+  },
+  {
+   "id": "az-5946446378",
+   "source": "Adzuna",
+   "titre": "Stage Ingénieur Génie Logiciel Modélisation et Back H/F",
+   "entreprise": "CEA",
+   "lieu": "Lille",
+   "departement": "59",
+   "date": "2026-10-30",
+   "url": "https://www.adzuna.fr/details/5946446378?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Nous rejoindre, pour quoi faire ? Vous aurez pour mission la participation au développement de sous-modules appartenant à un projet plus large de développement de Jumeaux Numériques. Vous disposerez d'interfaces innovantes (tactiles, grande dimensions) permettant une lecture facilitée des résultats de simulation. Dans ce cadre vous interagirez avec l'ensemble de l'équipe (product owner, lead dev, dev etc) et les partenaires industriels. Dans le cadre du sujet de stage : Participation au dévelop…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-10",
+   "derniere_vue": "2026-12-14",
    "nouvelle": false
   },
   {
@@ -406,7 +406,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-09",
-   "derniere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-14",
    "nouvelle": false
   },
   {
@@ -425,26 +425,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-09",
-   "derniere_vue": "2026-12-13",
-   "nouvelle": false
-  },
-  {
-   "id": "az-5994608799",
-   "source": "Adzuna",
-   "titre": "Stage DevOps",
-   "entreprise": "Capgemini",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-12-08",
-   "url": "https://www.adzuna.fr/details/5994608799?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums. L'entreprise Capgemini recherche actuellement des profils : En projet votre rôle sera de : Concevoir des pipelines DevOps (jobs Jenkins, tâches Gradle/MAVEN …) ; Participer à l’automatisation des processus ou des chaînes de traitement ; Participer e…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-14",
    "nouvelle": false
   },
   {
@@ -463,7 +444,26 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-14",
+   "nouvelle": false
+  },
+  {
+   "id": "az-5994608799",
+   "source": "Adzuna",
+   "titre": "Stage DevOps",
+   "entreprise": "Capgemini",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-12-08",
+   "url": "https://www.adzuna.fr/details/5994608799?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums. L'entreprise Capgemini recherche actuellement des profils : En projet votre rôle sera de : Concevoir des pipelines DevOps (jobs Jenkins, tâches Gradle/MAVEN …) ; Participer à l’automatisation des processus ou des chaînes de traitement ; Participer e…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-08",
+   "derniere_vue": "2026-12-14",
    "nouvelle": false
   },
   {
@@ -482,7 +482,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-14",
    "nouvelle": false
   },
   {
@@ -501,7 +501,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-14",
    "nouvelle": false
   },
   {
@@ -539,7 +539,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-14",
    "nouvelle": false
   },
   {
@@ -558,7 +558,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-14",
    "nouvelle": false
   },
   {
@@ -577,7 +577,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-14",
    "nouvelle": false
   },
   {
@@ -596,7 +596,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-14",
    "nouvelle": false
   },
   {
@@ -615,7 +615,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-14",
    "nouvelle": false
   },
   {
@@ -691,7 +691,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-14",
    "nouvelle": false
   },
   {
@@ -710,7 +710,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-14",
    "nouvelle": false
   },
   {
@@ -729,7 +729,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-14",
    "nouvelle": false
   },
   {
@@ -748,7 +748,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-14",
    "nouvelle": false
   },
   {
@@ -767,7 +767,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-14",
    "nouvelle": false
   },
   {
@@ -786,7 +786,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-14",
    "nouvelle": false
   },
   {
@@ -805,7 +805,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-14",
    "nouvelle": false
   },
   {
@@ -828,103 +828,6 @@
    "nouvelle": false
   },
   {
-   "id": "az-5981250827",
-   "source": "Adzuna",
-   "titre": "Stage DevOps",
-   "entreprise": "Forums Talents Handicap",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-11-28",
-   "url": "https://www.adzuna.fr/details/5981250827?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "En projet votre rôle sera de : Concevoir des pipelines DevOps (jobs Jenkins, tâches Gradle/MAVEN …) ; Participer à l’automatisation des processus ou des chaînes de traitement ; Participer et valider les architectures techniques cibles ; Participer à optimiser et automatiser les déploiements applicatifs (CI/CD) ; Préparer les tests techniques pour les recettes techniques ; Rédiger de la documentation technique. Profil recherché: En recherche d’un stage de fin d’études pour valider une formation …",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [
-    "Vise aussi Bac+4/5"
-   ],
-   "premiere_vue": "2026-11-28",
-   "derniere_vue": "2026-12-06",
-   "nouvelle": false
-  },
-  {
-   "id": "az-5981250803",
-   "source": "Adzuna",
-   "titre": "Stage développeuse / développeur .net",
-   "entreprise": "Forums Talents Handicap",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-11-28",
-   "url": "https://www.adzuna.fr/details/5981250803?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Vos mission Sous la responsabilité d’une référente / d’un référent vous participerez à : · L’ identification des besoins et des cas d’utilisations métiers. · La conception et le déploiement de la solution technique. · Le développement et test des fonctionnalités développées. · L’ automatisation , la fabrication et le déploiement de la solution. · La présentation et la démonstration du produit à chaque fin de sprint. De formation supérieure en informatique, vous avez une appétence et idéalement …",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-11-28",
-   "derniere_vue": "2026-12-06",
-   "nouvelle": false
-  },
-  {
-   "id": "az-5981250478",
-   "source": "Adzuna",
-   "titre": "Développeuse / Développeur fullstack - Stage",
-   "entreprise": "Forums Talents Handicap",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-11-28",
-   "url": "https://www.adzuna.fr/details/5981250478?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Vos missions Durant votre stage, vous rejoignez nos équipes sur des projets clients ou internes et assistez activement nos équipes de développement. Avec l’aide de votre responsable, vous participez aux missions suivantes : Analyser les besoins et participer à la conception technique et fonctionnelle Participer au développement d'applications web en Java et Angular Contribuer à la mise en place de pipelines CI/CD et à l'intégration des nouvelles fonctionnalités dans l'infrastructure existante E…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-11-28",
-   "derniere_vue": "2026-12-06",
-   "nouvelle": false
-  },
-  {
-   "id": "az-5981250387",
-   "source": "Adzuna",
-   "titre": "Ingénieure / Ingénieur Cybersécurité GRC - Stage",
-   "entreprise": "Forums Talents Handicap",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-11-28",
-   "url": "https://www.adzuna.fr/details/5981250387?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Vos missions Analyse des risques liés à la sécurité des SI Contribution à la conformité (ISO 27001, RGPD, NIS2, DORA) Suivi des plans d’actions et indicateurs GRC Participation à la sensibilisation cybersécurité Profil recherché: Votre profil Étudiant(e) en cybersécurité, informatique ou gestion des risques Connaissances en sécurité des SI et normes Rigueur, esprit d’analyse, bon relationnel Anglais B2 Quelques raisons de nous rejoindre Communauté d’experts : intégrez un réseau mondial de 15 00…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-11-28",
-   "derniere_vue": "2026-12-06",
-   "nouvelle": false
-  },
-  {
-   "id": "az-5981249211",
-   "source": "Adzuna",
-   "titre": "Ingénieure / Ingénieur Cloud Security - Stage",
-   "entreprise": "Forums Talents Handicap",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-11-28",
-   "url": "https://www.adzuna.fr/details/5981249211?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Vos missions Accompagné(e) par des experts Cloud et Cybersécurité, vous pourrez intervenir sur : L'analyse et l'amélioration de la sécurité des environnements Cloud La mise en œuvre de bonnes pratiques de sécurité sur les plateformes Cloud La sécurisation des environnements Kubernetes (AKS notamment) L'automatisation des contrôles et des processus de sécurité La réalisation d'audits techniques et d'analyses de risques La participation aux activités de veille technologique et cybersécurité La pr…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-11-28",
-   "derniere_vue": "2026-12-06",
-   "nouvelle": false
-  },
-  {
    "id": "az-5978991416",
    "source": "Adzuna",
    "titre": "Stage - Développeur/se Java - Défense et Sécurité - Lille",
@@ -940,7 +843,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-14",
    "nouvelle": false
   },
   {
@@ -959,7 +862,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-14",
    "nouvelle": false
   },
   {
@@ -978,7 +881,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-14",
    "nouvelle": false
   },
   {
@@ -997,7 +900,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-14",
    "nouvelle": false
   },
   {
@@ -1035,7 +938,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-14",
    "nouvelle": false
   },
   {
@@ -1073,7 +976,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-14",
    "nouvelle": false
   },
   {
@@ -1092,7 +995,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-14",
    "nouvelle": false
   }
  ]
