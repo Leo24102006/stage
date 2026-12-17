@@ -1,11 +1,87 @@
 {
- "mis_a_jour": "2026-12-16T16:08+00:00",
+ "mis_a_jour": "2026-12-17T11:48+00:00",
  "version_regles": 3,
  "sources": {
-  "Adzuna": "1321 offres lues",
+  "Adzuna": "1331 offres lues",
   "Jooble": "non configurée (clé manquante)"
  },
  "offres": [
+  {
+   "id": "az-6006916761",
+   "source": "Adzuna",
+   "titre": "STAGE Ingénieur IA F/H",
+   "entreprise": "THALES",
+   "lieu": "Lambersart",
+   "departement": "59",
+   "date": "2026-12-16",
+   "url": "https://www.adzuna.fr/details/6006916761?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Lieu : Lille, France Construisons ensemble un avenir de confiance Thales est un leader mondial des hautes technologies spécialisé dans trois secteurs d’activité : Défense & Sécurité, Aéronautique & Spatial, et Cyber & Digital. Il développe des produits et solutions qui contribuent à un monde plus sûr, plus respectueux de l’environnement et plus inclusif. Le Groupe investit près de 4,5 milliards d’euros par an en Recherche & Développement, notamment dans des domaines clés de l’innovation tels qu…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-17",
+   "derniere_vue": "2026-12-17",
+   "nouvelle": true
+  },
+  {
+   "id": "az-6004895962",
+   "source": "Adzuna",
+   "titre": "Stage : Ingénieure / Ingénieur Cloud Security - Stage H/F (Stage)",
+   "entreprise": "Stage",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-12-15",
+   "url": "https://www.adzuna.fr/details/6004895962?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif. Vos missions Accompagné(e) par des exp…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-17",
+   "derniere_vue": "2026-12-17",
+   "nouvelle": true
+  },
+  {
+   "id": "az-6004896004",
+   "source": "Adzuna",
+   "titre": "Stage : Ingénieure / Ingénieur Cybersécurité GRC - Stage H/F (Stage)",
+   "entreprise": "Stage",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-12-15",
+   "url": "https://www.adzuna.fr/details/6004896004?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif. Vos missions * Analyse des risques lié…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-17",
+   "derniere_vue": "2026-12-17",
+   "nouvelle": true
+  },
+  {
+   "id": "az-5999850578",
+   "source": "Adzuna",
+   "titre": "Développeuse / Développeur Full Stack - Stage H/F (Stage)",
+   "entreprise": "CAPGEMINI FRANCE",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-12-11",
+   "url": "https://www.adzuna.fr/land/ad/5999850578?se=IrNEzw_68RGdfoXxvhEhng&utm_medium=api&utm_source=7ff1560c&v=26D8BFF14325F0472C4496EAD10505FFE6E8D874",
+   "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif. Mission En tant que stagiaire en dével…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-17",
+   "derniere_vue": "2026-12-17",
+   "nouvelle": true
+  },
   {
    "id": "az-6006011537",
    "source": "Adzuna",
@@ -22,7 +98,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-16",
+   "derniere_vue": "2026-12-17",
    "nouvelle": true
   },
   {
@@ -47,25 +123,6 @@
    "nouvelle": true
   },
   {
-   "id": "az-6004897101",
-   "source": "Adzuna",
-   "titre": "Stage : Ingénieure / Ingénieur IA & Automatisation H/F (Stage)",
-   "entreprise": "Stage",
-   "lieu": "Lille-Nord",
-   "departement": "59",
-   "date": "2026-12-15",
-   "url": "https://www.adzuna.fr/details/6004897101?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif * Identification des opportunités d'aut…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-16",
-   "nouvelle": true
-  },
-  {
    "id": "az-6004896865",
    "source": "Adzuna",
    "titre": "Stage : Stage - Développeur Commercial H/F",
@@ -81,7 +138,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-16",
+   "derniere_vue": "2026-12-17",
    "nouvelle": true
   },
   {
@@ -94,6 +151,25 @@
    "date": "2026-12-15",
    "url": "https://www.adzuna.fr/details/6004895627?utm_medium=api&utm_source=7ff1560c",
    "extrait": "Cabinet de conseil en ressources humaines et de recrutement, Winsearch se consacre à l'identification et au suivi de profils qualifiés. L'accompagnement proposé aux entreprises porte sur des recrutements ciblés, en particulier dans le secteur industriel, à travers une démarche humaine, experte et sur-mesure. Présente sur tout le territoire français, l'entreprise privilégie la durabilité et la qualité de ses recrutements tout en maintenant une proximité avec les candidats et ses clients. Pour ac…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-16",
+   "derniere_vue": "2026-12-17",
+   "nouvelle": true
+  },
+  {
+   "id": "az-6004897101",
+   "source": "Adzuna",
+   "titre": "Stage : Ingénieure / Ingénieur IA & Automatisation H/F (Stage)",
+   "entreprise": "Stage",
+   "lieu": "Lille-Nord",
+   "departement": "59",
+   "date": "2026-12-15",
+   "url": "https://www.adzuna.fr/details/6004897101?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif * Identification des opportunités d'aut…",
    "duree": {
     "categorie": "non_precisee",
     "extrait": ""
@@ -123,25 +199,6 @@
    "nouvelle": true
   },
   {
-   "id": "az-6003636656",
-   "source": "Adzuna",
-   "titre": "Développeuse / Développeur Full Stack - Stage H/F (Stage)",
-   "entreprise": "CAPGEMINI FRANCE",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-12-14",
-   "url": "https://www.adzuna.fr/details/6003636656?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif. Mission En tant que stagiaire en dével…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-16",
-   "nouvelle": true
-  },
-  {
    "id": "az-6003550112",
    "source": "Adzuna",
    "titre": "Stage : Stage - Concepteur Développeur H/F",
@@ -157,7 +214,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-16",
+   "derniere_vue": "2026-12-17",
    "nouvelle": true
   },
   {
@@ -176,7 +233,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-16",
+   "derniere_vue": "2026-12-17",
    "nouvelle": true
   },
   {
@@ -195,7 +252,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-13",
-   "derniere_vue": "2026-12-16",
+   "derniere_vue": "2026-12-17",
    "nouvelle": false
   },
   {
@@ -235,7 +292,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-11",
-   "derniere_vue": "2026-12-16",
+   "derniere_vue": "2026-12-17",
    "nouvelle": false
   },
   {
@@ -254,7 +311,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-11",
-   "derniere_vue": "2026-12-16",
+   "derniere_vue": "2026-12-17",
    "nouvelle": false
   },
   {
@@ -273,7 +330,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-11",
-   "derniere_vue": "2026-12-16",
+   "derniere_vue": "2026-12-17",
    "nouvelle": false
   },
   {
@@ -292,7 +349,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-16",
+   "derniere_vue": "2026-12-17",
    "nouvelle": false
   },
   {
@@ -412,25 +469,6 @@
    "nouvelle": false
   },
   {
-   "id": "az-5997318884",
-   "source": "Adzuna",
-   "titre": "Stage : Ingénieure / Ingénieur Cybersécurité GRC - Stage H/F (Stage)",
-   "entreprise": "Stage",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-12-10",
-   "url": "https://www.adzuna.fr/details/5997318884?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Intégrer Capgemini offre l'opportunité de construire son parcours professionnel avec l'appui d'un réseau international de spécialistes, tout en aidant de grandes organisations à exploiter le potentiel technologique dans une démarche durable et inclusive. Le groupe favorise un environnement multiculturel, inclusif et handi-accueillant. Il s'attache à valoriser la diversité, faire grandir les compétences, soutenir des actions solidaires avec ses partenaires et limiter ses impacts environnementaux…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-10",
-   "nouvelle": false
-  },
-  {
    "id": "az-5984678588",
    "source": "Adzuna",
    "titre": "Stage Data Engineer / IA (H/F) – Lille",
@@ -446,7 +484,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-16",
+   "derniere_vue": "2026-12-17",
    "nouvelle": false
   },
   {
@@ -465,7 +503,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-16",
+   "derniere_vue": "2026-12-17",
    "nouvelle": false
   },
   {
@@ -522,7 +560,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-09",
-   "derniere_vue": "2026-12-16",
+   "derniere_vue": "2026-12-17",
    "nouvelle": false
   },
   {
@@ -541,7 +579,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-09",
-   "derniere_vue": "2026-12-16",
+   "derniere_vue": "2026-12-17",
    "nouvelle": false
   },
   {
@@ -560,7 +598,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-16",
+   "derniere_vue": "2026-12-17",
    "nouvelle": false
   },
   {
@@ -579,7 +617,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-16",
+   "derniere_vue": "2026-12-17",
    "nouvelle": false
   },
   {
@@ -598,7 +636,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-16",
+   "derniere_vue": "2026-12-17",
    "nouvelle": false
   },
   {
@@ -617,7 +655,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-16",
+   "derniere_vue": "2026-12-17",
    "nouvelle": false
   },
   {
@@ -628,7 +666,7 @@
    "lieu": "Nord",
    "departement": "59",
    "date": "2026-12-05",
-   "url": "https://www.adzuna.fr/details/5991275260?utm_medium=api&utm_source=7ff1560c",
+   "url": "https://www.adzuna.fr/land/ad/5991275260?se=zJhFyw_68RGX1-VnZOg1zg&utm_medium=api&utm_source=7ff1560c&v=63CCB66D66AA716796CB0E8D4A7E9E0F141B32F4",
    "extrait": "Winsearch est un cabinet de recrutement et de conseil en ressources humaines, spécialisé dans l'identification et l'accompagnement de profils qualifiés. Grâce à une approche humaine, experte et sur-mesure, nous accompagnons nos clients sur des recrutements ciblés, notamment dans les domaines de l'industrie. Implanté partout en France, notre cabinet se distingue par sa proximité avec les candidats et les entreprises, ainsi que par la qualité et la durabilité de nos recrutements. Dans le cadre du…",
    "duree": {
     "categorie": "non_precisee",
@@ -636,7 +674,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-16",
+   "derniere_vue": "2026-12-17",
    "nouvelle": false
   },
   {
@@ -655,26 +693,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-16",
-   "nouvelle": false
-  },
-  {
-   "id": "az-5990942676",
-   "source": "Adzuna",
-   "titre": "Stage : Ingénieure / Ingénieur Cloud Security - Stage H/F (Stage)",
-   "entreprise": "Stage",
-   "lieu": "Calais-Centre",
-   "departement": "62",
-   "date": "2026-12-05",
-   "url": "https://www.adzuna.fr/details/5990942676?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif. Vos missions Accompagné(e) par des exp…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-16",
+   "derniere_vue": "2026-12-17",
    "nouvelle": false
   },
   {
@@ -693,7 +712,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-16",
+   "derniere_vue": "2026-12-17",
    "nouvelle": false
   },
   {
@@ -735,41 +754,22 @@
    "nouvelle": false
   },
   {
-   "id": "az-5990950799",
+   "id": "az-5990945888",
    "source": "Adzuna",
-   "titre": "Stage : Stage Evaluation de Logiciels de Simulations Fluidiques H/F",
+   "titre": "Stage : Stage - Développeur .Net - Lille H/F",
    "entreprise": "Stage",
-   "lieu": "Fruges",
-   "departement": "62",
+   "lieu": "Nord",
+   "departement": "59",
    "date": "2026-12-05",
-   "url": "https://www.adzuna.fr/details/5990950799?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Le CETIM met à disposition de son personnel un cadre professionnel stimulant ainsi que des occasions de prendre part à des initiatives d'envergure liées à l'industrie du futur et au développement durable. Son pôle « Fluid And Sealing Technologies » intervient auprès des acteurs industriels dans des domaines variés : ingénierie d'évaluation des fuites, essais d'équipements, simulations thermofluidiques et recalage calculs/essais, caractérisation, qualification, analyse de défaillances et étude d…",
+   "url": "https://www.adzuna.fr/details/5990945888?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Le Groupe SII intervient dans le secteur de l'ingénierie et de l'innovation auprès de grands comptes. En 2026, l'entreprise a décroché le label Great Place To Work® pour la 9ème année de suite. Engagée avec la signature de la Charte d'engagement LGBT aux côtés de l'Association l'autre Cercle, SII est également reconnue entreprise Handi-accueillante. Dans le cadre des prestations d'un client, une équipe dédiée gère un portail SharePoint en prenant en charge l'étude des besoins, le déploiement de…",
    "duree": {
     "categorie": "non_precisee",
     "extrait": ""
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-16",
-   "nouvelle": false
-  },
-  {
-   "id": "az-5990942493",
-   "source": "Adzuna",
-   "titre": "Stage : Développeuse / Développeur fullstack - Stage H/F (Stage)",
-   "entreprise": "Stage",
-   "lieu": "Calais-Centre",
-   "departement": "62",
-   "date": "2026-12-05",
-   "url": "https://www.adzuna.fr/details/5990942493?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Chez Sogeti, la technologie coule dans nos veines. C'est cet intérêt pour la technologie qui nous guide au quotidien et qui est reflété dans notre slogan \" Made In Tech \". Grâce à notre passion commune pour la technologie, à notre culture entrepreneuriale et à l'importance que nous accordons à la formation continue, nous mettrons tout en oeuvre pour vous accompagner à libérer votre plein potentiel. Vos missions Durant votre stage, vous rejoignez nos équipes sur des projets clients ou internes e…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-16",
+   "derniere_vue": "2026-12-17",
    "nouvelle": false
   },
   {
@@ -788,26 +788,45 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-16",
+   "derniere_vue": "2026-12-17",
    "nouvelle": false
   },
   {
-   "id": "az-5990945888",
+   "id": "az-5990950799",
    "source": "Adzuna",
-   "titre": "Stage : Stage - Développeur .Net - Lille H/F",
+   "titre": "Stage : Stage Evaluation de Logiciels de Simulations Fluidiques H/F",
    "entreprise": "Stage",
-   "lieu": "Nord",
-   "departement": "59",
+   "lieu": "Fruges",
+   "departement": "62",
    "date": "2026-12-05",
-   "url": "https://www.adzuna.fr/details/5990945888?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Le Groupe SII intervient dans le secteur de l'ingénierie et de l'innovation auprès de grands comptes. En 2026, l'entreprise a décroché le label Great Place To Work® pour la 9ème année de suite. Engagée avec la signature de la Charte d'engagement LGBT aux côtés de l'Association l'autre Cercle, SII est également reconnue entreprise Handi-accueillante. Dans le cadre des prestations d'un client, une équipe dédiée gère un portail SharePoint en prenant en charge l'étude des besoins, le déploiement de…",
+   "url": "https://www.adzuna.fr/details/5990950799?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Le CETIM met à disposition de son personnel un cadre professionnel stimulant ainsi que des occasions de prendre part à des initiatives d'envergure liées à l'industrie du futur et au développement durable. Son pôle « Fluid And Sealing Technologies » intervient auprès des acteurs industriels dans des domaines variés : ingénierie d'évaluation des fuites, essais d'équipements, simulations thermofluidiques et recalage calculs/essais, caractérisation, qualification, analyse de défaillances et étude d…",
    "duree": {
     "categorie": "non_precisee",
     "extrait": ""
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-16",
+   "derniere_vue": "2026-12-17",
+   "nouvelle": false
+  },
+  {
+   "id": "az-5990942493",
+   "source": "Adzuna",
+   "titre": "Stage : Développeuse / Développeur fullstack - Stage H/F (Stage)",
+   "entreprise": "Stage",
+   "lieu": "Calais-Centre",
+   "departement": "62",
+   "date": "2026-12-05",
+   "url": "https://www.adzuna.fr/details/5990942493?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Chez Sogeti, la technologie coule dans nos veines. C'est cet intérêt pour la technologie qui nous guide au quotidien et qui est reflété dans notre slogan \" Made In Tech \". Grâce à notre passion commune pour la technologie, à notre culture entrepreneuriale et à l'importance que nous accordons à la formation continue, nous mettrons tout en oeuvre pour vous accompagner à libérer votre plein potentiel. Vos missions Durant votre stage, vous rejoignez nos équipes sur des projets clients ou internes e…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-05",
+   "derniere_vue": "2026-12-17",
    "nouvelle": false
   },
   {
@@ -845,7 +864,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-16",
+   "derniere_vue": "2026-12-17",
    "nouvelle": false
   },
   {
@@ -864,7 +883,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-16",
+   "derniere_vue": "2026-12-17",
    "nouvelle": false
   },
   {
@@ -883,7 +902,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-16",
+   "derniere_vue": "2026-12-17",
    "nouvelle": false
   },
   {
@@ -902,7 +921,26 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-16",
+   "derniere_vue": "2026-12-17",
+   "nouvelle": false
+  },
+  {
+   "id": "az-5978991080",
+   "source": "Adzuna",
+   "titre": "Stage Consultant.e SAP - SAP Excellence Center - Lille",
+   "entreprise": "Forums Talents Handicap",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-11-26",
+   "url": "https://www.adzuna.fr/details/5978991080?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Description du poste Vous êtes rattaché(e) à notre Business Line SAP de Sopra Steria, basé à Villeneuve d'Ascq. Cette dernière accompagne dans la mise en oeuvre de leur SI nos clients Grands Comptes et locaux dans de nombreux secteurs d'activités : Retail, Industrie, logistique, Finance. Dès votre arrivée, vous êtes accompagné(e) dans la montée en compétences sur l'ERP grâce à une équipe experte de Consultants : domaines fonctionnels (finance, logistique, supply chain), ou techniques (ABAP) et …",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-11-27",
+   "derniere_vue": "2026-12-17",
    "nouvelle": false
   },
   {
@@ -925,44 +963,6 @@
    "nouvelle": false
   },
   {
-   "id": "az-5978991080",
-   "source": "Adzuna",
-   "titre": "Stage Consultant.e SAP - SAP Excellence Center - Lille",
-   "entreprise": "Forums Talents Handicap",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-11-26",
-   "url": "https://www.adzuna.fr/details/5978991080?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Description du poste Vous êtes rattaché(e) à notre Business Line SAP de Sopra Steria, basé à Villeneuve d'Ascq. Cette dernière accompagne dans la mise en oeuvre de leur SI nos clients Grands Comptes et locaux dans de nombreux secteurs d'activités : Retail, Industrie, logistique, Finance. Dès votre arrivée, vous êtes accompagné(e) dans la montée en compétences sur l'ERP grâce à une équipe experte de Consultants : domaines fonctionnels (finance, logistique, supply chain), ou techniques (ABAP) et …",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-16",
-   "nouvelle": false
-  },
-  {
-   "id": "az-5977009733",
-   "source": "Adzuna",
-   "titre": "Stage : Stage – Data Engineer (F/H) – Lille",
-   "entreprise": "Caisse d'Epargne",
-   "lieu": "Villeneuve-d'Ascq",
-   "departement": "59",
-   "date": "2026-11-24",
-   "url": "https://www.adzuna.fr/details/5977009733?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Description de l'entreprise BPCE Solutions informatiques, c’est un acteur IT de référence implanté au cœur des territoires. Ce sont près de 2 600 femmes et hommes au service des Banques Populaires, des Caisses d’Epargne et de plusieurs métiers spécialisés du Groupe BPCE, 2e acteur bancaire en France. Nous imaginons et développons des solutions IT innovantes pour faciliter le quotidien de nos utilisateurs. Chaque jour, ce sont près de 1 français sur 2 qui utilisent nos solutions ! Entreprise inc…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-09",
-   "nouvelle": false
-  },
-  {
    "id": "az-5969977755",
    "source": "Adzuna",
    "titre": "Stage/alternance Chargé(e) d'accompagnement à l'adoption de l'IA",
@@ -978,7 +978,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-16",
+   "derniere_vue": "2026-12-17",
    "nouvelle": false
   },
   {
@@ -1016,26 +1016,26 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-16",
+   "derniere_vue": "2026-12-17",
    "nouvelle": false
   },
   {
    "id": "az-5937413204",
    "source": "Adzuna",
    "titre": "Stage - ia et télédétection : Étude de l'apport des embeddings pour l'analyse et l'exploitation des données d'observation de la terre - h/f",
-   "entreprise": "CLS",
+   "entreprise": "MDA Space",
    "lieu": "Villeneuve-d'Ascq",
    "departement": "59",
    "date": "2026-10-22",
    "url": "https://www.adzuna.fr/details/5937413204?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Description entreprise : CLS, filiale du CNES et de la CNP, est une société à mission internationale, pionnière dans la fourniture de solutions d'observation et de surveillance de la Terre depuis 1986. Sa vision est d'imaginer et de déployer des solutions innovantes pour comprendre, protéger notre Planète et gérer durablement ses ressources. Opérateur historique des balises Argos, CLS, avec plus de 1200 collaborateurs dans le monde, sur près de 41 sites dans 20 pays et un chiffre d’affaires ann…",
+   "extrait": "Description entreprise : CLS fait désormais partie de MDA Space. Ensemble, nous associons l’expertise mondiale de CLS dans les données et services satellitaires aux technologies avancées d’observation de la Terre et aux capacités spatiales de MDA Space. En construisant le lien entre l’existant et le possible, MDA Space est un leader mondial des satellites de télécommunications, de l’exploration et des infrastructures spatiales, ainsi que de l’observation de la Terre et de l’espace. Fort de plus…",
    "duree": {
     "categorie": "non_precisee",
     "extrait": ""
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-16",
+   "derniere_vue": "2026-12-17",
    "nouvelle": false
   }
  ]
