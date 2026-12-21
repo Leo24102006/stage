@@ -1,11 +1,68 @@
 {
- "mis_a_jour": "2026-12-20T10:56+00:00",
+ "mis_a_jour": "2026-12-21T13:17+00:00",
  "version_regles": 3,
  "sources": {
-  "Adzuna": "1353 offres lues",
+  "Adzuna": "1323 offres lues",
   "Jooble": "non configurée (clé manquante)"
  },
  "offres": [
+  {
+   "id": "az-6015377950",
+   "source": "Adzuna",
+   "titre": "Ingénieure / Ingénieur IA & Automatisation H/F (Stage)",
+   "entreprise": "CAPGEMINI FRANCE",
+   "lieu": "Lille-Nord",
+   "departement": "59",
+   "date": "2026-12-21",
+   "url": "https://www.adzuna.fr/details/6015377950?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif * Identification des opportunités d'aut…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-21",
+   "derniere_vue": "2026-12-21",
+   "nouvelle": true
+  },
+  {
+   "id": "az-6012630753",
+   "source": "Adzuna",
+   "titre": "Offre de Stage - l'IA dans l'éducation",
+   "entreprise": "Institut Catholique de Lille",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-12-20",
+   "url": "https://www.adzuna.fr/details/6012630753?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "À propos de Institut Catholique de Lille Fondée en 1875, l’Université Catholique de Lille est un établissement pluridisciplinaire unique en France qui fédère 5 Facultés, 18 Écoles, Grandes Écoles et Instituts, avec plus de 43 000 étudiants dans 350 parcours de formation en 2025. L’Université Catholique de Lille intègre également un groupe hospitalier et des établissements médico-sociaux (près de 2000 lits et places au total), et des quartiers d’innovation sociale. Plus grande Université privée …",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-21",
+   "derniere_vue": "2026-12-21",
+   "nouvelle": true
+  },
+  {
+   "id": "az-6012629271",
+   "source": "Adzuna",
+   "titre": "Stage : Développeur(euse) fullstack Java F/H",
+   "entreprise": "CGI",
+   "lieu": "Lille",
+   "departement": "59",
+   "date": "2026-12-20",
+   "url": "https://www.adzuna.fr/details/6012629271?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Position Description: Nos équipes accompagnent les clients grands comptes lillois des secteurs retail, finance, service public et industrie sur des technologies variées et innovantes. CGI a choisi Lille pour implanter son centre d’excellence mondial pour le commerce et les services aux consommateurs. Tu rejoins CGI, leader mondial du conseil et des services numériques à Lille pour accompagner nos clients. Your future duties and responsibilities: - Monter en compétences sur les technologies Java…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-21",
+   "derniere_vue": "2026-12-21",
+   "nouvelle": true
+  },
   {
    "id": "az-6011814224",
    "source": "Adzuna",
@@ -16,25 +73,6 @@
    "date": "2026-12-20",
    "url": "https://www.adzuna.fr/details/6011814224?utm_medium=api&utm_source=7ff1560c",
    "extrait": "Au sein d'une équipe de développeurs passionnés comme vous, vous serez amené(e) à : - Concevoir des applications web en participant à l'ensemble des spécifications techniques, du contexte jusqu'aux objectifs, dans un contexte de communication permanente avec les utilisateurs - Participer aux activités de tests, de maintenance, de support et de développement dans le respect des bonnes pratiques méthodologiques et techniques - Vous êtes force de proposition dans l'application des bonnes pratiques…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-20",
-   "derniere_vue": "2026-12-20",
-   "nouvelle": true
-  },
-  {
-   "id": "az-6011343916",
-   "source": "Adzuna",
-   "titre": "Ingénieure / Ingénieur IA & Automatisation H/F (Stage)",
-   "entreprise": "CAPGEMINI FRANCE",
-   "lieu": "Lille-Nord",
-   "departement": "59",
-   "date": "2026-12-19",
-   "url": "https://www.adzuna.fr/land/ad/6011343916?se=yJvUDmT88RGWXq4RfSRkEw&utm_medium=api&utm_source=7ff1560c&v=372908FF30FA1CDB292CAB08C75D8638052B1978",
-   "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif * Identification des opportunités d'aut…",
    "duree": {
     "categorie": "non_precisee",
     "extrait": ""
@@ -60,26 +98,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-19",
-   "derniere_vue": "2026-12-20",
-   "nouvelle": true
-  },
-  {
-   "id": "az-6010736264",
-   "source": "Adzuna",
-   "titre": "Offre de Stage - l'IA dans l'éducation",
-   "entreprise": "Institut Catholique de Lille",
-   "lieu": "Lille",
-   "departement": "59",
-   "date": "2026-12-19",
-   "url": "https://www.adzuna.fr/details/6010736264?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Contexte : L’intelligence artificielle (IA) transforme en profondeur les pratiques d’enseignement et d’apprentissage, dans l’enseignement supérieur comme dans la formation en milieu professionnel et industriel. Jusqu’à présent, l’IA était principalement mobilisée dans l’éducation comme un outil d’analyse et d’adaptation : systèmes de recommandation, parcours personnalisés, suivi de la progression des apprenants ou détection des difficultés. Avec l’arrivée des IA génératives, les enseignants, le…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-19",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "nouvelle": true
   },
   {
@@ -98,7 +117,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-19",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "nouvelle": true
   },
   {
@@ -117,7 +136,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-19",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "nouvelle": true
   },
   {
@@ -136,7 +155,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-19",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "nouvelle": true
   },
   {
@@ -155,8 +174,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-18",
-   "derniere_vue": "2026-12-20",
-   "nouvelle": true
+   "derniere_vue": "2026-12-21",
+   "nouvelle": false
   },
   {
    "id": "az-6009522302",
@@ -175,7 +194,7 @@
    "niveau": [],
    "premiere_vue": "2026-12-18",
    "derniere_vue": "2026-12-18",
-   "nouvelle": true
+   "nouvelle": false
   },
   {
    "id": "az-6008521024",
@@ -185,7 +204,7 @@
    "lieu": "Nord",
    "departement": "59",
    "date": "2026-12-17",
-   "url": "https://www.adzuna.fr/land/ad/6008521024?se=EiTREmT88RGWU6eNRke2hA&utm_medium=api&utm_source=7ff1560c&v=6ED39D1BE052AD15C5417192DDD76DDB11648499",
+   "url": "https://www.adzuna.fr/details/6008521024?utm_medium=api&utm_source=7ff1560c",
    "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif. Vos missions * Analyse des risques lié…",
    "duree": {
     "categorie": "non_precisee",
@@ -193,8 +212,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-18",
-   "derniere_vue": "2026-12-20",
-   "nouvelle": true
+   "derniere_vue": "2026-12-21",
+   "nouvelle": false
   },
   {
    "id": "az-6008521026",
@@ -204,7 +223,7 @@
    "lieu": "Nord",
    "departement": "59",
    "date": "2026-12-17",
-   "url": "https://www.adzuna.fr/land/ad/6008521026?se=EiTREmT88RGWU6eNRke2hA&utm_medium=api&utm_source=7ff1560c&v=8F5D594E0914F0B678956B0BA2D604EBF8F40490",
+   "url": "https://www.adzuna.fr/details/6008521026?utm_medium=api&utm_source=7ff1560c",
    "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif. Vos missions Accompagné(e) par des exp…",
    "duree": {
     "categorie": "non_precisee",
@@ -212,8 +231,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-18",
-   "derniere_vue": "2026-12-20",
-   "nouvelle": true
+   "derniere_vue": "2026-12-21",
+   "nouvelle": false
   },
   {
    "id": "az-6006916761",
@@ -231,7 +250,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-17",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "nouvelle": false
   },
   {
@@ -242,7 +261,7 @@
    "lieu": "Nord",
    "departement": "59",
    "date": "2026-12-11",
-   "url": "https://www.adzuna.fr/land/ad/5999850578?se=nEoHJ2T88RGyXvd8pZbabg&utm_medium=api&utm_source=7ff1560c&v=26D8BFF14325F0472C4496EAD10505FFE6E8D874",
+   "url": "https://www.adzuna.fr/details/5999850578?utm_medium=api&utm_source=7ff1560c",
    "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif. Mission En tant que stagiaire en dével…",
    "duree": {
     "categorie": "non_precisee",
@@ -250,7 +269,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-17",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "nouvelle": false
   },
   {
@@ -269,7 +288,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "nouvelle": false
   },
   {
@@ -309,7 +328,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "nouvelle": false
   },
   {
@@ -328,7 +347,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "nouvelle": false
   },
   {
@@ -347,7 +366,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "nouvelle": false
   },
   {
@@ -385,7 +404,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "nouvelle": false
   },
   {
@@ -423,7 +442,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-13",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "nouvelle": false
   },
   {
@@ -463,7 +482,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-11",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "nouvelle": false
   },
   {
@@ -482,7 +501,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-11",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "nouvelle": false
   },
   {
@@ -501,7 +520,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-11",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "nouvelle": false
   },
   {
@@ -520,7 +539,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "nouvelle": false
   },
   {
@@ -655,7 +674,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "nouvelle": false
   },
   {
@@ -674,7 +693,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "nouvelle": false
   },
   {
@@ -731,7 +750,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-09",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "nouvelle": false
   },
   {
@@ -769,7 +788,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "nouvelle": false
   },
   {
@@ -788,7 +807,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "nouvelle": false
   },
   {
@@ -807,7 +826,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "nouvelle": false
   },
   {
@@ -902,7 +921,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "nouvelle": false
   },
   {
@@ -978,7 +997,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "nouvelle": false
   },
   {
@@ -997,7 +1016,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "nouvelle": false
   },
   {
@@ -1016,7 +1035,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "nouvelle": false
   },
   {
@@ -1092,26 +1111,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-20",
-   "nouvelle": false
-  },
-  {
-   "id": "az-5966436484",
-   "source": "Adzuna",
-   "titre": "STAGE - Ingénieur Deep Learning - Machines éléctriques (F/H)",
-   "entreprise": "DASSAULT SYSTEMES",
-   "lieu": "Villeneuve-d'Ascq",
-   "departement": "59",
-   "date": "2026-11-15",
-   "url": "https://www.adzuna.fr/details/5966436484?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "SIMULIA Manatee est un logiciel de simulation et de contrôle du bruit d'origine magnétique des machines électriques. Il permet aux ingénieurs en génie électrique, en mécanique et en vibro-acoustique de collaborer efficacement et de concevoir des systèmes électriques silencieux en réduisant le coût de fabrication des prototypes. L'équipe est composée d'une quinzaine de personnes réparties entre responsabilités développement, scientifique et qualité. Au sein de l'équipe R&D de SIMULIA Manatee, vo…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-13",
+   "derniere_vue": "2026-12-21",
    "nouvelle": false
   },
   {
@@ -1149,7 +1149,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-21",
    "nouvelle": false
   }
  ]
