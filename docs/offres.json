@@ -1,47 +1,163 @@
 {
- "mis_a_jour": "2026-12-23T12:29+00:00",
+ "mis_a_jour": "2026-12-24T12:38+00:00",
  "version_regles": 3,
  "sources": {
-  "Adzuna": "1304 offres lues",
+  "Adzuna": "1277 offres lues",
   "Jooble": "non configurée (clé manquante)"
  },
  "offres": [
   {
-   "id": "az-6015377950",
+   "id": "az-6019725525",
    "source": "Adzuna",
-   "titre": "Ingénieure / Ingénieur IA & Automatisation H/F (Stage)",
-   "entreprise": "CAPGEMINI FRANCE",
+   "titre": "Stage : STAGE - Développeur IA H/F",
+   "entreprise": "Stage",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-12-24",
+   "url": "https://www.adzuna.fr/details/6019725525?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Profil Profil recherché · Étudiant(e) en dernière année de cycle d'Ingénieur, Grande école, ou étudiant en M2. · Compétences en développement Python (logiciel ou robotique) · Connaissances approfondies de l'IA et ses applications. · Compréhension des architectures logicielles et des APIs. · Connaissances de base en Docker et noyau Linux. · Des compétences en développement JS sont un plus. · Créativité et envie de travailler sur un projet à enjeux. · Esprit d'équipe et capacité à apprendre rapid…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [
+    "Vise aussi Bac+4/5"
+   ],
+   "premiere_vue": "2026-12-24",
+   "derniere_vue": "2026-12-24",
+   "nouvelle": true
+  },
+  {
+   "id": "az-6019725624",
+   "source": "Adzuna",
+   "titre": "Stage : Stage - Développeur .net - Lille H/F",
+   "entreprise": "Stage",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-12-24",
+   "url": "https://www.adzuna.fr/details/6019725624?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Profil Profil recherché · Formation Bac 5 minimum, spécialisée en informatique, avec une orientation développement web / applications · Connaissances en langage C appréciées · Une première expérience ou des connaissances sur SharePoint Online / Office 365 ou équivalent sont un plus · Sensibilité à l'ergonomie web et applicative · Esprit de synthèse, capacité à travailler en équipe et à s'adapter rapidement à un environnement complexe Mission Stage - Développeur SharePoint (F/H) - Lille Contexte…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-24",
+   "derniere_vue": "2026-12-24",
+   "nouvelle": true
+  },
+  {
+   "id": "az-6019725670",
+   "source": "Adzuna",
+   "titre": "Stage : Ingénieure / Ingénieur IA & Automatisation H/F (Stage)",
+   "entreprise": "Stage",
    "lieu": "Lille-Nord",
    "departement": "59",
-   "date": "2026-12-21",
-   "url": "https://www.adzuna.fr/land/ad/6015377950?se=3GIDhsz-8RGKJavJ1lYDdQ&utm_medium=api&utm_source=7ff1560c&v=DCB4EE5EFC89F045E37FF2672824B7E1862D5BBB",
+   "date": "2026-12-24",
+   "url": "https://www.adzuna.fr/details/6019725670?utm_medium=api&utm_source=7ff1560c",
    "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif * Identification des opportunités d'aut…",
    "duree": {
     "categorie": "non_precisee",
     "extrait": ""
    },
    "niveau": [],
-   "premiere_vue": "2026-12-23",
-   "derniere_vue": "2026-12-23",
+   "premiere_vue": "2026-12-24",
+   "derniere_vue": "2026-12-24",
    "nouvelle": true
   },
   {
-   "id": "az-6008521024",
+   "id": "az-6019725500",
    "source": "Adzuna",
-   "titre": "Ingénieure / Ingénieur Cybersécurité GRC - Stage H/F (Stage)",
-   "entreprise": "CAPGEMINI FRANCE",
+   "titre": "Stage : Stage Data Engineer H/F",
+   "entreprise": "Stage",
    "lieu": "Nord",
    "departement": "59",
-   "date": "2026-12-17",
-   "url": "https://www.adzuna.fr/land/ad/6008521024?se=3rF2isz-8RGGIuHTvju-ig&utm_medium=api&utm_source=7ff1560c&v=6ED39D1BE052AD15C5417192DDD76DDB11648499",
-   "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif. Vos missions * Analyse des risques lié…",
+   "date": "2026-12-24",
+   "url": "https://www.adzuna.fr/details/6019725500?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Stage - Data Engineer (F/H)- Lille Contexte Tu rêves d'un stage où tu peux monter en compétences sur des technologies modernes, être accompagné(e) d'un tuteur bienveillant et à l'écoute et de rejoindre une communauté conviviale de stagiaires. Intégré(e) au pôle Data et au sein d'une équipe chez l'un de nos clients dans le domaine du retail, tu contribues au développement d'une application. Objectifs de la mission Tu as ainsi l'opportunité : · De concevoir et développer les futures fonctionnalit…",
    "duree": {
     "categorie": "non_precisee",
     "extrait": ""
    },
    "niveau": [],
-   "premiere_vue": "2026-12-23",
-   "derniere_vue": "2026-12-23",
+   "premiere_vue": "2026-12-24",
+   "derniere_vue": "2026-12-24",
+   "nouvelle": true
+  },
+  {
+   "id": "az-6018546329",
+   "source": "Adzuna",
+   "titre": "Développeuse / Développeur fullstack - Stage H/F (Stage)",
+   "entreprise": "CAPGEMINI FRANCE",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-12-23",
+   "url": "https://www.adzuna.fr/land/ad/6018546329?se=dm0o8Zb_8RGSLaZknIYwOw&utm_medium=api&utm_source=7ff1560c&v=54F3806DA520E55604F152F19309BDDC37845C09",
+   "extrait": "Chez Sogeti, la technologie coule dans nos veines. C'est cet intérêt pour la technologie qui nous guide au quotidien et qui est reflété dans notre slogan \" Made In Tech \". Grâce à notre passion commune pour la technologie, à notre culture entrepreneuriale et à l'importance que nous accordons à la formation continue, nous mettrons tout en oeuvre pour vous accompagner à libérer votre plein potentiel. Vos missions Durant votre stage, vous rejoignez nos équipes sur des projets clients ou internes e…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-24",
+   "derniere_vue": "2026-12-24",
+   "nouvelle": true
+  },
+  {
+   "id": "az-6018401342",
+   "source": "Adzuna",
+   "titre": "Développeuse / Développeur fullstack - Stage",
+   "entreprise": "Capgemini",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-12-23",
+   "url": "https://www.adzuna.fr/details/6018401342?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums. L'entreprise Capgemini recherche actuellement des profils : Vos missions Durant votre stage, vous rejoignez nos équipes sur des projets clients ou internes et assistez activement nos équipes de développement. Avec l’aide de votre responsable, vous p…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-24",
+   "derniere_vue": "2026-12-24",
+   "nouvelle": true
+  },
+  {
+   "id": "az-6011343916",
+   "source": "Adzuna",
+   "titre": "Ingénieure / Ingénieur IA & Automatisation H/F (Stage)",
+   "entreprise": "CAPGEMINI FRANCE",
+   "lieu": "Lille-Nord",
+   "departement": "59",
+   "date": "2026-12-19",
+   "url": "https://www.adzuna.fr/land/ad/6011343916?se=sD7T-Zb_8RG2y86zh7vcgA&utm_medium=api&utm_source=7ff1560c&v=372908FF30FA1CDB292CAB08C75D8638052B1978",
+   "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif * Identification des opportunités d'aut…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-24",
+   "derniere_vue": "2026-12-24",
+   "nouvelle": true
+  },
+  {
+   "id": "az-6009522547",
+   "source": "Adzuna",
+   "titre": "Stage : Développeuse / Développeur Full Stack - Stage H/F (Stage)",
+   "entreprise": "Stage",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-12-18",
+   "url": "https://www.adzuna.fr/details/6009522547?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Intégrer Capgemini offre la possibilité d'orienter son parcours professionnel en accord avec ses projets. Grâce à l'appui d'un réseau international d'experts, l'entreprise vise à repousser les limites technologiques au profit de grandes organisations, tout en œuvrant pour un monde durable et inclusif. Au sein d'un collectif travaillant selon les méthodes Agiles sur des chantiers de transformation numérique liés à la mobilité et aux transports, les missions prévues comprennent : · Le développeme…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-24",
+   "derniere_vue": "2026-12-24",
    "nouvelle": true
   },
   {
@@ -52,7 +168,7 @@
    "lieu": "Nord",
    "departement": "59",
    "date": "2026-12-17",
-   "url": "https://www.adzuna.fr/land/ad/6008521026?se=3rF2isz-8RGGIuHTvju-ig&utm_medium=api&utm_source=7ff1560c&v=8F5D594E0914F0B678956B0BA2D604EBF8F40490",
+   "url": "https://www.adzuna.fr/land/ad/6008521026?se=tFAk_Jb_8RGSLaZknIYwOw&utm_medium=api&utm_source=7ff1560c&v=8F5D594E0914F0B678956B0BA2D604EBF8F40490",
    "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif. Vos missions Accompagné(e) par des exp…",
    "duree": {
     "categorie": "non_precisee",
@@ -60,45 +176,26 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-23",
-   "derniere_vue": "2026-12-23",
+   "derniere_vue": "2026-12-24",
    "nouvelle": true
   },
   {
-   "id": "az-5999850578",
+   "id": "az-6008521024",
    "source": "Adzuna",
-   "titre": "Développeuse / Développeur Full Stack - Stage H/F (Stage)",
+   "titre": "Ingénieure / Ingénieur Cybersécurité GRC - Stage H/F (Stage)",
    "entreprise": "CAPGEMINI FRANCE",
    "lieu": "Nord",
    "departement": "59",
-   "date": "2026-12-11",
-   "url": "https://www.adzuna.fr/details/5999850578?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif. Mission En tant que stagiaire en dével…",
+   "date": "2026-12-17",
+   "url": "https://www.adzuna.fr/land/ad/6008521024?se=tFAk_Jb_8RGSLaZknIYwOw&utm_medium=api&utm_source=7ff1560c&v=6ED39D1BE052AD15C5417192DDD76DDB11648499",
+   "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif. Vos missions * Analyse des risques lié…",
    "duree": {
     "categorie": "non_precisee",
     "extrait": ""
    },
    "niveau": [],
    "premiere_vue": "2026-12-23",
-   "derniere_vue": "2026-12-23",
-   "nouvelle": true
-  },
-  {
-   "id": "az-5990942493",
-   "source": "Adzuna",
-   "titre": "Stage : Développeuse / Développeur fullstack - Stage H/F (Stage)",
-   "entreprise": "Stage",
-   "lieu": "Calais-Centre",
-   "departement": "62",
-   "date": "2026-12-05",
-   "url": "https://www.adzuna.fr/details/5990942493?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Chez Sogeti, la technologie coule dans nos veines. C'est cet intérêt pour la technologie qui nous guide au quotidien et qui est reflété dans notre slogan \" Made In Tech \". Grâce à notre passion commune pour la technologie, à notre culture entrepreneuriale et à l'importance que nous accordons à la formation continue, nous mettrons tout en oeuvre pour vous accompagner à libérer votre plein potentiel. Vos missions Durant votre stage, vous rejoignez nos équipes sur des projets clients ou internes e…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-23",
-   "derniere_vue": "2026-12-23",
+   "derniere_vue": "2026-12-24",
    "nouvelle": true
   },
   {
@@ -117,7 +214,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-22",
-   "derniere_vue": "2026-12-23",
+   "derniere_vue": "2026-12-24",
    "nouvelle": true
   },
   {
@@ -136,7 +233,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-22",
-   "derniere_vue": "2026-12-23",
+   "derniere_vue": "2026-12-24",
    "nouvelle": true
   },
   {
@@ -155,8 +252,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-21",
-   "derniere_vue": "2026-12-23",
-   "nouvelle": true
+   "derniere_vue": "2026-12-24",
+   "nouvelle": false
   },
   {
    "id": "az-6012629271",
@@ -175,7 +272,7 @@
    "niveau": [],
    "premiere_vue": "2026-12-21",
    "derniere_vue": "2026-12-23",
-   "nouvelle": true
+   "nouvelle": false
   },
   {
    "id": "az-6011814224",
@@ -269,7 +366,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-19",
-   "derniere_vue": "2026-12-23",
+   "derniere_vue": "2026-12-24",
    "nouvelle": false
   },
   {
@@ -307,7 +404,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-17",
-   "derniere_vue": "2026-12-23",
+   "derniere_vue": "2026-12-24",
    "nouvelle": false
   },
   {
@@ -326,28 +423,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-23",
-   "nouvelle": false
-  },
-  {
-   "id": "az-6006509182",
-   "source": "Adzuna",
-   "titre": "Stagiaire Cybersécurité",
-   "entreprise": "AstraZeneca plc",
-   "lieu": "Lille",
-   "departement": "59",
-   "date": "2026-12-16",
-   "url": "https://www.adzuna.fr/details/6006509182?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Typical Accountabilities Conduct activities, following relevant training, related to assigned IT security project/area. Support delivery of key security service support processes (e.g., incident management, problem management, change management, release management) against relevant SLAs and customer satisfaction requirements. Adhere to documentation and training on the developed solutions when conducting all activities. Qualifications and Skills Essential High school education (or) Bachelor’s d…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [
-    "BUT / Bac+2-3 mentionné"
-   ],
-   "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-16",
+   "derniere_vue": "2026-12-24",
    "nouvelle": false
   },
   {
@@ -366,7 +442,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-23",
+   "derniere_vue": "2026-12-24",
    "nouvelle": false
   },
   {
@@ -385,45 +461,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-22",
-   "nouvelle": false
-  },
-  {
-   "id": "az-6004897101",
-   "source": "Adzuna",
-   "titre": "Stage : Ingénieure / Ingénieur IA & Automatisation H/F (Stage)",
-   "entreprise": "Stage",
-   "lieu": "Lille-Nord",
-   "departement": "59",
-   "date": "2026-12-15",
-   "url": "https://www.adzuna.fr/details/6004897101?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Capgemini propose un environnement collaboratif réunissant des experts internationaux pour permettre à chacun de développer son parcours professionnel. L'entreprise œuvre aux côtés de grandes organisations pour valoriser la technologie et bâtir un avenir plus durable et inclusif. Les activités principales confiées au stagiaire comprennent : · Repérer les opportunités d'automatisation grâce à l'intelligence artificielle en analysant les processus actuels des pôles Delivery, Commerce, RH et Manag…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-21",
-   "nouvelle": false
-  },
-  {
-   "id": "az-6004427093",
-   "source": "Adzuna",
-   "titre": "Stagiaire Ingénieur d'Affaires IT H/F - pré-embauche",
-   "entreprise": "Noveo",
-   "lieu": "Marcq-en-Baroeul",
-   "departement": "59",
-   "date": "2026-12-15",
-   "url": "https://www.adzuna.fr/details/6004427093?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "La Société Noveo : Le Groupe Noveo, acteur majeur dans le développement de solutions innovantes, accompagne ses Clients Grands Comptes, PME et Startups dans la transformation et la mise en œuvre de leurs systèmes d'information et solutions digitales. Groupe international, s'appuyant sur une équipe de plus de 900 ingénieurs, et fort de plus de 20 ans d'expérience dans le développement de systèmes complexes, le Groupe Noveo se positionne au cœur de la convergence des SI et des solutions numérique…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-16",
+   "derniere_vue": "2026-12-24",
    "nouvelle": false
   },
   {
@@ -442,26 +480,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-23",
-   "nouvelle": false
-  },
-  {
-   "id": "az-5994605725",
-   "source": "Adzuna",
-   "titre": "Développeuse / Développeur fullstack - Stage",
-   "entreprise": "Capgemini",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-12-08",
-   "url": "https://www.adzuna.fr/details/5994605725?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums. L'entreprise Capgemini recherche actuellement des profils : Vos missions Durant votre stage, vous rejoignez nos équipes sur des projets clients ou internes et assistez activement nos équipes de développement. Avec l’aide de votre responsable, vous p…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-19",
+   "derniere_vue": "2026-12-24",
    "nouvelle": false
   },
   {
@@ -480,28 +499,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-13",
-   "derniere_vue": "2026-12-23",
-   "nouvelle": false
-  },
-  {
-   "id": "az-5992239441",
-   "source": "Adzuna",
-   "titre": "Stage : Stage de Fin d'Études - Administrateur Systèmes SAP & Technologies Émergentes H/F",
-   "entreprise": "Stage",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-12-06",
-   "url": "https://www.adzuna.fr/details/5992239441?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "A propos du stage Vous évoluerez au sein de notre équipe infrastructure & cloud ERP à Lyon pour participer au maintien en condition opérationnelle, à la supervision, l'observabilité et à l'innovation et l'automatisation. Vos principales missions · Participer à l'administration courante de SAP S/4HANA sous l'environnement RISE with SAP (gestion des droits, rôles utilisateurs, sécurité fine, stratégie de transport). · Prendre en charge le support technique de niveau 1 & 2 sur les incidents liés à…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [
-    "Vise aussi Bac+4/5"
-   ],
-   "premiere_vue": "2026-12-13",
-   "derniere_vue": "2026-12-16",
+   "derniere_vue": "2026-12-24",
    "nouvelle": false
   },
   {
@@ -520,7 +518,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-11",
-   "derniere_vue": "2026-12-23",
+   "derniere_vue": "2026-12-24",
    "nouvelle": false
   },
   {
@@ -539,7 +537,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-11",
-   "derniere_vue": "2026-12-23",
+   "derniere_vue": "2026-12-24",
    "nouvelle": false
   },
   {
@@ -577,26 +575,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-23",
-   "nouvelle": false
-  },
-  {
-   "id": "az-5984678588",
-   "source": "Adzuna",
-   "titre": "Stage Data Engineer / IA (H/F) – Lille",
-   "entreprise": "IPPON Technologies",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-12-01",
-   "url": "https://www.adzuna.fr/details/5984678588?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Ton stage ➡️ Le stage commencera par 2 mois de formation, afin de te familiariser avec notre environnement technique et nos outils : GCP, BigQuery, DBT, Databricks, Python, Airflow, Elementary, etc. ➡️ Tu passeras ensuite 4 mois en mise en pratique, sur des projets clients ou internes. Tu pourras notamment travailler sur l'industrialisation de plateformes Data, l'optimisation de processus ELT, la mise en place de solutions autour du Data Mesh ou encore la création de plateformes de Machine Lear…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-23",
+   "derniere_vue": "2026-12-24",
    "nouvelle": false
   },
   {
@@ -615,7 +594,26 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-23",
+   "derniere_vue": "2026-12-24",
+   "nouvelle": false
+  },
+  {
+   "id": "az-5984678588",
+   "source": "Adzuna",
+   "titre": "Stage Data Engineer / IA (H/F) – Lille",
+   "entreprise": "IPPON Technologies",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-12-01",
+   "url": "https://www.adzuna.fr/details/5984678588?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Ton stage ➡️ Le stage commencera par 2 mois de formation, afin de te familiariser avec notre environnement technique et nos outils : GCP, BigQuery, DBT, Databricks, Python, Airflow, Elementary, etc. ➡️ Tu passeras ensuite 4 mois en mise en pratique, sur des projets clients ou internes. Tu pourras notamment travailler sur l'industrialisation de plateformes Data, l'optimisation de processus ELT, la mise en place de solutions autour du Data Mesh ou encore la création de plateformes de Machine Lear…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-10",
+   "derniere_vue": "2026-12-24",
    "nouvelle": false
   },
   {
@@ -634,7 +632,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-09",
-   "derniere_vue": "2026-12-23",
+   "derniere_vue": "2026-12-24",
    "nouvelle": false
   },
   {
@@ -657,25 +655,6 @@
    "nouvelle": false
   },
   {
-   "id": "az-5994608800",
-   "source": "Adzuna",
-   "titre": "Stage développeuse / développeur .net",
-   "entreprise": "Capgemini",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-12-08",
-   "url": "https://www.adzuna.fr/details/5994608800?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums. L'entreprise Capgemini recherche actuellement des profils : Vos mission Sous la responsabilité d’une référente / d’un référent vous participerez à : · L’ identification des besoins et des cas d’utilisations métiers. · La conception et le déploiement…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-23",
-   "nouvelle": false
-  },
-  {
    "id": "az-5994608799",
    "source": "Adzuna",
    "titre": "Stage DevOps",
@@ -691,7 +670,26 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-23",
+   "derniere_vue": "2026-12-24",
+   "nouvelle": false
+  },
+  {
+   "id": "az-5994608800",
+   "source": "Adzuna",
+   "titre": "Stage développeuse / développeur .net",
+   "entreprise": "Capgemini",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-12-08",
+   "url": "https://www.adzuna.fr/details/5994608800?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums. L'entreprise Capgemini recherche actuellement des profils : Vos mission Sous la responsabilité d’une référente / d’un référent vous participerez à : · L’ identification des besoins et des cas d’utilisations métiers. · La conception et le déploiement…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-08",
+   "derniere_vue": "2026-12-24",
    "nouvelle": false
   },
   {
@@ -752,25 +750,6 @@
    "nouvelle": false
   },
   {
-   "id": "az-5990945260",
-   "source": "Adzuna",
-   "titre": "Stage : Stage Chargé de Projet Événementiel & Pilotage Data H/F",
-   "entreprise": "Stage",
-   "lieu": "Lille-Sud-Est",
-   "departement": "59",
-   "date": "2026-12-05",
-   "url": "https://www.adzuna.fr/details/5990945260?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Défi RH, cabinet de recrutement spécialisé dans l'emploi des travailleurs handicapés, recrute pour un groupement d'entreprises du secteur des biens de consommation. Le poste s'intègre au pôle chargé de la coopération internationale, au sein d'une équipe dynamique évoluant dans un environnement multiculturel et menant des projets à forte visibilité. Le stage prévoit un encadrement de proximité pour accompagner la montée en compétences et faire découvrir les enjeux stratégiques associés aux parte…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-06",
-   "derniere_vue": "2026-12-16",
-   "nouvelle": false
-  },
-  {
    "id": "az-5990950799",
    "source": "Adzuna",
    "titre": "Stage : Stage Evaluation de Logiciels de Simulations Fluidiques H/F",
@@ -786,26 +765,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-23",
-   "nouvelle": false
-  },
-  {
-   "id": "az-5990945888",
-   "source": "Adzuna",
-   "titre": "Stage : Stage - Développeur .Net - Lille H/F",
-   "entreprise": "Stage",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-12-05",
-   "url": "https://www.adzuna.fr/details/5990945888?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Le Groupe SII intervient dans le secteur de l'ingénierie et de l'innovation auprès de grands comptes. En 2026, l'entreprise a décroché le label Great Place To Work® pour la 9ème année de suite. Engagée avec la signature de la Charte d'engagement LGBT aux côtés de l'Association l'autre Cercle, SII est également reconnue entreprise Handi-accueillante. Dans le cadre des prestations d'un client, une équipe dédiée gère un portail SharePoint en prenant en charge l'étude des besoins, le déploiement de…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-19",
+   "derniere_vue": "2026-12-24",
    "nouvelle": false
   },
   {
@@ -828,25 +788,6 @@
    "nouvelle": false
   },
   {
-   "id": "az-5990945256",
-   "source": "Adzuna",
-   "titre": "Stage : Stage Chargé de Communication Interne Data & IA H/F",
-   "entreprise": "Stage",
-   "lieu": "Lille-Sud-Est",
-   "departement": "59",
-   "date": "2026-12-05",
-   "url": "https://www.adzuna.fr/details/5990945256?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Défi RH, cabinet de recrutement spécialisé dans l'emploi des personnes en situation de handicap, intervient pour le compte d'une structure qui rassemble des sociétés de vente de biens de consommation. Le poste s'intègre au sein d'un collectif axé sur les projets d'Intelligence Artificielle et de Data, au sein d'une équipe dynamique évoluant dans un cadre international. · Écrire et mettre en valeur des contenus éditoriaux exposant les initiatives Data et IA, leurs applications ainsi que leurs av…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-16",
-   "nouvelle": false
-  },
-  {
    "id": "az-5988055309",
    "source": "Adzuna",
    "titre": "Stage Data Engineer / IA (H/F) – Lille F/H",
@@ -862,7 +803,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-23",
+   "derniere_vue": "2026-12-24",
    "nouvelle": false
   },
   {
@@ -881,7 +822,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-23",
+   "derniere_vue": "2026-12-24",
    "nouvelle": false
   },
   {
@@ -900,7 +841,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-23",
+   "derniere_vue": "2026-12-24",
    "nouvelle": false
   },
   {
@@ -942,25 +883,6 @@
    "nouvelle": false
   },
   {
-   "id": "az-5978991033",
-   "source": "Adzuna",
-   "titre": "Stage - Développeur/se .NET - Services financiers - Lille",
-   "entreprise": "Forums Talents Handicap",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-11-26",
-   "url": "https://www.adzuna.fr/details/5978991033?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Description du poste Au sein de la verticale Services Financiers , vous intervenez pour des acteurs majeurs de la banque, de l'assurance et des services financiers sur des projets applicatifs à forts enjeux métier. Votre futur environnement de travail Intégré(e) à une équipe projet agile basée à Lille, vous participez au développement et à l'évolution d'applications stratégiques pour nos clients. Encadré(e) par un tuteur expérimenté, vous montez progressivement en compétences sur les technologi…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-16",
-   "nouvelle": false
-  },
-  {
    "id": "az-5969977755",
    "source": "Adzuna",
    "titre": "Stage/alternance Chargé(e) d'accompagnement à l'adoption de l'IA",
@@ -976,7 +898,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-23",
+   "derniere_vue": "2026-12-24",
    "nouvelle": false
   },
   {
@@ -1014,7 +936,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-23",
+   "derniere_vue": "2026-12-24",
    "nouvelle": false
   }
  ]
