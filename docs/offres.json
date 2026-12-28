@@ -1,8 +1,8 @@
 {
- "mis_a_jour": "2026-12-27T11:55+00:00",
+ "mis_a_jour": "2026-12-28T14:35+00:00",
  "version_regles": 3,
  "sources": {
-  "Adzuna": "1293 offres lues",
+  "Adzuna": "1282 offres lues",
   "Jooble": "non configurée (clé manquante)"
  },
  "offres": [
@@ -22,7 +22,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-26",
-   "derniere_vue": "2026-12-27",
+   "derniere_vue": "2026-12-28",
    "nouvelle": true
   },
   {
@@ -41,7 +41,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-26",
-   "derniere_vue": "2026-12-27",
+   "derniere_vue": "2026-12-28",
    "nouvelle": true
   },
   {
@@ -60,7 +60,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-26",
-   "derniere_vue": "2026-12-27",
+   "derniere_vue": "2026-12-28",
    "nouvelle": true
   },
   {
@@ -98,7 +98,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-26",
-   "derniere_vue": "2026-12-27",
+   "derniere_vue": "2026-12-28",
    "nouvelle": true
   },
   {
@@ -117,7 +117,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-26",
-   "derniere_vue": "2026-12-27",
+   "derniere_vue": "2026-12-28",
    "nouvelle": true
   },
   {
@@ -136,7 +136,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-26",
-   "derniere_vue": "2026-12-27",
+   "derniere_vue": "2026-12-28",
    "nouvelle": true
   },
   {
@@ -155,8 +155,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-25",
-   "derniere_vue": "2026-12-27",
-   "nouvelle": true
+   "derniere_vue": "2026-12-28",
+   "nouvelle": false
   },
   {
    "id": "az-6020328538",
@@ -174,8 +174,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-25",
-   "derniere_vue": "2026-12-27",
-   "nouvelle": true
+   "derniere_vue": "2026-12-28",
+   "nouvelle": false
   },
   {
    "id": "az-6020349127",
@@ -196,7 +196,7 @@
    ],
    "premiere_vue": "2026-12-25",
    "derniere_vue": "2026-12-25",
-   "nouvelle": true
+   "nouvelle": false
   },
   {
    "id": "az-6020348951",
@@ -215,7 +215,7 @@
    "niveau": [],
    "premiere_vue": "2026-12-25",
    "derniere_vue": "2026-12-25",
-   "nouvelle": true
+   "nouvelle": false
   },
   {
    "id": "az-6020348597",
@@ -236,7 +236,7 @@
    ],
    "premiere_vue": "2026-12-25",
    "derniere_vue": "2026-12-25",
-   "nouvelle": true
+   "nouvelle": false
   },
   {
    "id": "az-6020348250",
@@ -257,7 +257,7 @@
    ],
    "premiere_vue": "2026-12-25",
    "derniere_vue": "2026-12-25",
-   "nouvelle": true
+   "nouvelle": false
   },
   {
    "id": "az-6020348194",
@@ -276,7 +276,7 @@
    "niveau": [],
    "premiere_vue": "2026-12-25",
    "derniere_vue": "2026-12-25",
-   "nouvelle": true
+   "nouvelle": false
   },
   {
    "id": "az-6020348189",
@@ -295,7 +295,7 @@
    "niveau": [],
    "premiere_vue": "2026-12-25",
    "derniere_vue": "2026-12-25",
-   "nouvelle": true
+   "nouvelle": false
   },
   {
    "id": "az-6020347970",
@@ -314,7 +314,7 @@
    "niveau": [],
    "premiere_vue": "2026-12-25",
    "derniere_vue": "2026-12-25",
-   "nouvelle": true
+   "nouvelle": false
   },
   {
    "id": "az-6019724285",
@@ -332,8 +332,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-25",
-   "derniere_vue": "2026-12-27",
-   "nouvelle": true
+   "derniere_vue": "2026-12-28",
+   "nouvelle": false
   },
   {
    "id": "az-5946446378",
@@ -352,7 +352,7 @@
    "niveau": [],
    "premiere_vue": "2026-12-25",
    "derniere_vue": "2026-12-25",
-   "nouvelle": true
+   "nouvelle": false
   },
   {
    "id": "az-5946446373",
@@ -371,7 +371,7 @@
    "niveau": [],
    "premiere_vue": "2026-12-25",
    "derniere_vue": "2026-12-25",
-   "nouvelle": true
+   "nouvelle": false
   },
   {
    "id": "az-6019725525",
@@ -391,7 +391,7 @@
     "Vise aussi Bac+4/5"
    ],
    "premiere_vue": "2026-12-24",
-   "derniere_vue": "2026-12-27",
+   "derniere_vue": "2026-12-28",
    "nouvelle": false
   },
   {
@@ -410,7 +410,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-24",
-   "derniere_vue": "2026-12-27",
+   "derniere_vue": "2026-12-28",
    "nouvelle": false
   },
   {
@@ -429,7 +429,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-24",
-   "derniere_vue": "2026-12-27",
+   "derniere_vue": "2026-12-28",
    "nouvelle": false
   },
   {
@@ -448,7 +448,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-24",
-   "derniere_vue": "2026-12-27",
+   "derniere_vue": "2026-12-28",
    "nouvelle": false
   },
   {
@@ -467,7 +467,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-24",
-   "derniere_vue": "2026-12-27",
+   "derniere_vue": "2026-12-28",
    "nouvelle": false
   },
   {
@@ -486,7 +486,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-22",
-   "derniere_vue": "2026-12-27",
+   "derniere_vue": "2026-12-28",
    "nouvelle": false
   },
   {
@@ -505,7 +505,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-21",
-   "derniere_vue": "2026-12-27",
+   "derniere_vue": "2026-12-28",
    "nouvelle": false
   },
   {
@@ -619,7 +619,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-17",
-   "derniere_vue": "2026-12-27",
+   "derniere_vue": "2026-12-28",
    "nouvelle": false
   },
   {
@@ -638,7 +638,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-27",
+   "derniere_vue": "2026-12-28",
    "nouvelle": false
   },
   {
@@ -676,26 +676,26 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-27",
+   "derniere_vue": "2026-12-28",
    "nouvelle": false
   },
   {
    "id": "az-6002064497",
    "source": "Adzuna",
    "titre": "Stage Développement de Solutions d'IA et Automatisation des Processus Industriels H/F",
-   "entreprise": "PSA Retail France SAS",
+   "entreprise": "Stellantis &You Deutschland GmbH",
    "lieu": "Bouchain",
    "departement": "59",
    "date": "2026-12-13",
    "url": "https://www.adzuna.fr/details/6002064497?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "À noter sur ce job Vous avez ces compétences ? Cliquez dessus pour les ajouter rapidement à votre profil ! Intelligence artificielle Les missions du poste Au sein du service des systèmes d'information, vous serez amené(e) à identifier et analyser les cas d'usage de l'IA au sein de l'usine, à réaliser un benchmark des solutions existantes dans l'industrie automobile, à concevoir et mettre en oeuvre des workflows et des agents d'IA notamment avec Copilot Studio. Vous mettriez également en oeuvre …",
+   "extrait": "À noter sur ce job Vous avez ces compétences ? Cliquez dessus pour les ajouter rapidement à votre profil ! Intelligence artificielle Machine learning Programmation Python Les missions du poste Au sein du service des systèmes d'information, vous serez amené(e) à identifier et analyser les cas d'usage de l'IA au sein de l'usine, à réaliser un benchmark des solutions existantes dans l'industrie automobile, à concevoir et mettre en oeuvre des workflows et des agents d'IA notamment avec Copilot Stud…",
    "duree": {
     "categorie": "non_precisee",
     "extrait": ""
    },
    "niveau": [],
    "premiere_vue": "2026-12-13",
-   "derniere_vue": "2026-12-26",
+   "derniere_vue": "2026-12-28",
    "nouvelle": false
   },
   {
@@ -714,7 +714,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-11",
-   "derniere_vue": "2026-12-27",
+   "derniere_vue": "2026-12-28",
    "nouvelle": false
   },
   {
@@ -733,7 +733,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-11",
-   "derniere_vue": "2026-12-26",
+   "derniere_vue": "2026-12-28",
    "nouvelle": false
   },
   {
@@ -771,26 +771,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-24",
-   "nouvelle": false
-  },
-  {
-   "id": "az-5984678590",
-   "source": "Adzuna",
-   "titre": "Stage Software Engineer (H/F) – Lille",
-   "entreprise": "IPPON Technologies",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-12-01",
-   "url": "https://www.adzuna.fr/details/5984678590?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "➡️ Le stage commencera par 2 mois de formation, afin de te familiariser avec notre environnement technique et nos pratiques : Java/Kotlin, Spring Boot, framework front (Angular, React ou Vue), tests automatisés, clean code, TDD/BDD. ➡️ Tu passeras ensuite 4 mois en mise en pratique, sur des projets clients ou internes. Tu pourras notamment développer des fonctionnalités front et back, écrire et maintenir des tests unitaires et d'intégration, participer à des revues de code et contribuer aux cho…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-27",
+   "derniere_vue": "2026-12-28",
    "nouvelle": false
   },
   {
@@ -809,7 +790,26 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-27",
+   "derniere_vue": "2026-12-28",
+   "nouvelle": false
+  },
+  {
+   "id": "az-5984678590",
+   "source": "Adzuna",
+   "titre": "Stage Software Engineer (H/F) – Lille",
+   "entreprise": "IPPON Technologies",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-12-01",
+   "url": "https://www.adzuna.fr/details/5984678590?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "➡️ Le stage commencera par 2 mois de formation, afin de te familiariser avec notre environnement technique et nos pratiques : Java/Kotlin, Spring Boot, framework front (Angular, React ou Vue), tests automatisés, clean code, TDD/BDD. ➡️ Tu passeras ensuite 4 mois en mise en pratique, sur des projets clients ou internes. Tu pourras notamment développer des fonctionnalités front et back, écrire et maintenir des tests unitaires et d'intégration, participer à des revues de code et contribuer aux cho…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-10",
+   "derniere_vue": "2026-12-28",
    "nouvelle": false
   },
   {
@@ -904,7 +904,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-27",
+   "derniere_vue": "2026-12-28",
    "nouvelle": false
   },
   {
@@ -923,7 +923,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-27",
+   "derniere_vue": "2026-12-28",
    "nouvelle": false
   },
   {
@@ -942,7 +942,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-27",
+   "derniere_vue": "2026-12-28",
    "nouvelle": false
   },
   {
@@ -961,7 +961,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-27",
+   "derniere_vue": "2026-12-28",
    "nouvelle": false
   },
   {
@@ -999,7 +999,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-27",
+   "derniere_vue": "2026-12-28",
    "nouvelle": false
   }
  ]
