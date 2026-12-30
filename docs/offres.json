@@ -1,11 +1,30 @@
 {
- "mis_a_jour": "2026-12-29T13:44+00:00",
+ "mis_a_jour": "2026-12-30T12:58+00:00",
  "version_regles": 3,
  "sources": {
-  "Adzuna": "1298 offres lues",
+  "Adzuna": "1295 offres lues",
   "Jooble": "non configurée (clé manquante)"
  },
  "offres": [
+  {
+   "id": "az-6025460718",
+   "source": "Adzuna",
+   "titre": "Stage : ALTERNANCE DATA ANALYST H/F SAINGHIN-EN-MELANTOIS",
+   "entreprise": "Verisure",
+   "lieu": "Fretin",
+   "departement": "59",
+   "date": "2026-12-30",
+   "url": "https://www.adzuna.fr/details/6025460718?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Entreprise Intégrer notre équipe c’est être prêt à devenir un acteur de notre croissance ! Et si vous nous rejoigniez pour relever ces défis au quotidien ? Verisure ce n’est pas simplement l’alarme de votre voisin c’est surtout : · Le n°1 en Europe du marché de la sécurité des biens et des personnes. · Plus de 400 000 clients en France et 3 000 000 dans le monde. · Une entreprise avec 20% de croissance par an. · Plus de 2800 collaborateurs passionnés et engagés. · Plus de 83 agences commerciale…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-30",
+   "nouvelle": true
+  },
   {
    "id": "az-6020679169",
    "source": "Adzuna",
@@ -22,7 +41,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-29",
-   "derniere_vue": "2026-12-29",
+   "derniere_vue": "2026-12-30",
    "nouvelle": true
   },
   {
@@ -41,7 +60,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-29",
-   "derniere_vue": "2026-12-29",
+   "derniere_vue": "2026-12-30",
    "nouvelle": true
   },
   {
@@ -60,7 +79,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-29",
-   "derniere_vue": "2026-12-29",
+   "derniere_vue": "2026-12-30",
    "nouvelle": true
   },
   {
@@ -79,7 +98,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-29",
-   "derniere_vue": "2026-12-29",
+   "derniere_vue": "2026-12-30",
    "nouvelle": true
   },
   {
@@ -98,7 +117,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-29",
-   "derniere_vue": "2026-12-29",
+   "derniere_vue": "2026-12-30",
    "nouvelle": true
   },
   {
@@ -117,7 +136,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-29",
-   "derniere_vue": "2026-12-29",
+   "derniere_vue": "2026-12-30",
    "nouvelle": true
   },
   {
@@ -136,7 +155,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-29",
-   "derniere_vue": "2026-12-29",
+   "derniere_vue": "2026-12-30",
    "nouvelle": true
   },
   {
@@ -155,7 +174,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-29",
-   "derniere_vue": "2026-12-29",
+   "derniere_vue": "2026-12-30",
    "nouvelle": true
   },
   {
@@ -174,7 +193,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-26",
-   "derniere_vue": "2026-12-29",
+   "derniere_vue": "2026-12-30",
    "nouvelle": false
   },
   {
@@ -193,26 +212,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-26",
-   "derniere_vue": "2026-12-29",
-   "nouvelle": false
-  },
-  {
-   "id": "az-6011104735",
-   "source": "Adzuna",
-   "titre": "Ingénieure / Ingénieur Cloud Security - Stage H/F (Stage)",
-   "entreprise": "CAPGEMINI FRANCE",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-12-19",
-   "url": "https://www.adzuna.fr/details/6011104735?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif. Vos missions Accompagné(e) par des exp…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-26",
-   "derniere_vue": "2026-12-29",
+   "derniere_vue": "2026-12-30",
    "nouvelle": false
   },
   {
@@ -231,7 +231,26 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-26",
-   "derniere_vue": "2026-12-29",
+   "derniere_vue": "2026-12-30",
+   "nouvelle": false
+  },
+  {
+   "id": "az-6011104735",
+   "source": "Adzuna",
+   "titre": "Ingénieure / Ingénieur Cloud Security - Stage H/F (Stage)",
+   "entreprise": "CAPGEMINI FRANCE",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-12-19",
+   "url": "https://www.adzuna.fr/details/6011104735?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif. Vos missions Accompagné(e) par des exp…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-26",
+   "derniere_vue": "2026-12-30",
    "nouvelle": false
   },
   {
@@ -250,7 +269,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-26",
-   "derniere_vue": "2026-12-29",
+   "derniere_vue": "2026-12-30",
    "nouvelle": false
   },
   {
@@ -269,7 +288,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-25",
-   "derniere_vue": "2026-12-29",
+   "derniere_vue": "2026-12-30",
    "nouvelle": false
   },
   {
@@ -484,7 +503,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-22",
-   "derniere_vue": "2026-12-29",
+   "derniere_vue": "2026-12-30",
    "nouvelle": false
   },
   {
@@ -503,7 +522,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-21",
-   "derniere_vue": "2026-12-29",
+   "derniere_vue": "2026-12-30",
    "nouvelle": false
   },
   {
@@ -541,26 +560,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-20",
-   "derniere_vue": "2026-12-27",
-   "nouvelle": false
-  },
-  {
-   "id": "az-6011006040",
-   "source": "Adzuna",
-   "titre": "Stage : Stage Développeur Fullstack Java H/F",
-   "entreprise": "Stage",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-12-19",
-   "url": "https://www.adzuna.fr/details/6011006040?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Fonctions et responsabilités · Monter en compétences sur les technologies Java et Open Source · Analyse des besoins client · Rédaction des spécifications fonctionnelles · Développement : produire un code sûr et de qualité · Participation aux phases de tests/recettes · Automatisation, livraison et déploiement · Être force de proposition et contribuer à l'amélioration continue des pratiques de l'équipe · Animation d'ateliers de formation avec les différents métiers En nous rejoignant, tu bénéfici…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-19",
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-30",
    "nouvelle": false
   },
   {
@@ -598,7 +598,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-17",
-   "derniere_vue": "2026-12-29",
+   "derniere_vue": "2026-12-30",
    "nouvelle": false
   },
   {
@@ -617,7 +617,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-29",
+   "derniere_vue": "2026-12-30",
    "nouvelle": false
   },
   {
@@ -655,7 +655,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-29",
+   "derniere_vue": "2026-12-30",
    "nouvelle": false
   },
   {
@@ -750,7 +750,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-29",
+   "derniere_vue": "2026-12-30",
    "nouvelle": false
   },
   {
@@ -769,7 +769,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-29",
+   "derniere_vue": "2026-12-30",
    "nouvelle": false
   },
   {
@@ -864,7 +864,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-29",
+   "derniere_vue": "2026-12-30",
    "nouvelle": false
   },
   {
@@ -883,7 +883,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-29",
+   "derniere_vue": "2026-12-30",
    "nouvelle": false
   },
   {
@@ -902,7 +902,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-29",
+   "derniere_vue": "2026-12-30",
    "nouvelle": false
   },
   {
@@ -921,7 +921,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-29",
+   "derniere_vue": "2026-12-30",
    "nouvelle": false
   },
   {
@@ -959,7 +959,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-29",
+   "derniere_vue": "2026-12-30",
    "nouvelle": false
   }
  ]
