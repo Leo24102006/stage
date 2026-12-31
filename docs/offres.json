@@ -1,8 +1,8 @@
 {
- "mis_a_jour": "2026-12-30T12:58+00:00",
+ "mis_a_jour": "2026-12-31T13:17+00:00",
  "version_regles": 3,
  "sources": {
-  "Adzuna": "1295 offres lues",
+  "Adzuna": "1296 offres lues",
   "Jooble": "non configurée (clé manquante)"
  },
  "offres": [
@@ -22,26 +22,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-30",
-   "derniere_vue": "2026-12-30",
-   "nouvelle": true
-  },
-  {
-   "id": "az-6020679169",
-   "source": "Adzuna",
-   "titre": "Stage : Ingénieure / Ingénieur IA & Automatisation H/F (Stage)",
-   "entreprise": "Stage",
-   "lieu": "Lille-Nord",
-   "departement": "59",
-   "date": "2026-12-25",
-   "url": "https://www.adzuna.fr/details/6020679169?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Capgemini propose un cadre permettant d'orienter son parcours professionnel en accord avec ses souhaits, épaulé par un réseau mondial d'experts. L'entreprise s'engage à repousser les frontières technologiques, à valoriser le potentiel de la technologie pour de grandes structures et à œuvrer en faveur d'un avenir durable et inclusif. Les activités confiées durant ce stage comprennent : · Repérer les pistes d'automatisation via l'intelligence artificielle en examinant les fonctionnements actuels …",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-29",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "nouvelle": true
   },
   {
@@ -60,7 +41,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-29",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "nouvelle": true
   },
   {
@@ -79,7 +60,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-29",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "nouvelle": true
   },
   {
@@ -92,6 +73,25 @@
    "date": "2026-12-25",
    "url": "https://www.adzuna.fr/details/6020679060?utm_medium=api&utm_source=7ff1560c",
    "extrait": "Au sein du pôle Data, l'activité se déroule dans une équipe dédiée à un client du secteur du retail pour participer au développement d'une application. Ce stage permet de progresser sur des technologies modernes, avec l'encadrement d'un tuteur bienveillant et à l'écoute, tout en intégrant une communauté conviviale de stagiaires. Le suivi est structuré autour de : · Un chef de projet / tuteur chargé de coordonner et suivre le stage. · Une communauté d'experts techniques assurant du mentorat et d…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-29",
+   "derniere_vue": "2026-12-31",
+   "nouvelle": true
+  },
+  {
+   "id": "az-6020679169",
+   "source": "Adzuna",
+   "titre": "Stage : Ingénieure / Ingénieur IA & Automatisation H/F (Stage)",
+   "entreprise": "Stage",
+   "lieu": "Lille-Nord",
+   "departement": "59",
+   "date": "2026-12-25",
+   "url": "https://www.adzuna.fr/details/6020679169?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Capgemini propose un cadre permettant d'orienter son parcours professionnel en accord avec ses souhaits, épaulé par un réseau mondial d'experts. L'entreprise s'engage à repousser les frontières technologiques, à valoriser le potentiel de la technologie pour de grandes structures et à œuvrer en faveur d'un avenir durable et inclusif. Les activités confiées durant ce stage comprennent : · Repérer les pistes d'automatisation via l'intelligence artificielle en examinant les fonctionnements actuels …",
    "duree": {
     "categorie": "non_precisee",
     "extrait": ""
@@ -117,7 +117,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-29",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "nouvelle": true
   },
   {
@@ -136,7 +136,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-29",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "nouvelle": true
   },
   {
@@ -155,7 +155,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-29",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "nouvelle": true
   },
   {
@@ -174,7 +174,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-29",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "nouvelle": true
   },
   {
@@ -193,7 +193,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-26",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "nouvelle": false
   },
   {
@@ -212,7 +212,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-26",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "nouvelle": false
   },
   {
@@ -231,7 +231,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-26",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "nouvelle": false
   },
   {
@@ -250,7 +250,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-26",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "nouvelle": false
   },
   {
@@ -269,7 +269,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-26",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "nouvelle": false
   },
   {
@@ -288,7 +288,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-25",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "nouvelle": false
   },
   {
@@ -503,7 +503,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-22",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "nouvelle": false
   },
   {
@@ -522,26 +522,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-21",
-   "derniere_vue": "2026-12-30",
-   "nouvelle": false
-  },
-  {
-   "id": "az-6012629271",
-   "source": "Adzuna",
-   "titre": "Stage : Développeur(euse) fullstack Java F/H",
-   "entreprise": "CGI",
-   "lieu": "Lille",
-   "departement": "59",
-   "date": "2026-12-20",
-   "url": "https://www.adzuna.fr/details/6012629271?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Position Description: Nos équipes accompagnent les clients grands comptes lillois des secteurs retail, finance, service public et industrie sur des technologies variées et innovantes. CGI a choisi Lille pour implanter son centre d’excellence mondial pour le commerce et les services aux consommateurs. Tu rejoins CGI, leader mondial du conseil et des services numériques à Lille pour accompagner nos clients. Your future duties and responsibilities: - Monter en compétences sur les technologies Java…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-21",
-   "derniere_vue": "2026-12-23",
+   "derniere_vue": "2026-12-31",
    "nouvelle": false
   },
   {
@@ -564,25 +545,6 @@
    "nouvelle": false
   },
   {
-   "id": "az-5993221214",
-   "source": "Adzuna",
-   "titre": "Stage : Stage Chargé de Développement Fullstack H/F",
-   "entreprise": "Stage",
-   "lieu": "Lille-Sud-Est",
-   "departement": "59",
-   "date": "2026-12-07",
-   "url": "https://www.adzuna.fr/details/5993221214?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Pour le compte d'une structure réunissant des sociétés de distribution de biens de consommation, le cabinet Défi RH, spécialisé dans l'emploi des travailleurs en situation de handicap, gère le recrutement de 3 stagiaires Développeurs Full Stack (H/F). Ces intégrations s'inscrivent dans l'expansion des pôles Data, Cloud et Intelligence Artificielle. Chaque stagiaire sera affecté à un projet novateur déterminé et l'exercera à temps plein sur une durée de 6 mois. Trois projets distincts sont propo…",
-   "duree": {
-    "categorie": "trop_longue",
-    "extrait": "plein sur une duree de 6 mois"
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-19",
-   "derniere_vue": "2026-12-23",
-   "nouvelle": false
-  },
-  {
    "id": "az-6006916761",
    "source": "Adzuna",
    "titre": "STAGE Ingénieur IA F/H",
@@ -598,7 +560,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-17",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "nouvelle": false
   },
   {
@@ -617,7 +579,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "nouvelle": false
   },
   {
@@ -655,7 +617,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "nouvelle": false
   },
   {
@@ -735,25 +697,6 @@
    "nouvelle": false
   },
   {
-   "id": "az-5984678590",
-   "source": "Adzuna",
-   "titre": "Stage Software Engineer (H/F) – Lille",
-   "entreprise": "IPPON Technologies",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-12-01",
-   "url": "https://www.adzuna.fr/details/5984678590?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "➡️ Le stage commencera par 2 mois de formation, afin de te familiariser avec notre environnement technique et nos pratiques : Java/Kotlin, Spring Boot, framework front (Angular, React ou Vue), tests automatisés, clean code, TDD/BDD. ➡️ Tu passeras ensuite 4 mois en mise en pratique, sur des projets clients ou internes. Tu pourras notamment développer des fonctionnalités front et back, écrire et maintenir des tests unitaires et d'intégration, participer à des revues de code et contribuer aux cho…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-30",
-   "nouvelle": false
-  },
-  {
    "id": "az-5984678588",
    "source": "Adzuna",
    "titre": "Stage Data Engineer / IA (H/F) – Lille",
@@ -769,26 +712,26 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "nouvelle": false
   },
   {
-   "id": "az-5994432147",
+   "id": "az-5984678590",
    "source": "Adzuna",
-   "titre": "Stage : Stage Software Engineer (H/F) – Lille",
-   "entreprise": "Stage",
+   "titre": "Stage Software Engineer (H/F) – Lille",
+   "entreprise": "IPPON Technologies",
    "lieu": "Nord",
    "departement": "59",
-   "date": "2026-12-08",
-   "url": "https://www.adzuna.fr/details/5994432147?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Ippon Lille propose d'intégrer un cadre de travail collaboratif réunissant des spécialistes du craft. L'activité s'articule autour de projets concrets, aussi bien côté front que back, avec un haut niveau d'exigence sur la qualité. L'environnement technique comprend : · Langages : Java, Kotlin, JavaScript, TypeScript · Frameworks back : Spring Boot, Quarkus · Frameworks front : Angular, Vue.js, React, Next.js, Nuxt Le stage se déroule en deux temps, débutant par 2 mois d'apprentissage pour appré…",
+   "date": "2026-12-01",
+   "url": "https://www.adzuna.fr/details/5984678590?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "➡️ Le stage commencera par 2 mois de formation, afin de te familiariser avec notre environnement technique et nos pratiques : Java/Kotlin, Spring Boot, framework front (Angular, React ou Vue), tests automatisés, clean code, TDD/BDD. ➡️ Tu passeras ensuite 4 mois en mise en pratique, sur des projets clients ou internes. Tu pourras notamment développer des fonctionnalités front et back, écrire et maintenir des tests unitaires et d'intégration, participer à des revues de code et contribuer aux cho…",
    "duree": {
-    "categorie": "trop_courte",
-    "extrait": "temps, debutant par 2 mois"
+    "categorie": "non_precisee",
+    "extrait": ""
    },
    "niveau": [],
-   "premiere_vue": "2026-12-09",
-   "derniere_vue": "2026-12-23",
+   "premiere_vue": "2026-12-10",
+   "derniere_vue": "2026-12-31",
    "nouvelle": false
   },
   {
@@ -830,25 +773,6 @@
    "nouvelle": false
   },
   {
-   "id": "az-5994432151",
-   "source": "Adzuna",
-   "titre": "Stage : Stage Data Engineer / IA (H/F) – Lille",
-   "entreprise": "Stage",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-12-08",
-   "url": "https://www.adzuna.fr/details/5994432151?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Ton stage ➡️ Le stage commencera par 2 mois de formation, afin de te familiariser avec notre environnement technique et nos outils : GCP, BigQuery, DBT, Databricks, Python, Airflow, Elementary, etc. ➡️ Tu passeras ensuite 4 mois en mise en pratique, sur des projets clients ou internes. Tu pourras notamment travailler sur l'industrialisation de plateformes Data, l'optimisation de processus ELT, la mise en place de solutions autour du Data Mesh ou encore la création de plateformes de Machine Lear…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-23",
-   "nouvelle": false
-  },
-  {
    "id": "az-5990950799",
    "source": "Adzuna",
    "titre": "Stage : Stage Evaluation de Logiciels de Simulations Fluidiques H/F",
@@ -864,7 +788,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "nouvelle": false
   },
   {
@@ -883,7 +807,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "nouvelle": false
   },
   {
@@ -902,7 +826,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "nouvelle": false
   },
   {
@@ -921,7 +845,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2026-12-31",
    "nouvelle": false
   },
   {
