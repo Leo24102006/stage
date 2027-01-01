@@ -1,11 +1,49 @@
 {
- "mis_a_jour": "2026-12-31T13:17+00:00",
+ "mis_a_jour": "2027-01-01T13:48+00:00",
  "version_regles": 3,
  "sources": {
-  "Adzuna": "1296 offres lues",
+  "Adzuna": "1270 offres lues",
   "Jooble": "non configurée (clé manquante)"
  },
  "offres": [
+  {
+   "id": "az-6026363120",
+   "source": "Adzuna",
+   "titre": "Stage : Chargé de base de données en stage H/F",
+   "entreprise": "WINSEARCH - LILLE INDUSTRIE",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-12-31",
+   "url": "https://www.adzuna.fr/details/6026363120?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Tes missions : Recherche et collecte d'informations - Identifier et collecter les coordonnées professionnelles (emails, téléphones, lignes directes) des contacts ciblés - Effectuer des recherches sur LinkedIn, sites web d'entreprises et autres sources professionnelles - Vérifier la validité et l'actualité des informations collectées Qualification et mise à jour de la base de données - Renseigner et mettre à jour les fiches contacts dans l'ATS avec précision - Compléter les informations manquant…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2027-01-01",
+   "derniere_vue": "2027-01-01",
+   "nouvelle": true
+  },
+  {
+   "id": "az-6026362972",
+   "source": "Adzuna",
+   "titre": "Stage : Stage - ia et télédétection : Étude de l'apport des embeddings pour l'analyse et l'exploitation des données d'observation de la terre - h/f",
+   "entreprise": "CLS",
+   "lieu": "Villeneuve-d'Ascq",
+   "departement": "59",
+   "date": "2026-12-31",
+   "url": "https://www.adzuna.fr/details/6026362972?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Votre mission L'émergence des modèles de fondation pour l'observation de la Terre permet aujourd'hui de générer des représentations géospatiales innovantes, appelées embeddings, à partir de séries temporelles d'images satellitaires. Ces nouvelles données ouvrent des perspectives prometteuses pour améliorer les performances des modèles d'analyse de la surface terrestre. Au cours de votre stage, vous étudierez l'apport de ces embeddings pour des applications de cartographie d'occupation du sol su…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2027-01-01",
+   "derniere_vue": "2027-01-01",
+   "nouvelle": true
+  },
   {
    "id": "az-6025460718",
    "source": "Adzuna",
@@ -22,7 +60,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-30",
-   "derniere_vue": "2026-12-31",
+   "derniere_vue": "2027-01-01",
    "nouvelle": true
   },
   {
@@ -41,8 +79,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-29",
-   "derniere_vue": "2026-12-31",
-   "nouvelle": true
+   "derniere_vue": "2027-01-01",
+   "nouvelle": false
   },
   {
    "id": "az-6020679086",
@@ -60,8 +98,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-29",
-   "derniere_vue": "2026-12-31",
-   "nouvelle": true
+   "derniere_vue": "2027-01-01",
+   "nouvelle": false
   },
   {
    "id": "az-6020679060",
@@ -79,8 +117,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-29",
-   "derniere_vue": "2026-12-31",
-   "nouvelle": true
+   "derniere_vue": "2027-01-01",
+   "nouvelle": false
   },
   {
    "id": "az-6020679169",
@@ -99,7 +137,7 @@
    "niveau": [],
    "premiere_vue": "2026-12-29",
    "derniere_vue": "2026-12-30",
-   "nouvelle": true
+   "nouvelle": false
   },
   {
    "id": "az-6019324554",
@@ -118,7 +156,7 @@
    "niveau": [],
    "premiere_vue": "2026-12-29",
    "derniere_vue": "2026-12-31",
-   "nouvelle": true
+   "nouvelle": false
   },
   {
    "id": "az-6011821107",
@@ -137,7 +175,7 @@
    "niveau": [],
    "premiere_vue": "2026-12-29",
    "derniere_vue": "2026-12-31",
-   "nouvelle": true
+   "nouvelle": false
   },
   {
    "id": "az-5990942676",
@@ -155,8 +193,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-29",
-   "derniere_vue": "2026-12-31",
-   "nouvelle": true
+   "derniere_vue": "2027-01-01",
+   "nouvelle": false
   },
   {
    "id": "az-5990942493",
@@ -174,8 +212,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-29",
-   "derniere_vue": "2026-12-31",
-   "nouvelle": true
+   "derniere_vue": "2027-01-01",
+   "nouvelle": false
   },
   {
    "id": "az-6018401342",
@@ -193,7 +231,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-26",
-   "derniere_vue": "2026-12-31",
+   "derniere_vue": "2027-01-01",
    "nouvelle": false
   },
   {
@@ -269,7 +307,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-26",
-   "derniere_vue": "2026-12-31",
+   "derniere_vue": "2027-01-01",
    "nouvelle": false
   },
   {
@@ -288,7 +326,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-25",
-   "derniere_vue": "2026-12-31",
+   "derniere_vue": "2027-01-01",
    "nouvelle": false
   },
   {
@@ -503,7 +541,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-22",
-   "derniere_vue": "2026-12-31",
+   "derniere_vue": "2027-01-01",
    "nouvelle": false
   },
   {
@@ -522,7 +560,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-21",
-   "derniere_vue": "2026-12-31",
+   "derniere_vue": "2027-01-01",
    "nouvelle": false
   },
   {
@@ -560,7 +598,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-17",
-   "derniere_vue": "2026-12-31",
+   "derniere_vue": "2027-01-01",
    "nouvelle": false
   },
   {
@@ -579,26 +617,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-31",
-   "nouvelle": false
-  },
-  {
-   "id": "az-6004895627",
-   "source": "Adzuna",
-   "titre": "Stage : Chargé de base de données en stage H/F (Stage)",
-   "entreprise": "Stage",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-12-15",
-   "url": "https://www.adzuna.fr/details/6004895627?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Cabinet de conseil en ressources humaines et de recrutement, Winsearch se consacre à l'identification et au suivi de profils qualifiés. L'accompagnement proposé aux entreprises porte sur des recrutements ciblés, en particulier dans le secteur industriel, à travers une démarche humaine, experte et sur-mesure. Présente sur tout le territoire français, l'entreprise privilégie la durabilité et la qualité de ses recrutements tout en maintenant une proximité avec les candidats et ses clients. Pour ac…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-16",
-   "derniere_vue": "2026-12-24",
+   "derniere_vue": "2027-01-01",
    "nouvelle": false
   },
   {
@@ -712,7 +731,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-31",
+   "derniere_vue": "2027-01-01",
    "nouvelle": false
   },
   {
@@ -731,45 +750,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2026-12-31",
-   "nouvelle": false
-  },
-  {
-   "id": "az-5994608799",
-   "source": "Adzuna",
-   "titre": "Stage DevOps",
-   "entreprise": "Capgemini",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-12-08",
-   "url": "https://www.adzuna.fr/details/5994608799?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums. L'entreprise Capgemini recherche actuellement des profils : En projet votre rôle sera de : Concevoir des pipelines DevOps (jobs Jenkins, tâches Gradle/MAVEN …) ; Participer à l’automatisation des processus ou des chaînes de traitement ; Participer e…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-24",
-   "nouvelle": false
-  },
-  {
-   "id": "az-5994608800",
-   "source": "Adzuna",
-   "titre": "Stage développeuse / développeur .net",
-   "entreprise": "Capgemini",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-12-08",
-   "url": "https://www.adzuna.fr/details/5994608800?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums. L'entreprise Capgemini recherche actuellement des profils : Vos mission Sous la responsabilité d’une référente / d’un référent vous participerez à : · L’ identification des besoins et des cas d’utilisations métiers. · La conception et le déploiement…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-08",
-   "derniere_vue": "2026-12-24",
+   "derniere_vue": "2027-01-01",
    "nouvelle": false
   },
   {
@@ -788,7 +769,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2026-12-31",
+   "derniere_vue": "2027-01-01",
    "nouvelle": false
   },
   {
@@ -807,7 +788,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-31",
+   "derniere_vue": "2027-01-01",
    "nouvelle": false
   },
   {
@@ -826,7 +807,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2026-12-31",
+   "derniere_vue": "2027-01-01",
    "nouvelle": false
   },
   {
@@ -845,26 +826,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-31",
-   "nouvelle": false
-  },
-  {
-   "id": "az-5969977755",
-   "source": "Adzuna",
-   "titre": "Stage/alternance Chargé(e) d'accompagnement à l'adoption de l'IA",
-   "entreprise": "SADAPS BARDAHL CORPORATION S.A.",
-   "lieu": "Cysoing",
-   "departement": "59",
-   "date": "2026-11-18",
-   "url": "https://www.adzuna.fr/details/5969977755?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Bardahl a choisi Claude comme assistant IA de référence et a équipé ses collaborateurs. Une formation générale a déjà eu lieu. Il faut maintenant que chacun s'en serve vraiment, dans son travail de tous les jours. C'est votre mission : aider chaque collaborateur à gagner du temps, poste par poste. Vous l'amenez d'un usage ponctuel de l'IA (rédiger, résumer, reformuler) à un assistant qui prend en charge ses tâches récurrentes. Vous passez l'essentiel de votre temps avec les utilisateurs, à leur…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-24",
+   "derniere_vue": "2027-01-01",
    "nouvelle": false
   },
   {
@@ -883,7 +845,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2027-01-01",
    "nouvelle": false
   }
  ]
