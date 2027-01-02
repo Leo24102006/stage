@@ -1,11 +1,68 @@
 {
- "mis_a_jour": "2027-01-01T13:48+00:00",
+ "mis_a_jour": "2027-01-02T12:26+00:00",
  "version_regles": 3,
  "sources": {
-  "Adzuna": "1270 offres lues",
+  "Adzuna": "1282 offres lues",
   "Jooble": "non configurée (clé manquante)"
  },
  "offres": [
+  {
+   "id": "az-6020360915",
+   "source": "Adzuna",
+   "titre": "Ingénieure / Ingénieur Cloud Security - Stage H/F (Stage)",
+   "entreprise": "CAPGEMINI FRANCE",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-12-25",
+   "url": "https://www.adzuna.fr/land/ad/6020360915?se=KLOMuacG8hGhx65RX903bg&utm_medium=api&utm_source=7ff1560c&v=AB562F2C0A4B6ABB1BD20E5986DA35FE86362039",
+   "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif. Vos missions Accompagné(e) par des exp…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2027-01-02",
+   "derniere_vue": "2027-01-02",
+   "nouvelle": true
+  },
+  {
+   "id": "az-6011343916",
+   "source": "Adzuna",
+   "titre": "Ingénieure / Ingénieur IA & Automatisation H/F (Stage)",
+   "entreprise": "CAPGEMINI FRANCE",
+   "lieu": "Lille-Nord",
+   "departement": "59",
+   "date": "2026-12-19",
+   "url": "https://www.adzuna.fr/land/ad/6011343916?se=WHnbv6cG8hGOnuO2OQiOGQ&utm_medium=api&utm_source=7ff1560c&v=372908FF30FA1CDB292CAB08C75D8638052B1978",
+   "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif * Identification des opportunités d'aut…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2027-01-02",
+   "derniere_vue": "2027-01-02",
+   "nouvelle": true
+  },
+  {
+   "id": "az-6008521024",
+   "source": "Adzuna",
+   "titre": "Ingénieure / Ingénieur Cybersécurité GRC - Stage H/F (Stage)",
+   "entreprise": "CAPGEMINI FRANCE",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-12-17",
+   "url": "https://www.adzuna.fr/land/ad/6008521024?se=9OnqwacG8hGQ6OwEUPuyew&utm_medium=api&utm_source=7ff1560c&v=6ED39D1BE052AD15C5417192DDD76DDB11648499",
+   "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif. Vos missions * Analyse des risques lié…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2027-01-02",
+   "derniere_vue": "2027-01-02",
+   "nouvelle": true
+  },
   {
    "id": "az-6026363120",
    "source": "Adzuna",
@@ -22,7 +79,7 @@
    },
    "niveau": [],
    "premiere_vue": "2027-01-01",
-   "derniere_vue": "2027-01-01",
+   "derniere_vue": "2027-01-02",
    "nouvelle": true
   },
   {
@@ -41,7 +98,7 @@
    },
    "niveau": [],
    "premiere_vue": "2027-01-01",
-   "derniere_vue": "2027-01-01",
+   "derniere_vue": "2027-01-02",
    "nouvelle": true
   },
   {
@@ -60,8 +117,8 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-30",
-   "derniere_vue": "2027-01-01",
-   "nouvelle": true
+   "derniere_vue": "2027-01-02",
+   "nouvelle": false
   },
   {
    "id": "az-6020679070",
@@ -79,7 +136,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-29",
-   "derniere_vue": "2027-01-01",
+   "derniere_vue": "2027-01-02",
    "nouvelle": false
   },
   {
@@ -98,7 +155,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-29",
-   "derniere_vue": "2027-01-01",
+   "derniere_vue": "2027-01-02",
    "nouvelle": false
   },
   {
@@ -117,7 +174,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-29",
-   "derniere_vue": "2027-01-01",
+   "derniere_vue": "2027-01-02",
    "nouvelle": false
   },
   {
@@ -159,25 +216,6 @@
    "nouvelle": false
   },
   {
-   "id": "az-6011821107",
-   "source": "Adzuna",
-   "titre": "Ingénieure / Ingénieur IA & Automatisation H/F (Stage)",
-   "entreprise": "CAPGEMINI FRANCE",
-   "lieu": "Lille-Nord",
-   "departement": "59",
-   "date": "2026-12-20",
-   "url": "https://www.adzuna.fr/details/6011821107?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif * Identification des opportunités d'aut…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-29",
-   "derniere_vue": "2026-12-31",
-   "nouvelle": false
-  },
-  {
    "id": "az-5990942676",
    "source": "Adzuna",
    "titre": "Stage : Ingénieure / Ingénieur Cloud Security - Stage H/F (Stage)",
@@ -193,7 +231,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-29",
-   "derniere_vue": "2027-01-01",
+   "derniere_vue": "2027-01-02",
    "nouvelle": false
   },
   {
@@ -212,7 +250,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-29",
-   "derniere_vue": "2027-01-01",
+   "derniere_vue": "2027-01-02",
    "nouvelle": false
   },
   {
@@ -231,7 +269,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-26",
-   "derniere_vue": "2027-01-01",
+   "derniere_vue": "2027-01-02",
    "nouvelle": false
   },
   {
@@ -244,44 +282,6 @@
    "date": "2026-12-21",
    "url": "https://www.adzuna.fr/details/6015896825?utm_medium=api&utm_source=7ff1560c",
    "extrait": "En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums. L'entreprise Capgemini recherche actuellement des profils : Vos missions Analyse des risques liés à la sécurité des SI Contribution à la conformité (ISO 27001, RGPD, NIS2, DORA) Suivi des plans d’actions et indicateurs GRC Participation à la sensibi…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-26",
-   "derniere_vue": "2026-12-31",
-   "nouvelle": false
-  },
-  {
-   "id": "az-6011104740",
-   "source": "Adzuna",
-   "titre": "Ingénieure / Ingénieur Cybersécurité GRC - Stage H/F (Stage)",
-   "entreprise": "CAPGEMINI FRANCE",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-12-19",
-   "url": "https://www.adzuna.fr/details/6011104740?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif. Vos missions * Analyse des risques lié…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-26",
-   "derniere_vue": "2026-12-31",
-   "nouvelle": false
-  },
-  {
-   "id": "az-6011104735",
-   "source": "Adzuna",
-   "titre": "Ingénieure / Ingénieur Cloud Security - Stage H/F (Stage)",
-   "entreprise": "CAPGEMINI FRANCE",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-12-19",
-   "url": "https://www.adzuna.fr/details/6011104735?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d'experts dans le monde entier , vous pourrez réécrire votre futur . Rejoignez nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d'un monde plus durable et inclusif. Vos missions Accompagné(e) par des exp…",
    "duree": {
     "categorie": "non_precisee",
     "extrait": ""
@@ -326,146 +326,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-25",
-   "derniere_vue": "2027-01-01",
-   "nouvelle": false
-  },
-  {
-   "id": "az-6020349127",
-   "source": "Adzuna",
-   "titre": "Stage Ingénieur d'Affaires Industrielles H/F",
-   "entreprise": "fortil group",
-   "lieu": "Villeneuve-d'Ascq",
-   "departement": "59",
-   "date": "2026-12-25",
-   "url": "https://www.adzuna.fr/details/6020349127?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "DESCRIPTION DE POSTE Vous êtes élève ingénieur en dernière année et souhaitez donner une dimension business à votre parcours technique ? Rejoignez FORTIL Nord pour votre stage de fin d'études à partir de 2027 et découvrez le métier d'Ingénieur d'Affaires Industrielles, au croisement de l'ingénierie, du développement commercial et du recrutement. Industries transports, énergies, IT, retails, industries lourdes, santé : vous évoluez au coeur de projets industriels variés, en accompagnant nos clie…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [
-    "Vise aussi Bac+4/5"
-   ],
-   "premiere_vue": "2026-12-25",
-   "derniere_vue": "2026-12-25",
-   "nouvelle": false
-  },
-  {
-   "id": "az-6020348951",
-   "source": "Adzuna",
-   "titre": "Stage Ingénieur/Ingénieure data scores & études H/F",
-   "entreprise": "Creatis",
-   "lieu": "Villeneuve-d'Ascq",
-   "departement": "59",
-   "date": "2026-12-25",
-   "url": "https://www.adzuna.fr/details/6020348951?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Tes missions : Statistiques : tu élabores des modèles statistiques (scores / algorithmes), en définis les usages en lien avec les métiers, et en assures le suivi régulier (backtest) permettant d'évaluer leur efficacité, Etudes : tu produis des études (bilans / mesures d'impact) permettant d'apporter les éclairages nécessaires au bon fonctionnement des activités, Tableaux de bord : tu réalises des tableaux bord, les analyses et les fais évoluer, en ayant un rôle d'alerte au regard des tendances …",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-25",
-   "derniere_vue": "2026-12-25",
-   "nouvelle": false
-  },
-  {
-   "id": "az-6020348597",
-   "source": "Adzuna",
-   "titre": "Stage M2 Étude des Mécanismes de Dévulcanisation et de Revulcanisation du Caoutchouc Influence des Paramètres de Procédé et Évolution de la Structure du Réseau Réticulé H/F",
-   "entreprise": "IMT Nord Europe",
-   "lieu": "Douai",
-   "departement": "59",
-   "date": "2026-12-25",
-   "url": "https://www.adzuna.fr/details/6020348597?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Unité : CERI MP Responsables : Ovlaque Pierre, Dahmani Elina Nature de l'emploi : Stage de master 2 ou équivalent d'une durée de 6 mois Lieu de travail : Douai (59) Description de l'IMT Nord Europe : École sous tutelle du ministère de l'économie, des finances et de la souveraineté industrielle et numérique, IMT Nord Europe est née en 2017 de la fusion de Télécom Lille et de l'École des Mines de Douai. Elle compte aujourd'hui parmi les plus Grandes Écoles d'ingénieurs au Nord de Paris avec plus …",
-   "duree": {
-    "categorie": "trop_longue",
-    "extrait": "d'une duree de 6 mois"
-   },
-   "niveau": [
-    "Vise aussi Bac+4/5"
-   ],
-   "premiere_vue": "2026-12-25",
-   "derniere_vue": "2026-12-25",
-   "nouvelle": false
-  },
-  {
-   "id": "az-6020348250",
-   "source": "Adzuna",
-   "titre": "STAGE - Développeur IA H/F",
-   "entreprise": "Groupe SII",
-   "lieu": "Lille",
-   "departement": "59",
-   "date": "2026-12-25",
-   "url": "https://www.adzuna.fr/details/6020348250?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Profil Profil recherché - Étudiant(e) en dernière année de cycle d'Ingénieur, Grande école, ou étudiant en M2. - Compétences en développement Python (logiciel ou robotique) - Connaissances approfondies de l'IA et ses applications. - Compréhension des architectures logicielles et des APIs. - Connaissances de base en Docker et noyau Linux. - Des compétences en développement JS sont un plus. - Créativité et envie de travailler sur un projet à enjeux. - Esprit d'équipe et capacité à apprendre rapid…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [
-    "Vise aussi Bac+4/5"
-   ],
-   "premiere_vue": "2026-12-25",
-   "derniere_vue": "2026-12-25",
-   "nouvelle": false
-  },
-  {
-   "id": "az-6020348194",
-   "source": "Adzuna",
-   "titre": "Stage - Développeur .net - Lille H/F",
-   "entreprise": "Groupe SII",
-   "lieu": "Lille",
-   "departement": "59",
-   "date": "2026-12-25",
-   "url": "https://www.adzuna.fr/details/6020348194?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Profil Profil recherché - Formation Bac 5 minimum, spécialisée en informatique, avec une orientation développement web / applications - Connaissances en langage C appréciées - Une première expérience ou des connaissances sur SharePoint Online / Office 365 ou équivalent sont un plus - Sensibilité à l'ergonomie web et applicative - Esprit de synthèse, capacité à travailler en équipe et à s'adapter rapidement à un environnement complexe Mission Stage - Développeur SharePoint (F/H) - Lille Contexte…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-25",
-   "derniere_vue": "2026-12-25",
-   "nouvelle": false
-  },
-  {
-   "id": "az-6020348189",
-   "source": "Adzuna",
-   "titre": "Stage Data Engineer H/F",
-   "entreprise": "Groupe SII",
-   "lieu": "Lille",
-   "departement": "59",
-   "date": "2026-12-25",
-   "url": "https://www.adzuna.fr/details/6020348189?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Stage - Data Engineer (F/H)- Lille Contexte Tu rêves d'un stage où tu peux monter en compétences sur des technologies modernes, être accompagné(e) d'un tuteur bienveillant et à l'écoute et de rejoindre une communauté conviviale de stagiaires. Intégré(e) au pôle Data et au sein d'une équipe chez l'un de nos clients dans le domaine du retail, tu contribues au développement d'une application. Objectifs de la mission Tu as ainsi l'opportunité : - De concevoir et développer les futures fonctionnalit…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-25",
-   "derniere_vue": "2026-12-25",
-   "nouvelle": false
-  },
-  {
-   "id": "az-6020347970",
-   "source": "Adzuna",
-   "titre": "Ingénieure / Ingénieur Cloud Security - Stage H/F",
-   "entreprise": "Capgemini",
-   "lieu": "Lille",
-   "departement": "59",
-   "date": "2026-12-25",
-   "url": "https://www.adzuna.fr/details/6020347970?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Vos missions Accompagné(e) par des experts Cloud et Cybersécurité, vous pourrez intervenir sur : * L'analyse et l'amélioration de la sécurité des environnements Cloud * La mise en oeuvre de bonnes pratiques de sécurité sur les plateformes Cloud * La sécurisation des environnements Kubernetes (AKS notamment) * L'automatisation des contrôles et des processus de sécurité * La réalisation d'audits techniques et d'analyses de risques * La participation aux activités de veille technologique et cybers…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-25",
-   "derniere_vue": "2026-12-25",
+   "derniere_vue": "2027-01-02",
    "nouvelle": false
   },
   {
@@ -488,44 +349,6 @@
    "nouvelle": false
   },
   {
-   "id": "az-5946446378",
-   "source": "Adzuna",
-   "titre": "Stage Ingénieur Génie Logiciel Modélisation et Back H/F",
-   "entreprise": "CEA",
-   "lieu": "Lille",
-   "departement": "59",
-   "date": "2026-10-30",
-   "url": "https://www.adzuna.fr/details/5946446378?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Nous rejoindre, pour quoi faire ? Vous aurez pour mission la participation au développement de sous-modules appartenant à un projet plus large de développement de Jumeaux Numériques. Vous disposerez d'interfaces innovantes (tactiles, grande dimensions) permettant une lecture facilitée des résultats de simulation. Dans ce cadre vous interagirez avec l'ensemble de l'équipe (product owner, lead dev, dev etc) et les partenaires industriels. Dans le cadre du sujet de stage : Participation au dévelop…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-25",
-   "derniere_vue": "2026-12-25",
-   "nouvelle": false
-  },
-  {
-   "id": "az-5946446373",
-   "source": "Adzuna",
-   "titre": "Stage Ingénieur Génie Logiciel - Analyse de Données H/F",
-   "entreprise": "CEA",
-   "lieu": "Lille",
-   "departement": "59",
-   "date": "2026-10-30",
-   "url": "https://www.adzuna.fr/details/5946446373?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Vous aurez pour mission la participation au développement de sous-modules appartenant à un projet plus large de développement de Jumeaux Numériques. Vous disposerez d'interfaces innovantes (tactiles, grande dimensions) permettant une lecture facilitée des résultats de simulation. Dans ce cadre vous interagirez avec l'ensemble de l'équipe (product owner, lead dev, dev etc) et les partenaires industriels. Dans le cadre du sujet de stage : Participation au développement d'un module spécifique pour…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-25",
-   "derniere_vue": "2026-12-25",
-   "nouvelle": false
-  },
-  {
    "id": "az-6016964721",
    "source": "Adzuna",
    "titre": "Stage : Stage Ingénieur d'Affaires - Business Developer ai & Data H/F",
@@ -541,7 +364,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-22",
-   "derniere_vue": "2027-01-01",
+   "derniere_vue": "2027-01-02",
    "nouvelle": false
   },
   {
@@ -560,7 +383,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-21",
-   "derniere_vue": "2027-01-01",
+   "derniere_vue": "2027-01-02",
    "nouvelle": false
   },
   {
@@ -579,7 +402,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-20",
-   "derniere_vue": "2026-12-30",
+   "derniere_vue": "2027-01-02",
    "nouvelle": false
   },
   {
@@ -598,7 +421,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-17",
-   "derniere_vue": "2027-01-01",
+   "derniere_vue": "2027-01-02",
    "nouvelle": false
   },
   {
@@ -716,25 +539,6 @@
    "nouvelle": false
   },
   {
-   "id": "az-5984678588",
-   "source": "Adzuna",
-   "titre": "Stage Data Engineer / IA (H/F) – Lille",
-   "entreprise": "IPPON Technologies",
-   "lieu": "Nord",
-   "departement": "59",
-   "date": "2026-12-01",
-   "url": "https://www.adzuna.fr/details/5984678588?utm_medium=api&utm_source=7ff1560c",
-   "extrait": "Ton stage ➡️ Le stage commencera par 2 mois de formation, afin de te familiariser avec notre environnement technique et nos outils : GCP, BigQuery, DBT, Databricks, Python, Airflow, Elementary, etc. ➡️ Tu passeras ensuite 4 mois en mise en pratique, sur des projets clients ou internes. Tu pourras notamment travailler sur l'industrialisation de plateformes Data, l'optimisation de processus ELT, la mise en place de solutions autour du Data Mesh ou encore la création de plateformes de Machine Lear…",
-   "duree": {
-    "categorie": "non_precisee",
-    "extrait": ""
-   },
-   "niveau": [],
-   "premiere_vue": "2026-12-10",
-   "derniere_vue": "2027-01-01",
-   "nouvelle": false
-  },
-  {
    "id": "az-5984678590",
    "source": "Adzuna",
    "titre": "Stage Software Engineer (H/F) – Lille",
@@ -750,7 +554,26 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-10",
-   "derniere_vue": "2027-01-01",
+   "derniere_vue": "2027-01-02",
+   "nouvelle": false
+  },
+  {
+   "id": "az-5984678588",
+   "source": "Adzuna",
+   "titre": "Stage Data Engineer / IA (H/F) – Lille",
+   "entreprise": "IPPON Technologies",
+   "lieu": "Nord",
+   "departement": "59",
+   "date": "2026-12-01",
+   "url": "https://www.adzuna.fr/details/5984678588?utm_medium=api&utm_source=7ff1560c",
+   "extrait": "Ton stage ➡️ Le stage commencera par 2 mois de formation, afin de te familiariser avec notre environnement technique et nos outils : GCP, BigQuery, DBT, Databricks, Python, Airflow, Elementary, etc. ➡️ Tu passeras ensuite 4 mois en mise en pratique, sur des projets clients ou internes. Tu pourras notamment travailler sur l'industrialisation de plateformes Data, l'optimisation de processus ELT, la mise en place de solutions autour du Data Mesh ou encore la création de plateformes de Machine Lear…",
+   "duree": {
+    "categorie": "non_precisee",
+    "extrait": ""
+   },
+   "niveau": [],
+   "premiere_vue": "2026-12-10",
+   "derniere_vue": "2027-01-02",
    "nouvelle": false
   },
   {
@@ -769,7 +592,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-05",
-   "derniere_vue": "2027-01-01",
+   "derniere_vue": "2027-01-02",
    "nouvelle": false
   },
   {
@@ -788,7 +611,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2027-01-01",
+   "derniere_vue": "2027-01-02",
    "nouvelle": false
   },
   {
@@ -807,7 +630,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-12-04",
-   "derniere_vue": "2027-01-01",
+   "derniere_vue": "2027-01-02",
    "nouvelle": false
   },
   {
@@ -826,7 +649,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2027-01-01",
+   "derniere_vue": "2027-01-02",
    "nouvelle": false
   },
   {
@@ -845,7 +668,7 @@
    },
    "niveau": [],
    "premiere_vue": "2026-11-27",
-   "derniere_vue": "2027-01-01",
+   "derniere_vue": "2027-01-02",
    "nouvelle": false
   }
  ]
